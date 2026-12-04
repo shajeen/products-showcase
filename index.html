@@ -126,12 +126,14 @@
       --accent: #a78bfa;
       position: relative; display: flex; flex-direction: column; grid-column: span 2; min-height: 335px; padding: 24px; overflow: hidden;
       border: 1px solid var(--line); border-radius: 22px; background: linear-gradient(160deg, rgba(24,33,58,.93), rgba(13,19,36,.9));
-      box-shadow: 0 16px 48px rgba(0,0,0,.16);
+      box-shadow: 0 16px 48px rgba(0,0,0,.16); cursor: pointer;
       transition: transform 200ms var(--ease-out), border-color 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
     }
     .product-card:nth-child(n+4) { grid-column: span 3; min-height: 305px; }
     .product-card::before { content: ""; position: absolute; width: 190px; height: 190px; top: -112px; right: -72px; border-radius: 50%; background: var(--accent); filter: blur(82px); opacity: .18; pointer-events: none; }
     .product-card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--accent) 52%, transparent); box-shadow: 0 24px 60px rgba(0,0,0,.28); }
+    .product-card:active { transform: scale(0.985); }
+    .product-card:has(.product-link:focus-visible) { outline: 2px solid var(--accent); outline-offset: 3px; }
     .product-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; position: relative; }
     .product-icon { width: 64px; height: 64px; display: block; flex-shrink: 0; object-fit: cover; border-radius: 15px; filter: drop-shadow(0 8px 14px rgba(0,0,0,.22)); }
     .product-index { color: var(--muted-meta); font-size: 11px; font-weight: 700; letter-spacing: .12em; }
@@ -144,11 +146,12 @@
     .product-link {
       display: inline-flex; align-items: center; align-self: flex-start; gap: 8px;
       margin-top: auto; padding-top: 20px; color: #f4f6ff; text-decoration: none; font-size: 13px; font-weight: 700;
-      transition: color 180ms var(--ease-out), transform 160ms var(--ease-out);
+      transition: color 180ms var(--ease-out);
     }
+    .product-link::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 22px; }
+    .product-link:focus-visible { outline: none; }
     .product-link span { color: var(--accent); transition: transform 180ms var(--ease-out); }
-    .product-link:hover span { transform: translate(3px,-2px); }
-    .product-link:active { transform: scale(0.97); }
+    .product-card:hover .product-link span { transform: translate(3px,-2px); }
     .findow { --accent: #79baff; }
     .earmix { --accent: #b69aff; }
     .panestack { --accent: #f4b969; }
