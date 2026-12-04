@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shajeen.github.io/products-showcase/sitemap.xml
