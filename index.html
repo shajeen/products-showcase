@@ -3,204 +3,824 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090d1b">
-  <meta name="description" content="Explore five focused software products for macOS, Windows, Linux and WordPress: Findow, Earmix, PaneStack, ByteSweep Pro and Toggleworks.">
+  <meta name="theme-color" content="#f5f6f8">
+  <meta name="description" content="Software catalog developed by an independent indie team: seven focused tools for macOS, Windows, Linux, WordPress and the web.">
   <link rel="canonical" href="https://shajeen.github.io/products-showcase/">
-  <meta property="og:title" content="Focused software for better everyday work">
-  <meta property="og:description" content="Five focused tools for your desktop, your audio, your files, your storage and your WordPress site.">
+  <meta property="og:title" content="Software Catalog · Developed by Your Trusted Indie Team">
+  <meta property="og:description" content="Seven focused desktop, WordPress and web tools built by one independent software team.">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Product Collection">
+  <meta property="og:site_name" content="Software Catalog">
   <meta property="og:url" content="https://shajeen.github.io/products-showcase/">
   <meta property="og:image" content="https://shajeen.github.io/products-showcase/assets/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Product Collection: Findow, Earmix, PaneStack, ByteSweep Pro and Toggleworks">
+  <meta property="og:image:alt" content="Software Catalog: Findow, Earmix, PaneStack, ByteSweep Pro, Toggleworks, Docsi.si and ImageCompressor.si">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Focused software for better everyday work">
-  <meta name="twitter:description" content="Five focused tools for your desktop, your audio, your files, your storage and your WordPress site.">
+  <meta name="twitter:title" content="Software Catalog · Developed by Your Trusted Indie Team">
+  <meta name="twitter:description" content="Seven focused desktop, WordPress and web tools built by one independent software team.">
   <meta name="twitter:image" content="https://shajeen.github.io/products-showcase/assets/og-cover.png">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <title>Focused Software for Better Everyday Work</title>
+  <title>Software Catalog · Developed by Your Trusted Indie Team</title>
   <style>
     :root {
-      color-scheme: dark;
-      --bg: #080b17;
-      --surface: rgba(18, 25, 46, .78);
-      --surface-strong: #111a30;
-      --text: #f4f6ff;
-      --muted: #a8b1c9;
-      --muted-meta: #8f9bb8;
-      --line: rgba(177, 194, 235, .15);
-      --purple: #a78bfa;
-      --blue: #72b7ff;
-      --green: #69e4b2;
-      --amber: #ffc66d;
-      --pink: #ed8dd7;
-      --max: 1160px;
+      color-scheme: light;
+      --bg: #f4f5f7;
+      --surface: #ffffff;
+      --surface-soft: #f9fafb;
+      --ink: #111827;
+      --ink-secondary: #4b5563;
+      --ink-muted: #6b7280;
+      --line: #e5e7eb;
+      --line-strong: #d1d5db;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --emerald: #047857;
+      --emerald-soft: #ecfdf5;
+      --max: 1180px;
       --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
     }
+
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
       min-width: 320px;
-      background:
-        radial-gradient(ellipse at 15% 0%, rgba(92, 69, 196, .22), transparent 34rem),
-        radial-gradient(ellipse at 95% 18%, rgba(25, 115, 190, .14), transparent 34rem),
-        var(--bg);
-      color: var(--text);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
     }
+
     a { color: inherit; }
-    a:focus-visible {
-      outline: 2px solid var(--purple);
-      outline-offset: 3px;
-      border-radius: 6px;
+    button { font-family: inherit; }
+    a:focus-visible, button:focus-visible, input:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
     }
-    .shell { width: min(var(--max), calc(100% - 44px)); margin-inline: auto; }
-    .site-header {
+
+    .container {
+      width: min(var(--max), calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    /* Header */
+    .catalog-header {
       position: sticky;
       top: 0;
-      z-index: 20;
-      border-bottom: 1px solid rgba(177,194,235,.1);
-      background: rgba(8,11,23,.78);
-      backdrop-filter: blur(18px);
+      z-index: 30;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
     }
-    .nav { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: 24px; }
-    .brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; font-weight: 700; letter-spacing: -.03em; white-space: nowrap; }
-    .brand-mark {
-      display: grid; place-items: center; width: 34px; height: 34px; flex-shrink: 0; border-radius: 11px;
-      background: linear-gradient(140deg, #9c7cff, #4b8bff 65%, #5de1be);
-      color: #07101f; font-size: 16px; font-weight: 900; box-shadow: 0 0 26px rgba(130,107,255,.35);
+    .header-row {
+      min-height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
     }
-    .nav-links { display: flex; align-items: center; gap: 28px; color: var(--muted); font-size: 13px; font-weight: 600; }
-    .nav-links a { text-decoration: none; transition: color 180ms var(--ease-out); }
-    .nav-links a:hover { color: var(--text); }
-    .nav-cta {
-      color: #fff !important;
-      padding: 10px 15px;
-      border: 1px solid rgba(167,139,250,.4);
-      border-radius: 999px;
-      background: rgba(139,111,245,.12);
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 15.5px;
+      letter-spacing: -0.03em;
       white-space: nowrap;
-      transition: color 180ms var(--ease-out), background-color 180ms var(--ease-out), border-color 180ms var(--ease-out), transform 160ms var(--ease-out);
     }
-    .nav-cta:hover { background: rgba(139,111,245,.22); border-color: rgba(167,139,250,.65); }
-    .nav-cta:active { transform: scale(0.97); }
-    .nav-cta:focus-visible, .button:focus-visible { border-radius: 999px; }
-    .hero { padding: 104px 0 78px; text-align: center; }
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #1d4ed8, #0f172a);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 800;
+    }
+    .brand-sub {
+      font-weight: 500;
+      font-size: 12px;
+      color: var(--ink-muted);
+      padding-left: 10px;
+      border-left: 1px solid var(--line);
+    }
+    .search-wrap {
+      flex: 1;
+      max-width: 380px;
+      position: relative;
+    }
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--ink-muted);
+      font-size: 14px;
+      pointer-events: none;
+    }
+    .search-input {
+      width: 100%;
+      height: 38px;
+      padding: 0 32px 0 34px;
+      border: 1px solid var(--line-strong);
+      border-radius: 9px;
+      background: var(--surface-soft);
+      color: var(--ink);
+      font-size: 13px;
+      transition: border-color 160ms var(--ease-out), background-color 160ms var(--ease-out);
+    }
+    .search-input:focus {
+      background: var(--surface);
+      border-color: var(--accent);
+      outline: none;
+    }
+    .search-clear {
+      position: absolute;
+      right: 7px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+      place-items: center;
+      font-size: 14px;
+    }
+    .search-clear.visible { display: grid; }
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+    .header-nav a {
+      text-decoration: none;
+      white-space: nowrap;
+      transition: color 160ms var(--ease-out);
+    }
+    .header-nav a:hover { color: var(--ink); }
+
+    /* Intro Hero */
+    .hero {
+      padding: 40px 0 28px;
+    }
+    .hero-card {
+      padding: 36px 40px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background:
+        radial-gradient(circle at 92% 18%, rgba(37, 99, 235, 0.08), transparent 36%),
+        var(--surface);
+      box-shadow: 0 4px 20px rgba(17, 24, 39, 0.03);
+      display: grid;
+      grid-template-columns: 1.3fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+    }
     .eyebrow {
-      display: inline-flex; align-items: center; gap: 9px; padding: 7px 12px; border: 1px solid rgba(167,139,250,.3);
-      border-radius: 999px; background: rgba(139,111,245,.09); color: #cbbcff; font-size: 11px; font-weight: 700;
-      text-transform: uppercase; letter-spacing: .13em;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: #1d4ed8;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
     }
-    .eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: #a78bfa; box-shadow: 0 0 13px #a78bfa; }
-    h1 { max-width: 850px; margin: 25px auto 18px; font-size: clamp(42px, 7vw, 76px); line-height: .99; letter-spacing: -.065em; font-weight: 800; }
-    .gradient-text { background: linear-gradient(95deg, #fff 5%, #c7b4ff 48%, #73c5ff 95%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .hero-copy { max-width: 650px; margin: 0 auto; color: var(--muted); font-size: clamp(16px, 2vw, 19px); }
-    .hero-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-    .button {
-      display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 46px; padding: 0 18px;
-      border-radius: 999px; text-decoration: none; font-size: 13px; font-weight: 700;
-      transition: transform 160ms var(--ease-out), border-color 180ms var(--ease-out), background-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #2563eb;
     }
-    .button:hover { transform: translateY(-2px); }
-    .button:active { transform: scale(0.97); }
-    .button-primary { color: #0b1020; background: linear-gradient(100deg, #c7b4ff, #7bc7ff); box-shadow: 0 8px 28px rgba(118,146,255,.2); }
-    .button-primary:hover { box-shadow: 0 12px 34px rgba(118,146,255,.3); }
-    .button-secondary { color: #e9edff; border: 1px solid var(--line); background: rgba(255,255,255,.035); }
-    .button-secondary:hover { background: rgba(255,255,255,.08); border-color: rgba(177,194,235,.32); }
-    .hero-meta { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px 23px; margin-top: 42px; color: var(--muted-meta); font-size: 12px; }
-    .hero-meta span { display: inline-flex; align-items: center; gap: 8px; }
-    .hero-meta i { width: 5px; height: 5px; border-radius: 50%; background: #7eddb9; display: inline-block; }
-    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-bottom: 26px; }
-    .section-kicker { color: #a994ff; font-size: 11px; text-transform: uppercase; letter-spacing: .15em; font-weight: 800; }
-    h2 { margin: 8px 0 0; font-size: clamp(30px, 4vw, 43px); line-height: 1.05; letter-spacing: -.045em; }
-    .section-desc { max-width: 430px; margin: 0; color: var(--muted); font-size: 14px; }
-    .products { padding: 35px 0 96px; }
-    .product-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
-    .product-card {
-      --accent: #a78bfa;
-      position: relative; display: flex; flex-direction: column; grid-column: span 2; min-height: 335px; padding: 24px; overflow: hidden;
-      border: 1px solid var(--line); border-radius: 22px; background: linear-gradient(160deg, rgba(24,33,58,.93), rgba(13,19,36,.9));
-      box-shadow: 0 16px 48px rgba(0,0,0,.16); cursor: pointer;
-      transition: transform 200ms var(--ease-out), border-color 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
+    .hero h1 {
+      margin: 14px 0 12px;
+      font-size: clamp(28px, 3.8vw, 42px);
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+      font-weight: 800;
     }
-    .product-card:nth-child(n+4) { grid-column: span 3; min-height: 305px; }
-    .product-card::before { content: ""; position: absolute; width: 190px; height: 190px; top: -112px; right: -72px; border-radius: 50%; background: var(--accent); filter: blur(82px); opacity: .18; pointer-events: none; }
-    .product-card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--accent) 52%, transparent); box-shadow: 0 24px 60px rgba(0,0,0,.28); }
-    .product-card:active { transform: scale(0.985); }
-    .product-card:has(.product-link:focus-visible) { outline: 2px solid var(--accent); outline-offset: 3px; }
-    .product-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; position: relative; }
-    .product-icon { width: 64px; height: 64px; display: block; flex-shrink: 0; object-fit: cover; border-radius: 15px; filter: drop-shadow(0 8px 14px rgba(0,0,0,.22)); }
-    .product-index { color: var(--muted-meta); font-size: 11px; font-weight: 700; letter-spacing: .12em; }
-    .product-category { margin-top: 22px; color: var(--accent); font-size: 10px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
-    .product-card h3 { margin: 7px 0 9px; font-size: 23px; line-height: 1.1; letter-spacing: -.04em; }
-    .product-tagline { min-height: 42px; margin: 0 0 12px; color: #e0e6fa; font-size: 14px; font-weight: 600; }
-    .product-copy { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.65; }
-    .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 17px; }
-    .tag { display: inline-flex; align-items: center; border: 1px solid rgba(177,194,235,.14); border-radius: 999px; padding: 5px 9px; color: #b9c3dc; background: rgba(255,255,255,.035); font-size: 10px; font-weight: 600; }
-    .product-link {
-      display: inline-flex; align-items: center; align-self: flex-start; gap: 8px;
-      margin-top: auto; padding-top: 20px; color: #f4f6ff; text-decoration: none; font-size: 13px; font-weight: 700;
-      transition: color 180ms var(--ease-out);
+    .hero-copy {
+      margin: 0 0 22px;
+      max-width: 580px;
+      color: var(--ink-secondary);
+      font-size: 15.5px;
     }
-    .product-link::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 22px; }
-    .product-link:focus-visible { outline: none; }
-    .product-link span { color: var(--accent); transition: transform 180ms var(--ease-out); }
-    .product-card:hover .product-link span { transform: translate(3px,-2px); }
-    .findow { --accent: #79baff; }
-    .earmix { --accent: #b69aff; }
-    .panestack { --accent: #f4b969; }
-    .bytesweep { --accent: #6fe1a9; }
-    .toggleworks { --accent: #ff7b54; }
-    .why { padding: 0 0 100px; }
-    .why-panel { display: grid; grid-template-columns: 1.15fr 1fr; gap: 44px; padding: 42px; border: 1px solid var(--line); border-radius: 26px; background: linear-gradient(115deg, rgba(32,39,72,.72), rgba(14,23,43,.72)); }
-    .why-panel h2 { max-width: 460px; }
-    .why-panel > div:first-child p { max-width: 470px; color: var(--muted); font-size: 14px; }
-    .principles { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 26px; align-content: center; }
-    .principle { display: flex; gap: 12px; }
-    .principle-icon { flex: 0 0 31px; display: grid; place-items: center; width: 31px; height: 31px; border: 1px solid rgba(167,139,250,.27); border-radius: 10px; color: #c7b4ff; background: rgba(167,139,250,.1); font-size: 14px; }
-    .principle strong { display: block; margin: 1px 0 3px; font-size: 13px; }
-    .principle small { display: block; color: var(--muted); font-size: 11px; line-height: 1.5; }
-    .bottom-cta { padding: 0 0 86px; }
-    .cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 25px; padding: 32px 36px; border: 1px solid rgba(167,139,250,.25); border-radius: 22px; background: radial-gradient(ellipse at 5% 0%, rgba(151,112,255,.17), transparent 55%), rgba(17,24,45,.85); }
-    .cta-inner h2 { font-size: clamp(24px, 3vw, 34px); }
-    .cta-inner p { margin: 8px 0 0; color: var(--muted); font-size: 13px; }
-    footer { border-top: 1px solid rgba(177,194,235,.1); color: var(--muted-meta); }
-    .footer-inner { min-height: 86px; display: flex; justify-content: space-between; align-items: center; gap: 18px; font-size: 11px; }
-    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
-    .footer-links a { color: #aab4cb; text-decoration: none; transition: color 180ms var(--ease-out); }
-    .footer-links a:hover { color: #fff; }
-    @media (max-width: 900px) {
-      .product-card { grid-column: span 3; }
-      .product-card:nth-child(n+4) { grid-column: span 3; min-height: 320px; }
-      .product-card:nth-child(5) { grid-column: 1 / -1; min-height: 0; }
-      .why-panel { grid-template-columns: 1fr; gap: 24px; }
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
     }
-    @media (max-width: 620px) {
-      .shell { width: min(100% - 30px, var(--max)); }
-      .nav { min-height: 64px; }
-      .nav-links { gap: 14px; font-size: 12px; }
-      .nav-links a:not(.nav-cta) { display: none; }
-      .hero { padding: 78px 0 55px; }
-      .hero-meta { gap: 10px 15px; margin-top: 31px; }
-      .section-head { display: block; }
-      .section-desc { margin-top: 13px; }
-      .products { padding-bottom: 72px; }
-      .product-grid { display: grid; grid-template-columns: 1fr; gap: 13px; }
-      .product-card, .product-card:nth-child(n+4), .product-card:nth-child(5) { grid-column: auto; min-height: 0; padding: 21px; }
-      .product-tagline { min-height: 0; }
-      .why { padding-bottom: 72px; }
-      .why-panel { padding: 26px 22px; }
-      .principles { grid-template-columns: 1fr; gap: 18px; }
-      .cta-inner { display: block; padding: 27px 23px; }
-      .cta-inner .button { margin-top: 20px; }
-      .footer-inner { align-items: flex-start; flex-direction: column; justify-content: center; padding: 22px 0; }
+    .hero-highlights span {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
     }
+    .hero-highlights i {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--emerald);
+      display: inline-block;
+    }
+    .suite-panel {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--surface-soft);
+    }
+    .suite-panel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .suite-icons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+    .suite-app {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 6px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--surface);
+      text-decoration: none;
+      text-align: center;
+      transition: border-color 160ms var(--ease-out), transform 160ms var(--ease-out);
+    }
+    .suite-app:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .suite-app:active { transform: scale(0.97); }
+    .suite-app img {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+    .suite-app span {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+    .suite-summary {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 10px 6px;
+      border: 1px dashed var(--line-strong);
+      border-radius: 10px;
+      background: transparent;
+      text-decoration: none;
+      color: var(--ink-secondary);
+      font-size: 11px;
+      font-weight: 700;
+      text-align: center;
+    }
+    .suite-summary strong { font-size: 16px; color: var(--ink); }
+
+    /* Catalog Toolbar */
+    .catalog-section {
+      padding: 8px 0 56px;
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 0 18px;
+    }
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .filter-pill {
+      height: 35px;
+      padding: 0 13px;
+      border: 1px solid var(--line-strong);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--ink-secondary);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out), border-color 160ms var(--ease-out), transform 140ms var(--ease-out);
+    }
+    .filter-pill:hover { border-color: var(--ink); color: var(--ink); }
+    .filter-pill:active { transform: scale(0.97); }
+    .filter-pill[aria-pressed="true"] {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #fff;
+    }
+    .toolbar-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .result-meta {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+    .view-switch {
+      display: inline-flex;
+      padding: 3px;
+      border: 1px solid var(--line-strong);
+      border-radius: 8px;
+      background: var(--surface);
+      gap: 2px;
+    }
+    .view-btn {
+      height: 28px;
+      padding: 0 10px;
+      border: none;
+      border-radius: 6px;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out);
+    }
+    .view-btn[aria-pressed="true"] {
+      background: var(--ink);
+      color: #fff;
+    }
+
+    /* Catalog Cards Grid */
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .app-card {
+      display: flex;
+      flex-direction: column;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--surface);
+      transition: border-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out), transform 180ms var(--ease-out);
+    }
+    .app-card:hover {
+      border-color: var(--line-strong);
+      box-shadow: 0 12px 28px rgba(17, 24, 39, 0.06);
+      transform: translateY(-2px);
+    }
+    @media (min-width: 1001px) {
+      .app-card:last-child:nth-child(3n+1) {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        gap: 24px;
+      }
+      .app-card:last-child:nth-child(3n+1) .app-footer {
+        margin-top: 0;
+        padding-top: 0;
+        border-top: none;
+        padding-left: 24px;
+        border-left: 1px solid var(--line);
+        min-width: 240px;
+      }
+    }
+    .app-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .app-ident {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+    .app-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid rgba(17, 24, 39, 0.08);
+      box-shadow: 0 4px 12px rgba(17, 24, 39, 0.08);
+    }
+    .app-code {
+      font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+    .app-name {
+      margin: 2px 0 0;
+      font-size: 18.5px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+    .app-cat {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    .app-badge {
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--surface-soft);
+      color: var(--ink-secondary);
+      font-size: 11px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .app-badge.is-free {
+      background: var(--emerald-soft);
+      border-color: #a7f3d0;
+      color: var(--emerald);
+    }
+    .app-tagline {
+      margin: 0 0 7px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .app-desc {
+      margin: 0 0 14px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.55;
+    }
+    .app-specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+    .spec-chip {
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--ink-secondary);
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .app-footer {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .app-meta-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+    .app-meta-line strong { color: var(--ink); font-weight: 700; }
+    .app-actions {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      height: 38px;
+      padding: 0 14px;
+      border-radius: 9px;
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 160ms var(--ease-out), border-color 160ms var(--ease-out), transform 140ms var(--ease-out);
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-primary {
+      background: var(--ink);
+      color: #fff;
+    }
+    .btn-primary:hover { background: #1f2937; }
+    .btn-secondary {
+      background: var(--surface);
+      border-color: var(--line-strong);
+      color: var(--ink);
+    }
+    .btn-secondary:hover { background: var(--surface-soft); border-color: var(--ink-muted); }
+
+    /* Catalog Directory Table View */
+    .catalog-table-wrap {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--surface);
+      overflow-x: auto;
+    }
+    .catalog-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      min-width: 720px;
+    }
+    .catalog-table th {
+      padding: 12px 16px;
+      text-align: left;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      background: var(--surface-soft);
+      border-bottom: 1px solid var(--line);
+    }
+    .catalog-table td {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: middle;
+      color: var(--ink-secondary);
+    }
+    .catalog-table tr:last-child td { border-bottom: none; }
+    .catalog-table tr:hover td { background: var(--surface-soft); }
+    .tbl-app {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .tbl-app img { width: 28px; height: 28px; border-radius: 7px; }
+    .tbl-actions {
+      display: inline-flex;
+      gap: 8px;
+      white-space: nowrap;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 44px 20px;
+      border: 1px dashed var(--line-strong);
+      border-radius: 14px;
+      background: var(--surface);
+    }
+    .empty-state p { margin: 0 0 14px; color: var(--ink-secondary); }
+
+    /* Indie Team Philosophy Section */
+    .team-section {
+      padding: 0 0 64px;
+    }
+    .team-panel {
+      padding: 34px 38px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: var(--surface);
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .team-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .team-panel h2 {
+      margin: 0 0 10px;
+      font-size: clamp(22px, 2.8vw, 30px);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+    }
+    .team-panel > div:first-child p {
+      margin: 0;
+      color: var(--ink-secondary);
+      font-size: 14px;
+    }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .team-item {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--surface-soft);
+    }
+    .team-item strong {
+      display: block;
+      font-size: 13.5px;
+      margin-bottom: 4px;
+    }
+    .team-item p {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+
+    /* Footer */
+    .catalog-footer {
+      border-top: 1px solid var(--line);
+      background: var(--surface);
+      padding: 36px 0 28px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--line);
+    }
+    .footer-brand p {
+      margin: 10px 0 0;
+      max-width: 280px;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+    }
+    .footer-col h4 {
+      margin: 0 0 10px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+    }
+    .footer-col ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 7px;
+      font-size: 13px;
+    }
+    .footer-col a {
+      text-decoration: none;
+      color: var(--ink-secondary);
+      transition: color 160ms var(--ease-out);
+    }
+    .footer-col a:hover { color: var(--ink); text-decoration: underline; }
+    .footer-bottom {
+      padding-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    /* Quick-View Spec Modal */
+    .backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 40;
+      background: rgba(17, 24, 39, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 200ms var(--ease-out);
+    }
+    .backdrop.open { opacity: 1; pointer-events: auto; }
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 200ms var(--ease-out);
+    }
+    .modal.open { opacity: 1; pointer-events: auto; }
+    .modal-panel {
+      width: min(560px, 100%);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: 0 24px 60px rgba(17, 24, 39, 0.2);
+      padding: 24px;
+      transform: scale(0.94);
+      transition: transform 240ms var(--ease-out);
+    }
+    .modal.open .modal-panel { transform: scale(1); }
+    .modal-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .modal-title-row { display: flex; align-items: center; gap: 14px; }
+    .modal-title-row img { width: 54px; height: 54px; border-radius: 13px; }
+    .modal-title-row h3 { margin: 2px 0 0; font-size: 21px; font-weight: 800; }
+    .icon-close {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 18px;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+    .icon-close:hover { background: var(--surface-soft); }
+    .modal-box {
+      padding: 13px 15px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: var(--surface-soft);
+      margin: 14px 0 18px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+    .modal-box strong { display: block; color: var(--ink); margin-bottom: 3px; }
+
+    @media (max-width: 1000px) {
+      .hero-card { grid-template-columns: 1fr; padding: 28px; }
+      .catalog-grid { grid-template-columns: repeat(2, 1fr); }
+      .app-card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        gap: 20px;
+      }
+      .app-card:last-child:nth-child(odd) .app-footer {
+        margin-top: 0;
+        padding-top: 0;
+        border-top: none;
+        padding-left: 20px;
+        border-left: 1px solid var(--line);
+        min-width: 220px;
+      }
+      .team-panel { grid-template-columns: 1fr; padding: 28px; }
+      .footer-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 640px) {
+      .container { width: min(var(--max), calc(100% - 28px)); }
+      .header-row { flex-wrap: wrap; padding: 10px 0; gap: 10px; }
+      .brand-sub { display: none; }
+      .search-wrap { order: 3; flex: 1 0 100%; max-width: none; }
+      .hero { padding: 22px 0 18px; }
+      .hero-card { padding: 22px; }
+      .suite-icons { grid-template-columns: repeat(2, 1fr); }
+      .catalog-grid { grid-template-columns: 1fr; }
+      .app-card:last-child:nth-child(odd) {
+        grid-column: auto;
+        display: flex;
+      }
+      .app-card:last-child:nth-child(odd) .app-footer {
+        padding-left: 0;
+        border-left: none;
+        padding-top: 14px;
+        border-top: 1px solid var(--line);
+        min-width: 0;
+      }
+      .team-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
@@ -216,149 +836,519 @@ twq('config','rhtpd');
   <!-- End X conversion tracking base code -->
 </head>
 <body>
-  <header class="site-header">
-    <div class="shell nav">
-      <a class="brand" href="#top" aria-label="Product collection home"><span class="brand-mark">P</span><span>Product Collection</span></a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#products">Products</a>
-        <a href="#about">About</a>
-        <a class="nav-cta" href="#products">Explore products <span aria-hidden="true">↓</span></a>
+  <header class="catalog-header">
+    <div class="container header-row">
+      <a class="brand" href="#top">
+        <span class="brand-mark">S</span>
+        <span>Software Catalog</span>
+        <span class="brand-sub">Developed by your trusted indie team</span>
+      </a>
+
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input class="search-input" id="searchInput" type="search" placeholder="Search catalog (macOS, PDF, WordPress, audio...)" aria-label="Search software catalog">
+        <button class="search-clear" id="searchClear" type="button" aria-label="Clear search">×</button>
+      </div>
+
+      <nav class="header-nav" aria-label="Main navigation">
+        <a href="#catalog">Catalog</a>
+        <a href="#team">Our Team</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
-    <section class="hero shell">
-      <div class="eyebrow"><span class="eyebrow-dot"></span> A collection of focused software</div>
-      <h1><span class="gradient-text">Small tools.</span><br>Less everyday friction.</h1>
-      <p class="hero-copy">Five focused products for people who want more control over their workspace, audio, files, storage and WordPress sites.</p>
-      <div class="hero-actions">
-        <a class="button button-primary" href="#products">Explore the products <span aria-hidden="true">↓</span></a>
-        <a class="button button-secondary" href="#about">What they're built for</a>
-      </div>
-      <div class="hero-meta" aria-label="Collection highlights">
-        <span><i></i> 5 focused products</span>
-        <span><i></i> Desktop and WordPress tools</span>
-        <span><i></i> Built around real workflows</span>
-      </div>
-    </section>
-
-    <section class="products shell" id="products">
-      <div class="section-head">
-        <div>
-          <div class="section-kicker">The collection</div>
-          <h2>Find the tool for the job.</h2>
-        </div>
-        <p class="section-desc">Each product has a clear purpose. Explore the details, see whether it fits your workflow, and visit its website to learn more.</p>
-      </div>
-
-      <div class="product-grid">
-        <article class="product-card findow">
-          <div class="product-top">
-            <img class="product-icon" src="assets/findow.webp" alt="Findow app icon" width="64" height="64">
-            <span class="product-index">01 / DESKTOP</span>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div>
+            <span class="eyebrow"><span class="eyebrow-dot"></span> Crafted by an independent software team</span>
+            <h1>One indie team. Seven focused tools.</h1>
+            <p class="hero-copy">A unified catalog of desktop utilities, a modular WordPress toolkit and fast web apps, developed and maintained in-house by your trusted indie team.</p>
+            <div class="hero-highlights">
+              <span><i></i> 7 applications in the catalog</span>
+              <span><i></i> macOS, Windows, Linux, WordPress &amp; Web</span>
+              <span><i></i> Built and supported directly</span>
+            </div>
           </div>
-          <div class="product-category">Window management · macOS</div>
-          <h3>Findow</h3>
-          <p class="product-tagline">Your windows, right where you need them.</p>
-          <p class="product-copy">Find any window, switch between saved workflows, and arrange your desktop with tiling or a scrolling strip. Keep your workspace under control without juggling separate tools.</p>
-          <div class="tags"><span class="tag">macOS 14+</span><span class="tag">Window switcher</span><span class="tag">Saved workflows</span></div>
-          <a class="product-link" href="https://findowmac.com/" target="_blank" rel="noopener noreferrer">Explore Findow <span aria-hidden="true">↗</span></a>
-        </article>
 
-        <article class="product-card earmix">
-          <div class="product-top">
-            <img class="product-icon" src="assets/earmix.webp" alt="Earmix app icon" width="64" height="64">
-            <span class="product-index">02 / DESKTOP</span>
+          <div class="suite-panel" aria-label="Catalog quick directory">
+            <div class="suite-panel-head">
+              <span>Complete Suite</span>
+              <span>7 Apps</span>
+            </div>
+            <div class="suite-icons">
+              <a class="suite-app" href="https://findowmac.com/" target="_blank" rel="noopener noreferrer">
+                <img src="assets/findow.webp" alt="Findow icon" width="36" height="36"><span>Findow</span>
+              </a>
+              <a class="suite-app" href="https://earmix.app/" target="_blank" rel="noopener noreferrer">
+                <img src="assets/earmix.webp" alt="Earmix icon" width="36" height="36"><span>Earmix</span>
+              </a>
+              <a class="suite-app" href="https://panestack.app/" target="_blank" rel="noopener noreferrer">
+                <img src="assets/panestack.webp" alt="PaneStack icon" width="36" height="36"><span>PaneStack</span>
+              </a>
+              <a class="suite-app" href="https://bytesweep.app/" target="_blank" rel="noopener noreferrer">
+                <img src="assets/bytesweep.webp" alt="ByteSweep Pro icon" width="36" height="36"><span>ByteSweep</span>
+              </a>
+              <a class="suite-app" href="https://togglework.app/" target="_blank" rel="noopener noreferrer">
+                <img src="assets/toggleworks.svg" alt="Toggleworks icon" width="36" height="36"><span>Toggleworks</span>
+              </a>
+              <a class="suite-app" href="https://docsi.si/" target="_blank" rel="noopener noreferrer">
+                <img src="assets/docsi.svg" alt="Docsi.si icon" width="36" height="36"><span>Docsi.si</span>
+              </a>
+              <a class="suite-app" href="https://imagecompressor.si/" target="_blank" rel="noopener noreferrer">
+                <img src="assets/imagecompressor.svg" alt="ImageCompressor.si icon" width="36" height="36"><span>ImageComp</span>
+              </a>
+              <a class="suite-summary" href="#catalog">
+                <strong>7</strong>
+                <span>Explore all ↓</span>
+              </a>
+            </div>
           </div>
-          <div class="product-category">Audio control · macOS</div>
-          <h3>Earmix</h3>
-          <p class="product-tagline">A volume for every app.</p>
-          <p class="product-copy">Give each Mac app and browser tab its own volume, equalizer and audio output. Automatically lower other sounds when a call starts, then bring them back when it ends.</p>
-          <div class="tags"><span class="tag">macOS 14.2+</span><span class="tag">Per-app audio</span><span class="tag">EQ and routing</span></div>
-          <a class="product-link" href="https://earmix.app/" target="_blank" rel="noopener noreferrer">Explore Earmix <span aria-hidden="true">↗</span></a>
-        </article>
-
-        <article class="product-card panestack">
-          <div class="product-top">
-            <img class="product-icon" src="assets/panestack.webp" alt="PaneStack app icon" width="64" height="64">
-            <span class="product-index">03 / DESKTOP</span>
-          </div>
-          <div class="product-category">File management · macOS</div>
-          <h3>PaneStack</h3>
-          <p class="product-tagline">A more flexible way to work with files.</p>
-          <p class="product-copy">A Finder alternative with up to 16 floating panes, multiple folder views, a library organized by file type, plain-language search and undo for file operations.</p>
-          <div class="tags"><span class="tag">macOS 14+</span><span class="tag">Up to 16 panes</span><span class="tag">Undo operations</span></div>
-          <a class="product-link" href="https://panestack.app/" target="_blank" rel="noopener noreferrer">Explore PaneStack <span aria-hidden="true">↗</span></a>
-        </article>
-
-        <article class="product-card bytesweep">
-          <div class="product-top">
-            <img class="product-icon" src="assets/bytesweep.webp" alt="ByteSweep Pro app icon" width="64" height="64">
-            <span class="product-index">04 / DESKTOP</span>
-          </div>
-          <div class="product-category">Storage analysis and cleanup</div>
-          <h3>ByteSweep Pro</h3>
-          <p class="product-tagline">Know where your storage went before you clean.</p>
-          <p class="product-copy">Visualize disk usage, find caches, duplicates and developer clutter, then review what can be removed. Cleanup creates a restore point so you can undo it.</p>
-          <div class="tags"><span class="tag">macOS</span><span class="tag">Windows</span><span class="tag">Linux</span></div>
-          <a class="product-link" href="https://bytesweep.app/" target="_blank" rel="noopener noreferrer">Explore ByteSweep <span aria-hidden="true">↗</span></a>
-        </article>
-
-        <article class="product-card toggleworks">
-          <div class="product-top">
-            <img class="product-icon" src="assets/toggleworks.svg" alt="Toggleworks app icon" width="64" height="64">
-            <span class="product-index">05 / WORDPRESS</span>
-          </div>
-          <div class="product-category">WordPress toolkit</div>
-          <h3>Toggleworks</h3>
-          <p class="product-tagline">More site tools. Fewer separate plugins.</p>
-          <p class="product-copy">A modular WordPress toolkit covering security, performance, SEO, backups, email, WooCommerce, content and agency workflows. Enable what your site needs; leave the rest off.</p>
-          <div class="tags"><span class="tag">WordPress</span><span class="tag">Modular features</span><span class="tag">WooCommerce tools</span></div>
-          <a class="product-link" href="https://togglework.app/" target="_blank" rel="noopener noreferrer">Explore Toggleworks <span aria-hidden="true">↗</span></a>
-        </article>
-      </div>
-    </section>
-
-    <section class="why shell" id="about">
-      <div class="why-panel">
-        <div>
-          <div class="section-kicker">Why this collection</div>
-          <h2>Useful software should feel clear, focused and dependable.</h2>
-          <p>These products tackle different everyday problems, but share the same approach: make the useful parts easy to reach, keep the experience understandable, and give people control over how they work.</p>
-        </div>
-        <div class="principles">
-          <div class="principle"><span class="principle-icon">◎</span><div><strong>Focused by design</strong><small>Each product starts with a specific problem to solve.</small></div></div>
-          <div class="principle"><span class="principle-icon">⌘</span><div><strong>Built for real workflows</strong><small>Practical features for work people do every day.</small></div></div>
-          <div class="principle"><span class="principle-icon">↗</span><div><strong>Room to grow</strong><small>Products keep evolving with updates and feedback.</small></div></div>
-          <div class="principle"><span class="principle-icon">✓</span><div><strong>Clear product choice</strong><small>Visit each product site for current features, pricing and requirements.</small></div></div>
         </div>
       </div>
     </section>
 
-    <section class="bottom-cta shell">
-      <div class="cta-inner">
-        <div>
-          <div class="section-kicker">Choose your next tool</div>
-          <h2>One of these might fit your workflow.</h2>
-          <p>Take a closer look at the product that solves a problem you have today.</p>
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="toolbar">
+          <div class="filter-pills" role="group" aria-label="Filter catalog by platform">
+            <button class="filter-pill" type="button" data-filter="all" aria-pressed="true">All Software (7)</button>
+            <button class="filter-pill" type="button" data-filter="macos" aria-pressed="false">macOS (3)</button>
+            <button class="filter-pill" type="button" data-filter="desktop" aria-pressed="false">Cross-Platform (1)</button>
+            <button class="filter-pill" type="button" data-filter="wordpress" aria-pressed="false">WordPress (1)</button>
+            <button class="filter-pill" type="button" data-filter="web" aria-pressed="false">Web Apps (2)</button>
+          </div>
+
+          <div class="toolbar-right">
+            <span class="result-meta" id="resultMeta">Showing 7 of 7 tools</span>
+            <div class="view-switch" role="group" aria-label="Catalog layout">
+              <button class="view-btn" type="button" data-view="grid" aria-pressed="true">Grid</button>
+              <button class="view-btn" type="button" data-view="table" aria-pressed="false">Index</button>
+            </div>
+          </div>
         </div>
-        <a class="button button-primary" href="#products">Browse all five products <span aria-hidden="true">↑</span></a>
+
+        <div id="catalogContainer"></div>
+      </div>
+    </section>
+
+    <section class="team-section" id="team">
+      <div class="container">
+        <div class="team-panel">
+          <div>
+            <div class="team-kicker">Shared Engineering Philosophy</div>
+            <h2>Developed from the ground up by one indie team.</h2>
+            <p>Every application in this catalog shares the same engineering standard: clear interfaces, practical defaults and honest documentation about how your data is handled.</p>
+          </div>
+          <div class="team-grid">
+            <div class="team-item">
+              <strong>Purpose-built scope</strong>
+              <p>Each app focuses on one job, from macOS window workflows to multi-pane file management and image optimization.</p>
+            </div>
+            <div class="team-item">
+              <strong>Transparent data handling</strong>
+              <p>Docsi.si runs locally in your browser without uploads; ByteSweep Pro keeps scans on-device; ImageCompressor.si deletes EU files within an hour.</p>
+            </div>
+            <div class="team-item">
+              <strong>Safety &amp; undo built in</strong>
+              <p>ByteSweep Pro creates seven-day restore points before cleanup, and PaneStack includes undo for file operations.</p>
+            </div>
+            <div class="team-item">
+              <strong>Direct indie support</strong>
+              <p>Each product site provides direct documentation, release details and access straight from the team that built it.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="shell footer-inner">
-      <span>© 2026 · Product Collection</span>
-      <div class="footer-links">
-        <a href="https://findowmac.com/" target="_blank" rel="noopener noreferrer">Findow</a>
-        <a href="https://earmix.app/" target="_blank" rel="noopener noreferrer">Earmix</a>
-        <a href="https://panestack.app/" target="_blank" rel="noopener noreferrer">PaneStack</a>
-        <a href="https://bytesweep.app/" target="_blank" rel="noopener noreferrer">ByteSweep</a>
-        <a href="https://togglework.app/" target="_blank" rel="noopener noreferrer">Toggleworks</a>
+  <footer class="catalog-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top"><span class="brand-mark">S</span><span>Software Catalog</span></a>
+          <p>Seven focused software tools built and maintained by your trusted independent team.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Desktop Software</h4>
+          <ul>
+            <li><a href="https://findowmac.com/" target="_blank" rel="noopener noreferrer">Findow</a></li>
+            <li><a href="https://earmix.app/" target="_blank" rel="noopener noreferrer">Earmix</a></li>
+            <li><a href="https://panestack.app/" target="_blank" rel="noopener noreferrer">PaneStack</a></li>
+            <li><a href="https://bytesweep.app/" target="_blank" rel="noopener noreferrer">ByteSweep Pro</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>WordPress &amp; Web</h4>
+          <ul>
+            <li><a href="https://togglework.app/" target="_blank" rel="noopener noreferrer">Toggleworks</a></li>
+            <li><a href="https://docsi.si/" target="_blank" rel="noopener noreferrer">Docsi.si</a></li>
+            <li><a href="https://imagecompressor.si/" target="_blank" rel="noopener noreferrer">ImageCompressor.si</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Browse by Platform</h4>
+          <ul>
+            <li><a href="#catalog" data-filter-link="macos">macOS Apps</a></li>
+            <li><a href="#catalog" data-filter-link="desktop">Windows &amp; Linux</a></li>
+            <li><a href="#catalog" data-filter-link="wordpress">WordPress Plugin</a></li>
+            <li><a href="#catalog" data-filter-link="web">Browser Tools</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 · Built by your trusted indie software team</span>
+        <span>All 7 catalog applications</span>
       </div>
     </div>
   </footer>
+
+  <div class="backdrop" id="backdrop"></div>
+  <div class="modal" id="specModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-panel">
+      <div class="modal-top">
+        <div class="modal-title-row">
+          <img id="modalIcon" src="" alt="" width="54" height="54">
+          <div>
+            <div class="app-cat" id="modalCat"></div>
+            <h3 id="modalTitle"></h3>
+          </div>
+        </div>
+        <button class="icon-close" id="closeModalBtn" type="button" aria-label="Close specifications">×</button>
+      </div>
+      <p class="app-tagline" id="modalTagline"></p>
+      <p class="app-desc" id="modalDesc"></p>
+      <div class="app-specs" id="modalSpecs"></div>
+      <div class="modal-box">
+        <strong>Architecture &amp; data handling</strong>
+        <span id="modalPrivacy"></span>
+      </div>
+      <a class="btn btn-primary" id="modalVisit" href="#" target="_blank" rel="noopener noreferrer" style="width:100%;">Open Product Website ↗</a>
+    </div>
+  </div>
+
+  <script>
+    const APPS = [
+      {
+        id: 'findow',
+        code: 'APP-01',
+        name: 'Findow',
+        category: 'macos',
+        categoryLabel: 'Window Management',
+        platform: 'macOS 14+',
+        badge: 'Native macOS',
+        free: false,
+        icon: 'assets/findow.webp',
+        tagline: 'Your windows, right where you need them.',
+        description: 'Find any window, switch between saved workflows, and arrange your desktop with tiling or a scrolling strip.',
+        specs: ['macOS 14+', 'Window switcher', 'Saved workflows'],
+        model: 'Native desktop',
+        privacy: 'Runs natively on macOS 14+. Visit findowmac.com for current details and downloads.',
+        url: 'https://findowmac.com/'
+      },
+      {
+        id: 'earmix',
+        code: 'APP-02',
+        name: 'Earmix',
+        category: 'macos',
+        categoryLabel: 'Audio Control',
+        platform: 'macOS 14.2+',
+        badge: 'Native macOS',
+        free: false,
+        icon: 'assets/earmix.webp',
+        tagline: 'A volume for every app.',
+        description: 'Give each Mac app and browser tab its own volume, equalizer and audio output, with automatic call ducking.',
+        specs: ['macOS 14.2+', 'Per-app audio', 'EQ & routing'],
+        model: 'Native desktop',
+        privacy: 'Runs natively on macOS 14.2+. Visit earmix.app for current details and supported integrations.',
+        url: 'https://earmix.app/'
+      },
+      {
+        id: 'panestack',
+        code: 'APP-03',
+        name: 'PaneStack',
+        category: 'macos',
+        categoryLabel: 'File Management',
+        platform: 'macOS 14+',
+        badge: 'Native macOS',
+        free: false,
+        icon: 'assets/panestack.webp',
+        tagline: 'A more flexible way to work with files.',
+        description: 'A Finder alternative with up to 16 floating panes, multiple folder views, a type-grouped library, plain-language search and operation undo.',
+        specs: ['macOS 14+', 'Up to 16 panes', 'Undo operations'],
+        model: 'Native desktop',
+        privacy: 'Runs natively on macOS 14+ with undo support for file operations. Visit panestack.app for details.',
+        url: 'https://panestack.app/'
+      },
+      {
+        id: 'bytesweep',
+        code: 'APP-04',
+        name: 'ByteSweep Pro',
+        category: 'desktop',
+        categoryLabel: 'Storage Cleanup',
+        platform: 'macOS, Windows, Linux',
+        badge: '7-Day Undo',
+        free: false,
+        icon: 'assets/bytesweep.webp',
+        tagline: 'Know where your storage went before you clean.',
+        description: 'Visualize disk usage and separate caches, duplicates and developer clutter into safe-to-clear, review-first and keep groups with restore points.',
+        specs: ['macOS / Win / Linux', 'Restore points', 'Local scan'],
+        model: 'Cross-platform desktop',
+        privacy: 'Website documentation states files remain on your device and are not uploaded; cleanup creates seven-day restore points.',
+        url: 'https://bytesweep.app/'
+      },
+      {
+        id: 'toggleworks',
+        code: 'APP-05',
+        name: 'Toggleworks',
+        category: 'wordpress',
+        categoryLabel: 'WordPress Toolkit',
+        platform: 'WordPress',
+        badge: 'Modular Plugin',
+        free: false,
+        icon: 'assets/toggleworks.svg',
+        tagline: 'More site tools. Fewer separate plugins.',
+        description: 'A modular WordPress toolkit covering security, performance, SEO, backups, email, WooCommerce, content and agency workflows.',
+        specs: ['WordPress', 'Modular toggles', 'WooCommerce'],
+        model: 'WordPress plugin',
+        privacy: 'Runs inside your WordPress installation; enable only the modules your site needs.',
+        url: 'https://togglework.app/'
+      },
+      {
+        id: 'docsi',
+        code: 'APP-06',
+        name: 'Docsi.si',
+        category: 'web',
+        categoryLabel: 'Document & Media Utilities',
+        platform: 'Web Browser',
+        badge: 'Free · Local',
+        free: true,
+        icon: 'assets/docsi.svg',
+        tagline: '1,065 browser tools with no uploads or watermarks.',
+        description: 'Edit, merge, split, compress, convert and sign PDFs, plus image, video and audio tools executed locally in your browser.',
+        specs: ['WebAssembly', 'No file uploads', 'Offline-capable'],
+        model: 'Client-side web app',
+        privacy: 'Documentation states tools run locally inside your browser tab via WebAssembly without uploads, sign-up or watermarks, and work offline.',
+        url: 'https://docsi.si/'
+      },
+      {
+        id: 'imagecompressor',
+        code: 'APP-07',
+        name: 'ImageCompressor.si',
+        category: 'web',
+        categoryLabel: 'Image Optimization',
+        platform: 'Web Browser',
+        badge: 'Free · 287 Tools',
+        free: true,
+        icon: 'assets/imagecompressor.svg',
+        tagline: 'Compress, convert, resize and optimize images online.',
+        description: 'Compress images to an exact KB, convert across 100+ formats, resize, crop, remove backgrounds and optimize whole websites without sign-up.',
+        specs: ['287 free tools', '100+ formats', 'No sign-up'],
+        model: 'EU-hosted web service',
+        privacy: 'Images transfer over encrypted connections to EU servers; originals are not retained and generated results delete automatically within one hour.',
+        url: 'https://imagecompressor.si/'
+      }
+    ];
+
+    let activeFilter = 'all';
+    let viewMode = 'grid';
+    let searchQuery = '';
+
+    const containerEl = document.getElementById('catalogContainer');
+    const resultMetaEl = document.getElementById('resultMeta');
+    const searchInput = document.getElementById('searchInput');
+    const searchClear = document.getElementById('searchClear');
+    const backdropEl = document.getElementById('backdrop');
+    const specModalEl = document.getElementById('specModal');
+
+    function getFilteredApps() {
+      const q = searchQuery.trim().toLowerCase();
+      return APPS.filter(app => {
+        if (activeFilter !== 'all' && app.category !== activeFilter) return false;
+        if (!q) return true;
+        const text = [app.name, app.categoryLabel, app.platform, app.tagline, app.description, app.model, ...app.specs].join(' ').toLowerCase();
+        return text.includes(q);
+      });
+    }
+
+    function renderCatalog() {
+      const items = getFilteredApps();
+      resultMetaEl.textContent = `Showing ${items.length} of ${APPS.length} tools`;
+
+      if (items.length === 0) {
+        containerEl.innerHTML = `
+          <div class="empty-state">
+            <p>No tools matched "${searchQuery.replace(/[<>&"]/g, '')}".</p>
+            <button class="btn btn-secondary" type="button" id="resetBtn">Reset catalog filters</button>
+          </div>
+        `;
+        document.getElementById('resetBtn').addEventListener('click', () => {
+          setFilter('all');
+          searchQuery = '';
+          searchInput.value = '';
+          searchClear.classList.remove('visible');
+          renderCatalog();
+        });
+        return;
+      }
+
+      if (viewMode === 'table') {
+        containerEl.innerHTML = `
+          <div class="catalog-table-wrap">
+            <table class="catalog-table">
+              <thead>
+                <tr>
+                  <th>Application</th>
+                  <th>Category</th>
+                  <th>Platform</th>
+                  <th>Delivery Model</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${items.map(app => `
+                  <tr>
+                    <td>
+                      <div class="tbl-app">
+                        <img src="${app.icon}" alt="${app.name} icon" width="28" height="28">
+                        <span>${app.name}</span>
+                      </div>
+                    </td>
+                    <td>${app.categoryLabel}</td>
+                    <td>${app.platform}</td>
+                    <td>${app.model}</td>
+                    <td>
+                      <div class="tbl-actions">
+                        <button class="btn btn-secondary" type="button" data-spec="${app.id}" style="height:32px;padding:0 10px;font-size:12px;">Specs</button>
+                        <a class="btn btn-primary" href="${app.url}" target="_blank" rel="noopener noreferrer" style="height:32px;padding:0 12px;font-size:12px;">Open ↗</a>
+                      </div>
+                    </td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+        return;
+      }
+
+      containerEl.innerHTML = `
+        <div class="catalog-grid">
+          ${items.map(app => `
+            <article class="app-card">
+              <div>
+                <div class="app-top">
+                  <div class="app-ident">
+                    <img class="app-icon" src="${app.icon}" alt="${app.name} app icon" width="56" height="56">
+                    <div>
+                      <div class="app-code">${app.code}</div>
+                      <h2 class="app-name">${app.name}</h2>
+                      <div class="app-cat">${app.categoryLabel}</div>
+                    </div>
+                  </div>
+                  <span class="app-badge ${app.free ? 'is-free' : ''}">${app.badge}</span>
+                </div>
+                <p class="app-tagline">${app.tagline}</p>
+                <p class="app-desc">${app.description}</p>
+                <div class="app-specs">
+                  ${app.specs.map(s => `<span class="spec-chip">${s}</span>`).join('')}
+                </div>
+              </div>
+              <div class="app-footer">
+                <div class="app-meta-line">
+                  <span>Platform</span>
+                  <strong>${app.platform}</strong>
+                </div>
+                <div class="app-actions">
+                  <a class="btn btn-primary" href="${app.url}" target="_blank" rel="noopener noreferrer">Open ${app.name} ↗</a>
+                  <button class="btn btn-secondary" type="button" data-spec="${app.id}">Specs</button>
+                </div>
+              </div>
+            </article>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function setFilter(filter) {
+      activeFilter = filter;
+      document.querySelectorAll('.filter-pill').forEach(btn => {
+        btn.setAttribute('aria-pressed', btn.dataset.filter === filter ? 'true' : 'false');
+      });
+      renderCatalog();
+    }
+
+    function setView(mode) {
+      viewMode = mode;
+      document.querySelectorAll('.view-btn').forEach(btn => {
+        btn.setAttribute('aria-pressed', btn.dataset.view === mode ? 'true' : 'false');
+      });
+      renderCatalog();
+    }
+
+    function openSpecModal(id) {
+      const app = APPS.find(item => item.id === id);
+      if (!app) return;
+      document.getElementById('modalIcon').src = app.icon;
+      document.getElementById('modalIcon').alt = `${app.name} app icon`;
+      document.getElementById('modalCat').textContent = `${app.code} · ${app.categoryLabel} · ${app.platform}`;
+      document.getElementById('modalTitle').textContent = app.name;
+      document.getElementById('modalTagline').textContent = app.tagline;
+      document.getElementById('modalDesc').textContent = app.description;
+      document.getElementById('modalSpecs').innerHTML = app.specs.map(s => `<span class="spec-chip">${s}</span>`).join('');
+      document.getElementById('modalPrivacy').textContent = app.privacy;
+      document.getElementById('modalVisit').href = app.url;
+      backdropEl.classList.add('open');
+      specModalEl.classList.add('open');
+      specModalEl.setAttribute('aria-hidden', 'false');
+    }
+
+    function closeSpecModal() {
+      specModalEl.classList.remove('open');
+      specModalEl.setAttribute('aria-hidden', 'true');
+      backdropEl.classList.remove('open');
+    }
+
+    document.querySelectorAll('.filter-pill').forEach(btn => {
+      btn.addEventListener('click', () => setFilter(btn.dataset.filter));
+    });
+
+    document.querySelectorAll('.view-btn').forEach(btn => {
+      btn.addEventListener('click', () => setView(btn.dataset.view));
+    });
+
+    document.querySelectorAll('[data-filter-link]').forEach(link => {
+      link.addEventListener('click', () => setFilter(link.dataset.filterLink));
+    });
+
+    searchInput.addEventListener('input', () => {
+      searchQuery = searchInput.value;
+      searchClear.classList.toggle('visible', searchQuery.length > 0);
+      renderCatalog();
+    });
+
+    searchClear.addEventListener('click', () => {
+      searchQuery = '';
+      searchInput.value = '';
+      searchClear.classList.remove('visible');
+      searchInput.focus();
+      renderCatalog();
+    });
+
+    containerEl.addEventListener('click', e => {
+      const btn = e.target.closest('[data-spec]');
+      if (btn) openSpecModal(btn.dataset.spec);
+    });
+
+    document.getElementById('closeModalBtn').addEventListener('click', closeSpecModal);
+    backdropEl.addEventListener('click', closeSpecModal);
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeSpecModal();
+    });
+
+    renderCatalog();
+  </script>
 </body>
 </html>
