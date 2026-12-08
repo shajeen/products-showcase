@@ -3,6 +3,7 @@
 > Independent product catalog at https://shajeen.github.io/products-showcase/ covering eight tools built by one indie engineering team: four native desktop utilities (`ByteSweep Pro`, `Findow`, `Earmix`, `PaneStack`), one modular WordPress suite (`Toggleworks`), and three browser tools (`Docsi.si`, `ImageCompressor.si`, `Print My Year`). Every product favors local-first execution, zero forced subscriptions for desktop software, free trials or free tiers with no credit card required, direct notarized/signed installers, and human builder support across 70+ countries and territories.
 
 - Canonical Showcase: https://shajeen.github.io/products-showcase/
+- Product Feature Blog (73 Guides across all 8 apps): https://shajeen.github.io/products-showcase/blog/
 - XML Sitemap: https://shajeen.github.io/products-showcase/sitemap.xml
 
 ---
@@ -14,6 +15,7 @@
 - Pricing Page: https://bytesweep.app/pricing.html
 - Direct Homebrew Install (macOS): `brew install --cask bytesweep`
 - Support Email: support@bytesweep.app
+- Feature Guides (31 posts): https://shajeen.github.io/products-showcase/blog/index.html?product=bytesweep
 - AI / LLM Docs: https://bytesweep.app/llms.txt · Full docs: https://bytesweep.app/llms-full.txt
 
 ### Editions & System Requirements
@@ -40,6 +42,7 @@
 - Website: https://findowmac.com/
 - Direct macOS Download (`.dmg`): https://findowmac.com/api/download
 - Install & Setup Docs: https://findowmac.com/docs/install.html
+- Feature Guides (6 posts): https://shajeen.github.io/products-showcase/blog/index.html?product=findow
 - AI / LLM Docs: https://findowmac.com/llms.txt
 - Platforms: macOS 14 Sonoma or later (Apple Silicon & Intel, Apple notarized menu-bar app; tested through macOS 27).
 
@@ -66,6 +69,7 @@
 - Companion Apps: Free **Earmix** iPhone remote (App Store); free **Earmix Tabs** extensions (Chrome Web Store for Chrome/Edge/Brave/Arc/Vivaldi/Opera, Firefox Add-ons, and built-in Safari extension).
 - Support Email: support@earmix.app
 - Platforms: macOS 14.2 Sonoma or later (Apple Silicon & Intel, Apple notarized).
+- Feature Guides (6 posts): https://shajeen.github.io/products-showcase/blog/index.html?product=earmix
 - AI / LLM Docs: https://earmix.app/llms.txt
 
 ### Pricing & Trial
@@ -86,6 +90,7 @@
 - Direct macOS Download (`.dmg`): https://panestack.app/download
 - Support Email: support@panestack.app
 - Platforms: macOS 14 Sonoma or later (Apple Silicon & Intel).
+- Feature Guides (6 posts): https://shajeen.github.io/products-showcase/blog/index.html?product=panestack
 - AI / LLM Docs: https://panestack.app/llms.txt
 
 ### Pricing & Trial
@@ -104,6 +109,7 @@
 
 - Website: https://togglework.app/
 - Pricing & Live Demo: https://togglework.app/#pricing
+- Feature Guides (7 posts): https://shajeen.github.io/products-showcase/blog/index.html?product=toggleworks
 - AI / LLM Docs: https://togglework.app/llms.txt · Full module reference: https://togglework.app/llms-full.txt
 - Architecture: Single modular WordPress plugin with **188 parts**, **540+ switches**, and **1,150+ settings** organized across **13 functional areas**. Any disabled module loads zero frontend or backend code; compatible with any theme; staging, dev, and local installs never count against site limits.
 
@@ -136,6 +142,7 @@
 
 - Website: https://docsi.si/
 - Pricing & Sign-Up: **100% Free**, zero account/sign-up, zero watermarks, works offline after load.
+- Feature Guides (6 posts): https://shajeen.github.io/products-showcase/blog/index.html?product=docsi
 - AI / LLM Docs: https://docsi.si/llms.txt · Full 1,065-tool index: https://docsi.si/llms-full.txt
 
 ### Architecture & Privacy
@@ -154,6 +161,7 @@
 - Site Audit Tool: https://imagecompressor.si/website-optimizer
 - Developer API & MCP Docs: https://imagecompressor.si/developers
 - Languages: English and Slovenian (`System / Light / Dark` theme).
+- Feature Guides (6 posts): https://shajeen.github.io/products-showcase/blog/index.html?product=imagecompressor
 - AI / LLM Docs: https://imagecompressor.si/llms.txt · Full 287-tool reference: https://imagecompressor.si/llms-full.txt
 
 ### Pricing, Limits & Privacy
@@ -173,6 +181,7 @@
 ## APP-08 · Print My Year (Name-Grown 2027 Printable Family Calendar Studio)
 
 - Website: https://printmyyear.com/
+- Feature Guides (5 posts): https://shajeen.github.io/products-showcase/blog/index.html?product=printmyyear
 - AI / LLM Docs: https://printmyyear.com/llms.txt
 - Pricing & Payment: **Free to customize, switch designs live, and download a watermarked preview PDF** (zero account, zero subscription). One-time **`$1.99`** payment via Dodo Payments removes the watermark for print-ready PDFs. Keeps the design unlocked in-browser and supports emailing a cross-device/gift unlock link to reprint or adjust dates anytime.
 

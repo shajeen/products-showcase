@@ -1481,6 +1481,7 @@ twq('config','rhtpd');
 
       <nav class="header-nav" aria-label="Main navigation">
         <a href="#catalog">Tools</a>
+        <a href="blog/index.html">Blog (73)</a>
         <a href="#team">Team</a>
       </nav>
     </div>
@@ -1633,6 +1634,7 @@ twq('config','rhtpd');
             <li><a href="#catalog" data-filter-link="desktop">Windows &amp; Linux</a></li>
             <li><a href="#catalog" data-filter-link="wordpress">WordPress Plugin</a></li>
             <li><a href="#catalog" data-filter-link="web">Browser Tools</a></li>
+            <li><a href="blog/index.html">Product Blog (73 Guides)</a></li>
             <li><a href="llms.txt">AI / LLM Catalog (llms.txt)</a></li>
           </ul>
         </div>
@@ -2315,6 +2317,11 @@ twq('config','rhtpd');
       }
     });
 
+    const GUIDE_COUNTS = {
+      bytesweep: 31, findow: 6, earmix: 6, panestack: 6,
+      toggleworks: 7, docsi: 6, imagecompressor: 6, printmyyear: 5
+    };
+
     function getFilteredApps() {
       const q = searchQuery.trim().toLowerCase();
       return APPS.filter(app => {
@@ -2373,6 +2380,7 @@ twq('config','rhtpd');
                 <div class="app-value-note"><strong>Why it helps:</strong> ${app.valueLine}</div>
                 <div class="app-specs">
                   ${app.specs.map(s => `<span class="spec-chip">${s}</span>`).join('')}
+                  <a class="spec-chip" href="blog/index.html?product=${app.id}" style="background:var(--accent-soft);color:var(--accent);text-decoration:none;">${GUIDE_COUNTS[app.id]} feature guides →</a>
                 </div>
                 <div class="app-footer">
                   <div class="app-price-row">
