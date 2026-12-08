@@ -1,0 +1,77 @@
+# Software Catalog — Eight Focused Indie Tools
+
+> Independent software catalog at https://shajeen.github.io/products-showcase/ featuring eight native desktop utilities (macOS, Windows, Linux), a modular WordPress toolkit, and privacy-first browser suites with one-time desktop licenses from $9.99, free trials (1–3 days), no forced Electron bloat or desktop subscriptions, and tools used across 70 countries and territories.
+
+- Catalog URL: https://shajeen.github.io/products-showcase/
+- Sitemap: https://shajeen.github.io/products-showcase/sitemap.xml
+
+## Desktop & Cross-Platform Software
+
+### APP-01 · ByteSweep Pro (Storage Cleanup)
+- Website: https://bytesweep.app/
+- Direct Downloads: https://bytesweep.app/download.html
+- Pricing Page: https://bytesweep.app/pricing.html
+- Homebrew (macOS): `brew install --cask bytesweep`
+- Platforms: macOS, Windows, Linux (plus free CLI; iOS/Android & Mac App Store editions also listed on bytesweep.app)
+- Pricing & Trial: $29.99 one-time license; 3-day free scan trial; CLI is free
+- Core Value: Visualizes disk usage and separates safe Xcode, Docker, Homebrew, and npm build caches from duplicates and personal files, with local on-device scans (zero file uploads) and 7-day restore points.
+
+### APP-02 · Findow (Window Management)
+- Website: https://findowmac.com/
+- Direct macOS Download (.dmg): https://findowmac.com/api/download
+- Pricing Page: https://findowmac.com/#pricing
+- Install & CLI Docs: https://findowmac.com/docs/install.html
+- Platforms: macOS 14+ (Apple Silicon & Intel, notarized `.dmg`)
+- Pricing & Trial: $9.99 one-time Holiday offer (regular $19.99); 1-day free trial + 14-day refund
+- Core Value: Replaces separate window switchers, tiling managers, and workspace savers in one native Mac app — instant window lookup, side-by-side tiling, scrolling strip, saved multi-monitor workspaces + Chrome/Arc/Brave/Edge tab sets, auto-switching rules, and screen-sharing privacy controls.
+
+### APP-03 · Earmix (Audio Control)
+- Website: https://earmix.app/
+- Direct macOS Download (.dmg): https://earmix.app/download/Earmix.dmg
+- Pricing Page: https://earmix.app/#pricing
+- Platforms: macOS 14.2+ (plus free iPhone remote app and Chrome/Firefox Earmix Tabs extensions)
+- Pricing & Trial: $12.99 one-time Early-bird offer (regular $49); 1-day free trial + 14-day refund
+- Core Value: Independent per-app and per-browser-tab volume sliders, per-app equalizer and output routing, and automatic call ducking that lowers background music while keeping calls crisp.
+
+### APP-04 · PaneStack (File Management)
+- Website: https://panestack.app/
+- Direct macOS Download (.dmg): https://panestack.app/download
+- Pricing Page: https://panestack.app/#pricing
+- Platforms: macOS 14+
+- Pricing & Trial: $9.99 one-time license; 1-day free trial
+- Core Value: Native macOS Finder alternative supporting up to 16 open floating folder panes, multiple view modes, file-type grouping, plain-language search, and one-click undo for file moves and operations.
+
+## WordPress Plugin
+
+### APP-05 · Toggleworks (WordPress Toolkit)
+- Website: https://togglework.app/
+- Pricing & Plans: https://togglework.app/#pricing
+- Platform: WordPress
+- Pricing & Access: From $26/yr or $69 once lifetime (1 live site); Freelancer 5 sites ($69/yr or $179 once); Studio 25 sites ($109/yr or $309 once); staging and local copies always free
+- Core Value: One modular WordPress plugin with 188 toggleable modules across WebP/performance, SEO, security, backups, SMTP/logs, WooCommerce, and agency cleanup so sites enable only what they need without bloated multi-plugin stacks.
+
+## Web Utilities & Studios
+
+### APP-06 · Docsi.si (Document & Media Utilities)
+- Website: https://docsi.si/
+- Platform: Web Browser
+- Pricing & Access: Free; no sign-up, no file uploads, no watermarks
+- Core Value: 1,065 tools executed locally inside your browser tab via WebAssembly — merge, split, compress, convert, edit, and sign PDFs plus image, audio, and video tools that work offline with zero server uploads.
+
+### APP-07 · ImageCompressor.si (Image Optimization)
+- Website: https://imagecompressor.si/
+- Platform: Web Browser
+- Pricing & Access: Free; zero sign-up required
+- Core Value: 287 online tools to compress images to an exact KB target, convert across 100+ formats, resize, crop, remove backgrounds, and optimize websites over encrypted EU connections with automatic 1-hour deletion and zero original retention.
+
+### APP-08 · Print My Year (Printable 2027 Calendar)
+- Website: https://printmyyear.com/
+- Platform: Web Browser
+- Pricing & Access: Free to design and download watermarked preview PDF; $1.99 one-time payment via Dodo Payments to unlock print-ready vector PDF (no account, no subscription)
+- Core Value: Personalised 2027 printable calendar with 54 generative artwork designs grown uniquely from your family name, birthday/milestone markers, public holidays for 200+ countries, religious dates (Islamic, Hindu, Chinese, Jewish), 79 languages, and local in-browser photo/PDF generation (photos never upload; A4, US Letter, A5, and A3 output).
+
+## Team Standards
+- Native speed with zero-bloat architecture (macOS 14+ native binaries, lean CLI, modular single-plugin WordPress suite).
+- Reversible safety before edits/deletes (ByteSweep 7-day restore points; PaneStack undo support).
+- Local-first privacy (in-tab WebAssembly PDFs on Docsi.si, local photo rendering on Print My Year, on-device storage scans on ByteSweep Pro).
+- Users and customers across 70 countries and territories with direct engineering support.
