@@ -3,6 +3,7 @@
 > Independent product catalog at https://shajeen.github.io/products-showcase/ covering eight tools built by one indie engineering team: four native desktop utilities (`ByteSweep Pro`, `Findow`, `Earmix`, `PaneStack`), one modular WordPress suite (`Toggleworks`), and three browser tools (`Docsi.si`, `ImageCompressor.si`, `Print My Year`). Every product favors local-first execution, zero forced subscriptions for desktop software, free trials or free tiers with no credit card required, direct notarized/signed installers, and human builder support across 70+ countries and territories.
 
 - Canonical Showcase: https://shajeen.github.io/products-showcase/
+- Full Combined AI Reference (All 8 Apps + 73 Guides): https://shajeen.github.io/products-showcase/llms-full.txt
 - Product Feature Blog (73 Guides across all 8 apps): https://shajeen.github.io/products-showcase/blog/
 - XML Sitemap: https://shajeen.github.io/products-showcase/sitemap.xml
 
@@ -27,7 +28,7 @@
 - **ByteSweep CLI (`bsweep`)**: `curl -fsSL https://bytesweep.app/install-cli.sh | sudo sh` (macOS/Linux/Unix) and PowerShell for Windows. Runs locally and over SSH completely free on any machine.
 
 ### Pricing & Trial
-- **One-time desktop licence**: `$29.99` per computer (volume tiers 1–500 keys; works on macOS Pro, Windows, or Linux). Student, teacher, NGO, and open-source discounts via `support@bytesweep.app`.
+- **One-time desktop licence**: `$15` per computer (`50%` off regular `$29.99` until `2026-12-31`; `≈₹1,400` in India; volume tiers 1–500 keys; works on macOS Pro, Windows, or Linux). Student, teacher, NGO, and open-source discounts via `support@bytesweep.app`.
 - **Checkout & refunds**: Dodo Payments (Card, Apple Pay, Google Pay, UPI, PayPal, WeChat Pay, Alipay) in local currency; 14-day money-back guarantee.
 - **3-day full scan trial**: Free to scan disks/folders, inspect all verdicts, monitor processes/history, review startup/privacy permissions, check app updates, scan for deleted files, and run Undo even after trial expires.
 

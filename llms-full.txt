@@ -1,0 +1,1198 @@
+# Software Catalog — Eight Focused Indie Tools
+
+> Independent product catalog at https://shajeen.github.io/products-showcase/ covering eight tools built by one indie engineering team: four native desktop utilities (`ByteSweep Pro`, `Findow`, `Earmix`, `PaneStack`), one modular WordPress suite (`Toggleworks`), and three browser tools (`Docsi.si`, `ImageCompressor.si`, `Print My Year`). Every product favors local-first execution, zero forced subscriptions for desktop software, free trials or free tiers with no credit card required, direct notarized/signed installers, and human builder support across 70+ countries and territories.
+
+- Canonical Showcase: https://shajeen.github.io/products-showcase/
+- Full Combined AI Reference (All 8 Apps + 73 Guides): https://shajeen.github.io/products-showcase/llms-full.txt
+- Product Feature Blog (73 Guides across all 8 apps): https://shajeen.github.io/products-showcase/blog/
+- XML Sitemap: https://shajeen.github.io/products-showcase/sitemap.xml
+
+---
+
+## APP-01 · ByteSweep Pro (Disk Cleaner, Duplicate Finder, System Monitor & Local Transfer)
+
+- Website: https://bytesweep.app/
+- Download Page: https://bytesweep.app/download.html
+- Pricing Page: https://bytesweep.app/pricing.html
+- Direct Homebrew Install (macOS): `brew install --cask bytesweep`
+- Support Email: support@bytesweep.app
+- Feature Guides (31 posts): https://shajeen.github.io/products-showcase/blog/index.html?product=bytesweep
+- AI / LLM Docs: https://bytesweep.app/llms.txt · Full docs: https://bytesweep.app/llms-full.txt
+
+### Editions & System Requirements
+- **ByteSweep Pro for Mac (`v3.3.0`)**: Full feature set (`ByteSweep-3.3.0.dmg`, signed & notarized by Apple), macOS 14 Sonoma or later (Apple Silicon & Intel). Legacy builds (`v1.2.3`) available separately for Apple Silicon and Intel Macs on macOS 11–13 (Big Sur, Monterey, Ventura).
+- **ByteSweep for Mac (Mac App Store edition)**: Sandboxed cleaning essentials for macOS 14+. Bought separately in the Mac App Store (`$9.99` sale until 4 January 2027, regular `$14.99`; free to scan).
+- **ByteSweep for Windows**: `Bytesweep: PC Cleaner & Transfer` on the Microsoft Store (64-bit Windows 10/11, no admin rights required; unlocked with a website licence key).
+- **ByteSweep for Linux (`v3.3.0`)**: Native `.deb`, `.rpm`, and AppImage for 64-bit Intel, AMD, and ARM (signed with public key; unlocked with a website licence key). Knows package caches (`apt`, `dnf`), old Snap revisions, and systemd journal cleanup.
+- **ByteSweep: Clean & Transfer for iPhone & Android**: Swipe photo cleaner (left delete / right keep), duplicate & large video finder, and unused Android app finder. iOS 17+ / Android 11+. Free up to 1 GB and 30 items, then `$0.99` in-app purchase (sale until 4 January 2027, regular `$4.99`).
+- **ByteSweep CLI (`bsweep`)**: `curl -fsSL https://bytesweep.app/install-cli.sh | sudo sh` (macOS/Linux/Unix) and PowerShell for Windows. Runs locally and over SSH completely free on any machine.
+
+### Pricing & Trial
+- **One-time desktop licence**: `$15` per computer (`50%` off regular `$29.99` until `2026-12-31`; `≈₹1,400` in India; volume tiers 1–500 keys; works on macOS Pro, Windows, or Linux). Student, teacher, NGO, and open-source discounts via `support@bytesweep.app`.
+- **Checkout & refunds**: Dodo Payments (Card, Apple Pay, Google Pay, UPI, PayPal, WeChat Pay, Alipay) in local currency; 14-day money-back guarantee.
+- **3-day full scan trial**: Free to scan disks/folders, inspect all verdicts, monitor processes/history, review startup/privacy permissions, check app updates, scan for deleted files, and run Undo even after trial expires.
+
+### Features & Privacy
+- **Three-bay safe triage**: Separates findings into **(1) Safe to clear** (pre-ticked caches, Xcode/Docker/Homebrew/npm dev clutter, temporary files, Windows/macOS/Linux update leftovers), **(2) Review first** (unticked downloads, phone backups, content duplicates), and **(3) Keep** (photos, apps, documents, OS — never touched automatically).
+- **7-day restore points & folder organizer**: Cleaned items move to a same-disk restore point for 7 days (actions that cannot be undone warn beforehand). Includes folder organization previews (`Organize a folder`) with Undo, app uninstaller with leftover cleanup, startup manager, file shredder, deleted file recovery, and encrypted serverless LAN Wi-Fi file transfers with integrity verification. Runs offline in 16+ languages with zero accounts and zero telemetry.
+
+---
+
+## APP-02 · Findow (Mac Window Switcher, Tiling Manager, Workspaces & Strip)
+
+- Website: https://findowmac.com/
+- Direct macOS Download (`.dmg`): https://findowmac.com/api/download
+- Install & Setup Docs: https://findowmac.com/docs/install.html
+- Feature Guides (6 posts): https://shajeen.github.io/products-showcase/blog/index.html?product=findow
+- AI / LLM Docs: https://findowmac.com/llms.txt
+- Platforms: macOS 14 Sonoma or later (Apple Silicon & Intel, Apple notarized menu-bar app; tested through macOS 27).
+
+### Pricing & Trial
+- **Holiday Offer**: `$9.99` one-time payment (regular `$19.99`) for 1 Mac at a time (deactivatable/transferable), including all future updates, no subscription, and no account.
+- **Trial & refund**: 1-day full trial without card/account + 14-day refund.
+
+### Five Core Workflows
+1. **Find (14-style switcher & full overview)**: `⌥Tab` switches cleanly without altering `⌘Tab`; hold `⌥Tab` and type to fuzzy-search windows (handles typos & initials), filter minimized windows or other Spaces, or open the full overview via `⌃⌥Space`. Also supports mouse middle/side button triggers (working around macOS 27 simulated gesture limits), live video previews in selection, Chrome/Safari tab previews, inline `⌘W`/`⌘M`/`⌘H`/`⌘Q` actions, drag-and-drop onto windows, private window blurring/hiding, and 14 views — 7 in 3D (`Arc`, `Covers`, `Carousel`, `Ring`, `Flip stack`, `Panorama`, `Wheel`) and 7 flat (`Screen map`, `Grid`, `Row`, `Cascade`, `Fan`, `Thumbnails`, `List`).
+2. **Workspaces (`⌃⌥1`–`⌃⌥9`)**: Saves open apps, per-display layouts, and browser tabs (`Chrome`, `Arc`, `Brave`, `Edge`, optional `Safari`; skips incognito). Can auto-switch on monitor plug/unplug, time schedules, Wi-Fi join, Focus modes, or Shortcuts automation; syncs via iCloud Drive or portable export without quitting unsaved apps.
+3. **Tile (`⌃⌥T`, undo `⌃⌥U`)**: Arranges desktop windows into built-in or user-defined grids cleanly without disturbing full-screen spaces.
+4. **Scroll (`⌃⌥→`)**: Infinite horizontal window strip so active windows never squish, keeping off-screen windows accessible via edge indicators.
+5. **Focus / Hide**: Blackout & Solo modes dim or clear distractions behind the active window.
+
+### Permissions & Privacy
+- Only **Accessibility** permission is required (to move/raise windows). **Screen Recording** (live previews/cross-Space search) and **Automation** (browser tab capture) are optional. No previews or telemetry leave the Mac.
+
+---
+
+## APP-03 · Earmix (Per-App & Browser-Tab Volume Mixer, EQ, Call Ducking & Remote)
+
+- Website: https://earmix.app/
+- Direct macOS Download (`.dmg`): https://earmix.app/download/Earmix.dmg
+- Companion Apps: Free **Earmix** iPhone remote (App Store); free **Earmix Tabs** extensions (Chrome Web Store for Chrome/Edge/Brave/Arc/Vivaldi/Opera, Firefox Add-ons, and built-in Safari extension).
+- Support Email: support@earmix.app
+- Platforms: macOS 14.2 Sonoma or later (Apple Silicon & Intel, Apple notarized).
+- Feature Guides (6 posts): https://shajeen.github.io/products-showcase/blog/index.html?product=earmix
+- AI / LLM Docs: https://earmix.app/llms.txt
+
+### Pricing & Trial
+- **Early-Bird Offer**: `$12.99` one-time payment (regular `$49`) for 1 Mac at a time (deactivatable/movable), zero subscription.
+- **Trial & refund**: 1-day full trial without card/account + 14-day no-questions refund via Dodo Payments.
+
+### Audio, Routing & Remote Features
+- **Per-app & per-tab sliders**: Individual sliders from `0%` to `400%` boost (with anti-clipping limiter). AutoEq/direct native connectors control `Spotify`, `Apple Music`, `Apple TV`, and `QuickTime Player` volume without audio processing; unadjusted apps keep standard zero-latency macOS paths.
+- **Call ducking & recording**: Automatically lowers background apps to `30%` (configurable) when `Zoom`, `Google Meet`, or `FaceTime` opens the mic, restoring levels on hangup. Record any app or mixed call to `.m4a` (`Music › Earmix Recordings`); global mic-mute shortcut `⌃⌥⇧A` + muted-call reminder.
+- **Per-app EQ & headphone correction**: **10-band EQ (`32 Hz` to `16 kHz`, 8 presets)**, stereo balance, auto-leveling, Audio Unit plugin hosting, **52 AutoEq headphone correction profiles** (AirPods through HD 600), and Spike Guard (`<= 12 dB` cap on sudden ads/alerts).
+- **Outputs, gestures & quiet hours**: Route each app to separate outputs (HomePod, AirPods, synced dual outputs, AirPlay per app), enable volume keys on HDMI/DisplayPort displays (`⌥ + Volume` adjusts frontmost app), slide right edge of trackpad for volume (`⇧⌥` quarter steps), schedule Quiet Hours (`22:00–07:00`) / Focus limits, and control sliders/play-pause/mic-mute directly from iPhone over local Wi-Fi QR pairing.
+
+---
+
+## APP-04 · PaneStack (Native Multi-Pane Mac File Manager, Library & Undo)
+
+- Website: https://panestack.app/
+- Direct macOS Download (`.dmg`): https://panestack.app/download
+- Support Email: support@panestack.app
+- Platforms: macOS 14 Sonoma or later (Apple Silicon & Intel).
+- Feature Guides (6 posts): https://shajeen.github.io/products-showcase/blog/index.html?product=panestack
+- AI / LLM Docs: https://panestack.app/llms.txt
+
+### Pricing & Trial
+- **One-time licence**: `$9.99` per Mac copy (covers 1 Mac, transferable via `PaneStack › Licence`, includes all future updates).
+- **Trial & refund**: 1-day full trial without card/account + 7-day no-questions refund via Dodo Payments.
+
+### Architecture & Features
+- **Start view (`⌘0`) & 16-pane stage**: Launches to disk-usage rings, recent files/folders, and quick organize tasks; splits vertically/horizontally up to **16 floating panes** (`72 ms` folder listing on a 100k-file folder). Supports one-key cross-pane `F5` Copy / `F6` Move, Linked panes (`⌃⌘L`), saved workspace **Scenes** (`⇧⌘L`, `⌃⌘1–9`), `⌘K` command bar, folder type spectrum bars, Kind filter chips, selection floating dock, Zoom, Shelf, and **8 Light/Dark themes** (`Indigo`, `Ocean`, `Forest`, `Sunset`, `Rose`, `Grape`, `Mint`, `Graphite`).
+- **6 view modes**: `Cards (⌘1)` showing inner folder previews, `List`, `Columns`, `Gallery`, `Size map`, and `Mosaic (⌘6)` (uncropped photo rows).
+- **On-device AI & Library (`⇧⌘0`)**: Natural-language search (`"pdfs from last week over 5 MB"`), on-device Apple Vision photo/scan text recognition, Apple on-device Ask/summaries, download origin tracking, and offline external-drive catalog search.
+- **Organize, Undo & PDF toolkit**: Previews kind/date sort plans cleanly before moving files (skipping active/downloading items); **20-step `⌘Z` undo persists even after app relaunch**. Includes live batch rename, content-hash duplicate finder, automated folder rules, WebDAV/S3/SFTP server mounting (Keychain-backed), Wi-Fi phone file exchange, and right-click PDF tools (combine PDFs/images, split ranges, reorder/rotate pages, 3-tier compress, on-device OCR searchable text layer, password preservation) with replaced originals kept in Trash. Zero file telemetry or server AI calls.
+
+---
+
+## APP-05 · Toggleworks (188-Part Modular WordPress Plugin)
+
+- Website: https://togglework.app/
+- Pricing & Live Demo: https://togglework.app/#pricing
+- Feature Guides (7 posts): https://shajeen.github.io/products-showcase/blog/index.html?product=toggleworks
+- AI / LLM Docs: https://togglework.app/llms.txt · Full module reference: https://togglework.app/llms-full.txt
+- Architecture: Single modular WordPress plugin with **188 parts**, **540+ switches**, and **1,150+ settings** organized across **13 functional areas**. Any disabled module loads zero frontend or backend code; compatible with any theme; staging, dev, and local installs never count against site limits.
+
+### Pricing Plans (Every Part Included on Every Plan, 14-Day Refund via Dodo Payments)
+- **Solo** (`1 live site`): `$26/yr` or `$69` once (lifetime)
+- **Freelancer** (`up to 5 live sites`): `$69/yr` or `$179` once (lifetime)
+- **Studio** (`up to 25 live sites`): `$109/yr` or `$309` once (lifetime)
+- **Agency** (`up to 100 live sites`): `$149/yr` or `$449` once (lifetime)
+- **Agency Pro** (`up to 250 live sites`): `$229/yr` or `$699` once (lifetime)
+- **Enterprise** (`unlimited live sites`): `$299/yr` or `$899` once (lifetime)
+
+### 13 Functional Areas (188 Modules)
+1. **Security (18 parts)**: Firewall (SQLi/XSS/path traversal blocking, country/IP rules, bot protection), 2FA & passkey login, brute-force lockouts, login URL hiding, Malware & File Scanner.
+2. **Performance (18 parts)**: Ready-made HTML Page Cache (`5–20x` speedup while bypassing logged-in users, carts & checkouts with targeted invalidation), image compressor & WebP conversion, Lazy Load.
+3. **SEO (11 parts)**: Titles & Meta descriptions, social share previews, XML Sitemap, Schema Markup.
+4. **Core (27 parts)**: Off-site scheduled database backups (S3, Dropbox, FTP), Code Snippets, Redirects, Site Health Checklist.
+5. **Email (5 parts)**: Transactional SMTP delivery, Email Log, Test Mode.
+6. **WooCommerce (35 parts, auto-shown when WooCommerce is active)**: No-code Dynamic Pricing (BOGO, tiered volume discounts, customer-group schedules), Smart Recommendations, Side Cart.
+7. **Marketing (9 parts)**: Forms + unified submission inbox, Popups, Google Analytics 4.
+8. **Content (10 parts)**: Custom Fields, Content Calendar, Bulk Editor.
+9. **Interface (12 parts)**: Admin Menu Manager, custom Admin Columns, Media Folders.
+10. **AI (22 parts)**: Full Dualmark AEO compliance (`14/14` checks) serving automatic `.md` Markdown mirrors for AI agents, `llms.txt`, Markdown sitemap, granular `robots.txt` AI crawler & training controls, plus BYOK AI agent tools (Anthropic, OpenAI, Google) with built-in monthly spend cap and approval prompts.
+11. **Agency (11 parts)**: Central multi-site Manager, Client Reports, Uptime Monitor.
+12. **White Label (3 parts)**: Custom login/admin logo and plugin white-labeling.
+13. **Bricks Builder (7 parts, auto-shown when Bricks is active)**: Extra elements, dynamic tags, display conditions, and interactions.
+
+---
+
+## APP-06 · Docsi.si (1,065 Offline-Capable WebAssembly Browser Tools)
+
+- Website: https://docsi.si/
+- Pricing & Sign-Up: **100% Free**, zero account/sign-up, zero watermarks, works offline after load.
+- Feature Guides (6 posts): https://shajeen.github.io/products-showcase/blog/index.html?product=docsi
+- AI / LLM Docs: https://docsi.si/llms.txt · Full 1,065-tool index: https://docsi.si/llms-full.txt
+
+### Architecture & Privacy
+- Every tool executes **client-side inside the user's browser tab via WebAssembly**; files never leave the device (`0 KB` uploaded).
+- Includes an instant drop-file smart detector on the homepage that inspects file headers locally and suggests matching tools without uploading.
+
+### Tool Coverage (`1,065` Free Tools across `14` Categories)
+- **PDF (`93 tools`)**: Merge, Split, Compress, Sign (draw/type/upload), Local OCR, Rotate, PDF to Word / JPG / PNG, Image to PDF, Edit PDF text inline, Delete/Extract/Reorder/Reverse/Duplicate pages, N-up imposition (`2/4/6/8/9/16` pages per sheet), Booklet layout, ID Card front-and-back page sizing, Large print mode, Margins, Page Numbers (`Page {n} of {total}`, Roman numerals), Headers/Footers, Watermarks, Annotations (`list/add/remove`), Form listing/filling/flattening, Crop/Resize, Dark-mode invert, Font & Bookmarks audit, Attachment extraction, QR stamping, Letterhead overlay, Blank-page removal, Repair damaged PDFs.
+- **Additional Suites**: `Documents (92)`, `Text & languages (99)`, `Images (101)`, `Video & audio (124)`, `Files & data (55)`, `Calculators (145)`, `Health & fitness (39)`, `Maths & dates (106)`, `Printables (26)`, `ID & number checks (22)`, `Developer & design (130)`, `Security (15)`, `Search & AI (18)`, plus utilities like **Remove background** and **Text to handwriting**.
+
+---
+
+## APP-07 · ImageCompressor.si (287 Image Tools, Exact-KB Targeting, Site Optimizer & API/MCP)
+
+- Website: https://imagecompressor.si/
+- Site Audit Tool: https://imagecompressor.si/website-optimizer
+- Developer API & MCP Docs: https://imagecompressor.si/developers
+- Languages: English and Slovenian (`System / Light / Dark` theme).
+- Feature Guides (6 posts): https://shajeen.github.io/products-showcase/blog/index.html?product=imagecompressor
+- AI / LLM Docs: https://imagecompressor.si/llms.txt · Full 287-tool reference: https://imagecompressor.si/llms-full.txt
+
+### Pricing, Limits & Privacy
+- **Free online suite**: Zero sign-up required; supports batch/folder processing of up to **20 images (`20 MB` each)** at once, covering `JPEG`, `PNG`, `WebP`, `AVIF`, `HEIC`, `PSD`, `PDF`, `GIF`, `TIFF`, `BMP`, `SVG`, `ICO`, and `100+` total formats (camera `RAW` supported on Pro plans).
+- **Free Website Optimizer**: Crawls an address, sitemap, or page list (up to `5 pages` free per scan; larger sites with plan) and generates optimized asset replacements in a downloadable ZIP with a path map.
+- **Privacy guarantee**: Transfers use encrypted connections to EU servers; original files are never retained and generated outputs auto-delete within `1 hour`.
+
+### Capabilities (`287` Image Tools + Developer Platform)
+- **Compress by format (`7+`)**: High-ratio lossy/lossless optimization (`JPG`, `PNG` transparency preserved, `WebP`, `HEIC`, `AVIF`, animated `GIF`).
+- **Exact file-size targeting (`39+`)**: Compress to hard caps such as `20 KB`, `50 KB`, `100 KB`, `150 KB`, `200 KB`, `500 KB`, `1 MB`, `2 MB`, exact image DPI changes, scanned-PDF compression, or inflating images to meet minimum KB requirements.
+- **Convert across 100+ formats (`68+`)**: `HEIC/RAW/PSD/PDF ↔ JPG/PNG/WebP/AVIF`, `HTML/Webpage to PNG/JPG`, `PNG → ICO` favicons, `Base64`, ordered multi-image PDFs under exact KB caps.
+- **Edit, Crop & Exam Presets (`51+` & purpose workflows)**: Dimension resize, locked aspect/circle crops, rotate, flip, sharpen, blur, B&W, redaction, stitching/splitting, metadata view & EXIF stripping, animated GIF crop, social/OG cards, QR/Wi-Fi QR, WhatsApp DP, and compliant photo/signature sizing for **Passport/ID, UPSC, IBPS, NEET UG, RRB Railway, FPSC, and BPSC** applications.
+- **Developers REST API & MCP Server**: OpenAPI REST endpoint (`POST /api/v1/compress?format=webp&target_bytes=100000`), dependency-free TypeScript & Python SDKs, CLI builds, multi-step pipelines with signed webhooks, and an HTTP MCP server endpoint for AI coding agents.
+
+---
+
+## APP-08 · Print My Year (Name-Grown 2027 Printable Family Calendar Studio)
+
+- Website: https://printmyyear.com/
+- Feature Guides (5 posts): https://shajeen.github.io/products-showcase/blog/index.html?product=printmyyear
+- AI / LLM Docs: https://printmyyear.com/llms.txt
+- Pricing & Payment: **Free to customize, switch designs live, and download a watermarked preview PDF** (zero account, zero subscription). One-time **`$1.99`** payment via Dodo Payments removes the watermark for print-ready PDFs. Keeps the design unlocked in-browser and supports emailing a cross-device/gift unlock link to reprint or adjust dates anytime.
+
+### Generative Designs (`54` Themes across `7` Collections)
+Every calendar's illustration dynamically redraws mathematically from the family name typed in (`change a letter and the illustration changes`), embedding personal milestones right into the artwork:
+- **Signature (`8`)**: `Garden` (seasonal flowers), `Night sky` (real 2027 moon phases + birthday constellation), `Contours` (personalized island topographic map), `Family orbit` (birthdays as planetary orbits), `Spirograph`, `Tree rings`, `Riso`, `Kintsugi`.
+- **Nature (`9`)**: `Alpine`, `Dusk`, `Dunes`, `Paper hills`, `Tide`, `Tropics`, `Autumn`, `Watercolour`, `Herbarium`.
+- **Modern & Pop (`10`)**: `Bauhaus`, `Mid-century`, `Halftone`, `Big type`, `Misprint`, `Sunrays`, `'70s sunset`, `Memphis`, `Terrazzo`, `Picnic`.
+- **Art & Craft (`9`)**: `Stained glass`, `Fair Isle`, `Tartan`, `Neo deco`, `Cut-outs`, `Reef`, `Boho arches`, `Post office`, `Patchwork`.
+- **Kids (`6`)**: `Little monsters`, `Sleepy critters`, `Space adventure`, `Rainbow`, `Citrus`, `Playful`.
+- **Faith & Culture (`6`)**: `Zellige`, `Crescent`, `Andalus`, `Mihrab glass` (with Hijri dates & moon phases), `Rangoli`, `Lotus`.
+- **Minimal & Classic (`6`)**: `Quiet paper` (low-ink friendly), `Linework`, `Swiss`, `Minimal`, `Botanical`, `Bold`.
+
+### Features, Formats & Privacy
+- **Included PDF bundle**: Custom family cover + 12 monthly pages + year-at-a-glance milestones index + optional family multi-column planner (color-coded per person), family stats, habit/meal/chore planners, and printable sticker sheet. Plus matching `.ics` calendar file and phone wallpaper.
+- **Localization & astronomy**: Automatic public holidays for **200+ countries**, UI/output in **79 languages**, Sunday or Monday week start, week numbers, city sunrise/sunset times, and religious calendars (`Islamic` Umm al-Qura + Ramadan shading & prayer timetables, `Hindu` panchang, `Chinese`, `Jewish`).
+- **Print specifications & privacy**: Sharp vector PDF supporting **A4, US Letter, A5, and A3** (recommended 160–200 gsm matte paper at 100% actual size + low-ink mode). Built entirely client-side inside the browser so personal photos never upload to servers.
+
+---
+
+# Complete Guide Reference (`73` Articles Across All `8` Products)
+
+Every guide below has an indexed HTML article at `https://shajeen.github.io/products-showcase/blog/<slug>.html`.
+
+## ByteSweep Pro Guides (31)
+
+- Filter URL: https://shajeen.github.io/products-showcase/blog/index.html?product=bytesweep
+- Product Site: https://bytesweep.app/
+
+### How to Monitor CPU, Memory, GPU, and Disk Latency in ByteSweep
+- Article URL: https://shajeen.github.io/products-showcase/blog/system-monitor.html
+- Category: Watch & Control | Tool/Feature: System monitor
+- Platforms: Mac & Windows | Replaces: iStat Menus, Stats, Sensei, Process Explorer
+- Summary: Track live CPU, RAM, GPU, disk, network, battery, and temperature in your menu bar or tray — with 30 days of history and alerts for runaway apps.
+- Problem: Built-in Activity Monitor and Task Manager require opening a full window whenever your laptop fans spin up or an app freezes. Many people install one utility for menu-bar stats and another for disk history, paying recurring fees or configuring complex widgets.
+- How It Works: ByteSweep keeps live CPU, memory, disk throughput, network activity, GPU load, battery status, and thermal sensors one click away in your macOS menu bar or Windows system tray. Unlike transient monitors that forget everything once an app closes, ByteSweep retains 30 days of local performance history and flags misbehaving background processes automatically.
+- Workflow:
+  1. Open ByteSweep and pin the live readings you care about (CPU, RAM, disk, network, GPU, or battery) to your menu bar or Windows tray.
+  2. Click any sensor graph to inspect the top processes consuming CPU, memory, or disk I/O right now.
+  3. Review the 30-day history timeline to spot recurring background spikes or battery drains after OS/app updates.
+  4. Enable alerts so ByteSweep notifies you immediately when a process hangs or spikes continuously.
+- Availability: Included in ByteSweep Pro for Mac and ByteSweep for Windows during the 3-day free trial.
+
+### Checking Mac Thermal Sensors and Safe Fan Control Without Guesswork
+- Article URL: https://shajeen.github.io/products-showcase/blog/fan-control.html
+- Category: Watch & Control | Tool/Feature: Fan control
+- Platforms: Mac only | Replaces: Macs Fan Control, TG Pro
+- Summary: See every temperature sensor on your Mac, pinpoint the exact apps generating heat, and set a fixed fan speed that always returns cleanly to automatic.
+- Problem: Apple Silicon and Intel Macs throttle performance when sustained builds, video renders, or runaway browser tabs push SoC and NAND temperatures up, yet macOS exposes zero per-sensor temperatures or fan speed readouts out of the box.
+- How It Works: ByteSweep Fan control reads every available thermal sensor on your Mac, links heat directly to the foreground or background apps causing the load, and lets you override fan RPMs when running long compiles or benchmarks. Crucially, manual fan speeds always revert safely to automatic control so a forgotten toggle never leaves fans pinned or silent.
+- Workflow:
+  1. Open the Fan control view in ByteSweep on macOS to inspect real-time CPU, GPU, SSD, and enclosure sensor temperatures.
+  2. Check the culprit list beside the temperature chart to see whether Xcode, Docker, or a stuck browser tab is heating the Mac.
+  3. Switch temporarily to a fixed fan speed before sustained rendering or compiling, then return to automatic control when finished.
+- Availability: Available on ByteSweep Pro for Mac (macOS 14+, Apple Silicon & Intel).
+
+### Turn Your Mac Notch or Windows Top Bar Into a Live Shelf and Control Panel
+- Article URL: https://shajeen.github.io/products-showcase/blog/notch-panel.html
+- Category: Watch & Control | Tool/Feature: Notch panel
+- Platforms: Mac & Windows | Replaces: NotchNook, boring.notch, Alcove, Dropover, Maccy, Itsycal, Clocker
+- Summary: Access live telemetry, now playing controls, a drag-and-drop file shelf, clipboard history, calendar, timers, and world clocks right under the notch.
+- Problem: Modern MacBook displays have dead space beside and under the camera notch, while daily micro-tasks usually scatter across five separate utilities: a clipboard manager, a temporary drag shelf, a menu-bar calendar, a Pomodoro timer, and a world clock.
+- How It Works: ByteSweep transforms the area right under your MacBook notch (or a slim top bar on Windows) into one unified quick panel. Hover or click to view system telemetry, skip tracks in Now Playing, drop temporary files onto the shelf before moving apps, pull back clipboard history, or glance at upcoming calendar events and time zones.
+- Workflow:
+  1. Turn on Notch panel inside ByteSweep Settings on Mac or enable the top bar on Windows.
+  2. Drag files onto the Notch panel shelf to hold them while switching desktops, Spaces, or full-screen apps.
+  3. Use built-in clipboard history, quick timers, calendar agenda, and world clocks directly from the same panel without installing separate menu-bar apps.
+- Availability: Replaces dedicated notch, shelf, clipboard, timer, and clock tools under one licence.
+
+### Per-App Volume Memory, Live Mic Indicator, and Bluetooth Battery Levels
+- Article URL: https://shajeen.github.io/products-showcase/blog/sound-and-bluetooth.html
+- Category: Watch & Control | Tool/Feature: Sound and Bluetooth
+- Platforms: Mac & Windows | Replaces: SoundSource, Background Music, EarTrumpet
+- Summary: Set and remember separate volumes for each app, verify who is using your microphone, and check connected Bluetooth battery levels fast.
+- Problem: On macOS and in clunky OS mixers, system volume applies globally unless you wrestle with multi-step settings — leading to loud notification blasts during calls or endless fumbling to check whether AirPods or mice are nearly empty.
+- How It Works: Sound and Bluetooth in ByteSweep gives each running app its own remembered slider, highlights any software currently capturing your microphone so unexpected recordings never go unnoticed, and surfaces clean battery readouts for connected Bluetooth headphones, keyboards, and trackpads.
+- Workflow:
+  1. Open ByteSweep from the menu bar or Windows tray and select Sound and Bluetooth.
+  2. Adjust volume per application — ByteSweep saves each app’s level across launches.
+  3. Inspect the active microphone badge before joining calls and glance at connected Bluetooth battery percentages in one row.
+- Availability: Included alongside system monitoring inside ByteSweep Pro for Mac and ByteSweep for Windows.
+
+### Protect Laptop Battery Longevity With Cycle Telemetry and 50%–95% Charge Limits
+- Article URL: https://shajeen.github.io/products-showcase/blog/battery-health-and-charge-limit.html
+- Category: Watch & Control | Tool/Feature: Battery health and charge limit
+- Platforms: Mac & Windows | Replaces: AlDente, coconutBattery
+- Summary: Inspect true battery condition, cycle count, and remaining design capacity — plus enforce a 50% to 95% charge limit on Apple Silicon MacBooks.
+- Problem: Desktop-docked laptops spend hours plugged in at 100% state of charge while generating heat, accelerating lithium-ion chemical aging, yet OS preferences rarely offer granular percentage caps or historical capacity tracking.
+- How It Works: ByteSweep reads hardware battery condition, exact cycle counts, and full-charge capacity vs factory design specs. On Apple Silicon MacBooks, you can cap charging anywhere between 50% and 95% to extend battery lifespan while staying connected to a monitor all day.
+- Workflow:
+  1. Open Battery health and charge limit in ByteSweep to inspect design capacity %, temperature, and current cycle count.
+  2. For desk-docked Apple Silicon MacBooks, enable a charge ceiling (for example, 80%) between 50% and 95%.
+  3. Temporarily top up to 100% before flights or fieldwork whenever you need full portable runtime.
+- Availability: Charge limiting supports Apple Silicon MacBooks; battery health & cycle tracking work on Mac and Windows.
+
+### Diagnose Mac Overnight Battery Drain With Wake Logs and Travel Mode
+- Article URL: https://shajeen.github.io/products-showcase/blog/sleep-and-wake.html
+- Category: Watch & Control | Tool/Feature: Sleep and wake
+- Platforms: Mac only | Replaces: pmset log inspection scripts
+- Summary: See every wake event overnight, what woke your Mac, how much battery dropped during sleep, and prevent bag overheating with Travel Mode.
+- Problem: Closing a MacBook lid at 80% only to find it warm inside a backpack at 22% the next morning is usually caused by silent Bluetooth, Power Nap, or USB/network wake triggers hidden deep inside macOS power assertions.
+- How It Works: Sleep and wake turns cryptic kernel power logs into a readable overnight timeline: every wake timestamp, the process or hardware interrupt responsible, and exact percentage of battery consumed while sleeping. Enable Travel Mode before packing your laptop to block silent background wakes completely.
+- Workflow:
+  1. Open Sleep and wake in ByteSweep for Mac after noticing unexpected standby battery loss.
+  2. Review last night’s wake history and identify whether Bluetooth peripherals, Find My, or background sync triggered wakes.
+  3. Toggle Travel Mode before putting your MacBook into a sleeve or backpack so battery drain stops completely.
+- Availability: Available natively in ByteSweep Pro for Mac.
+
+### Get Instant Disk-Full Warnings Sent to Slack, Discord, Telegram, Email, or Webhooks
+- Article URL: https://shajeen.github.io/products-showcase/blog/alerts.html
+- Category: Watch & Control | Tool/Feature: Alerts
+- Platforms: Mac, Windows & Linux | Replaces: Custom cron monitoring scripts
+- Summary: Receive proactive warnings before a Mac, PC, or headless Linux box runs out of disk space — off by default until you configure your destination.
+- Problem: Most users find out a build agent, NAS volume, or primary SSD hit zero free bytes when an update crashes, Postgres stops accepting writes, or Finder locks up.
+- How It Works: ByteSweep Alerts watches configured drives and dispatches low-space warnings directly to Slack, Discord, Telegram, email, or any custom webhook URL before free space reaches zero. Nothing phones home: Alerts stay disabled until you explicitly add your own channel.
+- Workflow:
+  1. Choose your threshold (percentage or GB remaining) inside ByteSweep Alerts.
+  2. Add an optional destination — Slack, Discord, Telegram, email, or a private webhook URL.
+  3. Pair Alerts with Space Guard or ByteSweep CLI to remediate filling caches before production work stalls.
+- Availability: Works across macOS, Windows, and Linux desktops or servers.
+
+### Audit Every File Changed by an Installer or OS Update With Before / After Snapshots
+- Article URL: https://shajeen.github.io/products-showcase/blog/before-after.html
+- Category: Watch & Control | Tool/Feature: Before / after
+- Platforms: Mac, Windows & Linux | Replaces: Manual filesystem diffing
+- Summary: Take a local filesystem snapshot right before running a heavy installer or SDK update, then compare exactly what changed afterwards.
+- Problem: Developer installers, audio plugin packs, and large updates drop scattered helpers, caches, launch agents, and configuration files across system directories with zero clean manifest of what was added.
+- How It Works: Before running any update or untrusted package installer, click Take Snapshot in ByteSweep’s Before / after tool. Once installation completes, compare the post-install state to see every added, modified, or enlarged file on your disk.
+- Workflow:
+  1. Take a Before snapshot inside ByteSweep right before running an app installer or toolchain update.
+  2. Run the installer or OS update normally.
+  3. Inspect the delta diff afterwards to review every directory created, changed, or enlarged — and revert clutter cleanly if needed.
+- Availability: Runs locally on Mac, Windows, and Linux with zero cloud uploads.
+
+### Monitor and Clean Remote Linux & Unix Servers Over Your Own SSH Using ByteSweep CLI
+- Article URL: https://shajeen.github.io/products-showcase/blog/your-servers.html
+- Category: Servers & CLI | Tool/Feature: Your servers
+- Platforms: Mac, Windows & Linux (via SSH) | Replaces: Ad-hoc SSH shell checks & df/du commands
+- Summary: View every server running the free ByteSweep CLI beside your local disks: see capacity, pending updates, backup status, and clean with Undo over SSH.
+- Problem: Checking why a staging VM or production node ran low on disk means SSHing box by box, piping du outputs, checking apt/dnf caches, and risking irreversible rm commands under pressure.
+- How It Works: ByteSweep CLI is completely free (`bsweep`) across macOS, Windows, Linux, and Unix. Once installed on your servers, ByteSweep connects over your own SSH credentials to display remote server disk health alongside your workstation — letting you clear old logs, inspect updates and backups, and run Undo-backed cleans cleanly.
+- Workflow:
+  1. Install the free ByteSweep CLI on your Linux/Unix hosts (`curl -fsSL https://bytesweep.app/install-cli.sh | sudo sh`).
+  2. Add your SSH hosts inside ByteSweep Pro on your Mac or PC using your existing keys.
+  3. Inspect full disks, pending security updates, old logs, and backup readiness in one view, and clean with Undo support.
+- Availability: ByteSweep CLI (`bsweep`) is free on every machine with no licence needed.
+
+### Human-Readable Disk & Server Diagnostics — Not Cryptic Error Codes
+- Article URL: https://shajeen.github.io/products-showcase/blog/every-problem-explained.html
+- Category: Servers & CLI | Tool/Feature: Every problem, explained
+- Platforms: Mac, Windows & Linux | Replaces: Searching obscure log snippets across forums
+- Summary: Every detected issue opens a plain-English explanation: what it means, why it matters, step-by-step checks, and either a one-click fix or exact terminal command.
+- Problem: Diagnostic utilities often surface alarming paths like `/private/var/vm/sleepimage` or `overlay2` bloat without explaining whether deleting them helps or breaks running services.
+- How It Works: Every disk or server finding inside ByteSweep links to its own structured explainer page detailing why it grew, whether apps regenerate it, any operational tradeoffs, exact cleanup steps, and either a one-click safe action button or copyable shell command you can inspect and run yourself.
+- Workflow:
+  1. Click any warning or large finding flagged during a local or SSH server scan.
+  2. Read what owns the space, why it accumulated, and whether removing it is reversible.
+  3. Trigger the guided fix with restore protection or copy the audited terminal command.
+- Availability: Built into ByteSweep desktop and CLI workflows.
+
+### Visualize Disk Space With Treemaps, Sunbursts, Flame Graphs, and Bubble Charts
+- Article URL: https://shajeen.github.io/products-showcase/blog/storage-analyzer.html
+- Category: Get Space Back | Tool/Feature: Storage analyzer
+- Platforms: Mac & Windows | Replaces: DaisyDisk, GrandPerspective, WinDirStat, WizTree
+- Summary: Map every folder and file by exact size across treemaps, sunburst rings, flame graphs, and bubble views down to individual files.
+- Problem: Operating system Settings bars group huge chunks under vague labels like "System Data" or "Other", leaving you guessing which hidden subfolder or forgotten build directory ate 80 GB.
+- How It Works: Storage analyzer scans drives rapidly without altering a byte and renders multiple visual layouts — classic Treemap rectangles, hierarchical Sunburst rings, Flame graphs for deep dependency trees, and Bubble clusters — so multi-gigabyte bottlenecks stand out in seconds.
+- Workflow:
+  1. Run a free read-only scan on any internal volume, external disk, or subfolder.
+  2. Switch between Sunburst, Treemap, Flame Graph, and Bubbles depending on whether you want broad overview or deep path inspection.
+  3. Click any oversized segment to drill straight to the culprit file or review its cleanup verdict.
+- Availability: Full disk analysis and verdicts are free during the 3-day trial — no card or account required.
+
+### Clear Caches, Update Leftovers, and Temp Files Safely With a 7-Day Restore Point
+- Article URL: https://shajeen.github.io/products-showcase/blog/junk-cleaner.html
+- Category: Get Space Back | Tool/Feature: Junk cleaner
+- Platforms: Mac & Windows | Replaces: CleanMyMac, CCleaner, BleachBit
+- Summary: Review caches, logs, temporary files, update leftovers, and cloud copies rated "Safe" vs "Review first" — backed by a 7-day same-disk Undo.
+- Problem: Aggressive one-click cleaners either delete user data blindly without showing what is leaving or mix safe temporary caches with valuable archives and personal downloads.
+- How It Works: ByteSweep classifies every detected gigabyte into three bays: Safe to clear (ticked automatically — app caches apps regenerate, update leftovers, temp files), Review first (unticked — old downloads, backups, duplicates), and Keep (photos, apps, documents — never touched). Everything cleaned on desktop goes to a local restore point on the same disk for 7 days, and Undo works even without an active licence.
+- Workflow:
+  1. Scan your drive and inspect Bay 1 (Safe to clear) with plain app names beside each entry.
+  2. Optionally expand Bay 2 (Review first) to uncheck or selectively clean old DMG installers and backups.
+  3. Click Clean to move approved items into a 7-day restore point you can reverse anytime.
+- Availability: Includes 7-day same-disk Undo on macOS Pro, Windows, and Linux.
+
+### Prevent "Startup Disk Full" Crashes With Automatic Threshold Cleanup
+- Article URL: https://shajeen.github.io/products-showcase/blog/space-guard.html
+- Category: Get Space Back | Tool/Feature: Space Guard
+- Platforms: Mac & Windows | Replaces: Manual weekly cache clearing
+- Summary: Turn on Space Guard and, whenever free disk space drops below your chosen threshold, ByteSweep sweeps safe regenerable files cleanly with a 1-day Undo.
+- Problem: Video exports, Xcode archives, and container pulls frequently fail mid-task when SSD free space silently dips into critical territory while you are away or focused on work.
+- How It Works: When Space Guard is switched on and free capacity drops under your threshold, ByteSweep sweeps exclusively from the Safe regenerable bay — never touching Downloads, personal folders, or Review items — while keeping a 1-day Undo safety buffer.
+- Workflow:
+  1. Enable Space Guard inside ByteSweep Preferences and pick your minimum free-space threshold in GB.
+  2. Let Space Guard monitor quietly in the background with zero interruption when plenty of room exists.
+  3. Whenever free room drops below target, safe caches sweep automatically with a 1-day restore window.
+- Availability: Ideal alongside Alerts for busy developer workstations.
+
+### Know How Long Until Your SSD Fills Up — Before Buying an Expensive Hardware Upgrade
+- Article URL: https://shajeen.github.io/products-showcase/blog/storage-check-up.html
+- Category: Get Space Back | Tool/Feature: Do I need a new Mac or PC?
+- Platforms: Mac & Windows | Replaces: Guessing whether to buy higher-tier SSD storage
+- Summary: Check-up forecasts how long until your current drive fills completely and exactly how much extra runway cleaning buys you.
+- Problem: Running out of storage makes an otherwise fast laptop feel obsolete, pushing people into premature computer upgrades without knowing how much space is actually trapped inside temporary build artifacts or offloadable archives.
+- How It Works: ByteSweep Check-up tracks real disk growth trends alongside current cleanable and offloadable categories to estimate your remaining storage runway — and calculates in plain months or days how much time a safe sweep or external offload buys on your current machine.
+- Workflow:
+  1. Open ByteSweep Check-up after running a drive scan.
+  2. Inspect the runway estimate showing current growth pace vs reclaimable safe space.
+  3. See whether safe cache cleanup or Move to a drive eliminates the need for a hardware upgrade.
+- Availability: Grounded in local measurements with zero telemetry leaving your machine.
+
+### Emergency "My Disk Is Full" Recovery Mode: Free Room in Seconds Without Risking Data
+- Article URL: https://shajeen.github.io/products-showcase/blog/my-disk-is-full.html
+- Category: Get Space Back | Tool/Feature: My disk is full
+- Platforms: Mac, Windows & Linux | Replaces: Frantic manual rm commands under low-disk lockups
+- Summary: Reclaim space immediately from files apps regenerate automatically, stopping as soon as headroom is restored while leaving personal data untouched.
+- Problem: When a macOS, Windows, or Linux volume hits 0 bytes free, apps crash, downloads fail, and running big full-disk visualizers feels slow or nerve-wracking.
+- How It Works: My disk is full skips heavy exploration and goes straight to guaranteed regenerable targets — IDE caches, OS update leftovers, log bloat, and temp directories — freeing space quickly and stopping automatically the instant usable headroom returns, leaving personal documents untouched.
+- Workflow:
+  1. Launch ByteSweep and pick My disk is full when an app or OS refuses to save due to zero space.
+  2. Review the rapid safe reclaim list and run cleanup to open immediate headroom.
+  3. Follow up with a relaxed full Storage analyzer pass once your workstation runs smoothly again.
+- Availability: Supports macOS, Windows, and Linux including server workflows.
+
+### Offload Huge Folders to an External SSD Without Breaking Apps Using Verified Links
+- Article URL: https://shajeen.github.io/products-showcase/blog/move-to-a-drive.html
+- Category: Get Space Back | Tool/Feature: Move to a drive
+- Platforms: Mac, Windows & Linux | Replaces: Manual rsync + ln -s symlink scripts
+- Summary: Copy an oversized folder to another drive, verify checksums twice, and leave a link in place so apps continue working normally — reversible anytime.
+- Problem: Moving game libraries, Xcode DerivedData, model weights, or media archives to an external USB-C SSD breaks app paths unless symlinks or junctions are created accurately after verified copying.
+- How It Works: Move to a drive automates offloading: it copies your chosen directory to an external or secondary disk, checks integrity twice before removing the original, and drops a transparent filesystem link at the source path so installed apps read files seamlessly. You can pull the folder back onto the internal SSD in one click later.
+- Workflow:
+  1. Select a heavy static or semi-static folder (models, VMs, Steam/media libraries) in ByteSweep.
+  2. Choose a destination drive and run Move to a drive — ByteSweep copies and verifies every file twice before linking.
+  3. Bring the folder back to its original internal location anytime when traveling.
+- Availability: Works identically across macOS, Windows, and Linux.
+
+### Find Exact File Duplicates, Near-Identical Photos, Similar Videos, and Duplicate Folders
+- Article URL: https://shajeen.github.io/products-showcase/blog/duplicate-finder.html
+- Category: Get Space Back | Tool/Feature: Duplicate finder
+- Platforms: Mac & Windows | Replaces: dupeGuru, Czkawka, Gemini
+- Summary: Detect byte-for-byte duplicate files plus perceptual near-duplicate photos — and on Mac, similar videos and entire duplicate folders.
+- Problem: Years of importing phone camera rolls, unzipping project archives, and downloading identical PDFs silently create twin folders and near-duplicate burst photos that byte-only hashes miss.
+- How It Works: Duplicate finder combines cryptographic byte-for-byte matching for guaranteed exact duplicates with perceptual visual similarity detection for slightly re-cropped or burst photos. On macOS, it also detects duplicate videos and whole duplicate directories before putting anything into review.
+- Workflow:
+  1. Select Home folders, Downloads, or an external photo archive in Duplicate finder.
+  2. Review exact duplicates separately from perceptual similar shots — ByteSweep lets you inspect previews side by side.
+  3. Clear confirmed extras into your 7-day restore point safely.
+- Availability: Similar video & duplicate folder detection are enhanced on Mac; byte + photo matching run on Mac & Windows.
+
+### Reclaim 50 GB of Xcode, Docker, npm Caches and See Every Dev Server Port in One View
+- Article URL: https://shajeen.github.io/products-showcase/blog/developer-tools.html
+- Category: Get Space Back | Tool/Feature: Developer tools
+- Platforms: Mac & Windows | Replaces: Port Killer, DevCleaner for Xcode, docker system prune
+- Summary: Spot active local dev servers with project paths and ports, inspect Docker containers/images, and sweep massive Xcode, Homebrew, npm, and build caches safely.
+- Problem: Software engineers lose tens of gigabytes to old iOS Simulator runtimes, Xcode DerivedData, dangling Docker layers, npm/Cargo/Gradle caches, and stale Vite/Node processes holding ports like 3000 or 8080.
+- How It Works: Developer tools surfaces every running local server mapped to its real project name and TCP port so you can stop hung processes cleanly, inspects local Docker containers and layers, and targets multi-gigabyte compiler and package caches without risking source repositories.
+- Workflow:
+  1. Open Developer tools inside ByteSweep to inspect running dev ports alongside Docker and IDE build caches.
+  2. Stop orphaned local servers occupying needed ports in one click.
+  3. Clean stale Xcode Archives, iOS DeviceSupport, Docker cache layers, and package tarballs safely with 7-day Undo.
+- Availability: Built specifically for Mac and Windows developer workstations.
+
+### Search Offline External Drives Sitting in a Drawer and Spot Failing Disks Early
+- Article URL: https://shajeen.github.io/products-showcase/blog/drive-catalog-and-health.html
+- Category: Get Space Back | Tool/Feature: Drive catalog and health
+- Platforms: Mac & Windows | Replaces: NeoFinder, DiskCatalogMaker
+- Summary: Index external SSDs, HDDs, and USB archives once so you can search them while unplugged — plus monitor hardware S.M.A.R.T. health before failure.
+- Problem: Finding a 2023 raw video clip spread across four external backup drives usually means plugging each drive in one by one while crossing your fingers none have developed bad sectors.
+- How It Works: Drive catalog snapshots directory structures of every removable disk you connect, storing a compact searchable local index on your computer. Even when drives live unplugged in a drawer, instant search tells you exactly which drive holds a file. Simultaneously, drive health monitoring flags failing S.M.A.R.T. metrics early.
+- Workflow:
+  1. Plug in each backup SSD, HDD, or SD archive once so ByteSweep catalogs its file index locally.
+  2. Check each drive’s health status indicator for early sector or temperature warnings.
+  3. Search across all offline drives anytime without unplugging or hunting for cables.
+- Availability: Catalog data remains 100% local on your computer.
+
+### Search Files in Plain English and Find Photos by Describing What Is Inside
+- Article URL: https://shajeen.github.io/products-showcase/blog/library-and-picture-search.html
+- Category: Find & Sort Files | Tool/Feature: Library and picture search
+- Platforms: Mac & Windows (New in 3.1) | Replaces: Complex Spotlight boolean syntax searches
+- Summary: Type queries like "pdfs from gmail last month" or visual descriptions like "pink shirt" — indexed and matched completely offline on your computer.
+- Problem: Remembering whether you saved a scanned receipt as `Scan_0042.pdf` or where that photo from last summer went makes exact filename search frustrating.
+- How It Works: Introduced in ByteSweep 3.1, Library and picture search indexes your local files and visual content completely on-device. Query naturally in plain English by date, app origin, size, or what appears inside an image (`"pink shirt"`) with zero cloud image recognition.
+- Workflow:
+  1. Allow local indexing on your chosen library folders inside ByteSweep.
+  2. Type a natural query like `"pdfs from gmail last month"` or `"pink shirt"` into the search bar.
+  3. Open, preview, or reveal matching files directly in Finder or Explorer.
+- Availability: 100% local processing — photos and filenames never leave your device.
+
+### Clean Up Messy Downloads Folders Automatically — See the Plan First With Full Undo
+- Article URL: https://shajeen.github.io/products-showcase/blog/organize-a-folder.html
+- Category: Find & Sort Files | Tool/Feature: Organize a folder
+- Platforms: Mac, Windows & Linux (New in 3.2.2) | Replaces: Hazel rules for one-off cleanup & manual folder sorting
+- Summary: Point ByteSweep at Downloads or any cluttered folder to preview a clean subfolder plan by file kind, date, or photo location — with Undo if you change your mind.
+- Problem: Downloads folders quickly turn into swamps of mixed PDFs, screenshots, ZIP archives, and photos — making users hesitate to reorganize because bulk moves can scramble folder habits.
+- How It Works: Organize a folder inspects your selected directory and proposes a complete, editable plan (grouping documents, installers, images, archives by file kind, date, or photo location) before touching any file. Uncheck anything you want left out, apply, and revert every move cleanly using Undo.
+- Workflow:
+  1. Open Organize a folder (added in ByteSweep 3.2.2) and select Downloads or any cluttered folder.
+  2. Choose sorting rules (by kind, date, or photo location) and preview every proposed destination folder.
+  3. Click Organize to execute, knowing Undo returns every file to its exact prior spot.
+- Availability: Works on Mac, Windows, and Linux — zero file changes before you approve the preview.
+
+### Send Folders, Files, Notes, and Links Over Encrypted Local Wi-Fi Across All OSes
+- Article URL: https://shajeen.github.io/products-showcase/blog/send-to-your-devices.html
+- Category: Phone & Devices | Tool/Feature: Send to your devices
+- Platforms: Mac, Windows, Linux, iPhone & Android (New in 3.2) | Replaces: LocalSend, Send Anywhere
+- Summary: Transfer files, folders, notes, or URLs straight over your own Wi-Fi to one or multiple devices with encryption, checksum checks, and recipient approval.
+- Problem: Moving a 4 GB folder from a Mac to a Windows laptop or Android phone often resorts to slow cloud drives, USB sticks, or third-party relays with size limits and sign-in walls.
+- How It Works: Added in ByteSweep 3.2, Send to your devices pairs computers and phones over your local Wi-Fi network without accounts or cloud storage. Transfers are encrypted end-to-end, require explicit acceptance on the receiving screen, and verify file integrity automatically when each transfer finishes.
+- Workflow:
+  1. Open ByteSweep on both computers or install ByteSweep: Clean & Transfer on your iPhone/Android on the same Wi-Fi.
+  2. Select files, folders, text notes, or URLs and pick one or multiple target devices.
+  3. Tap Accept on the receiving device to complete an encrypted, checksum-verified LAN transfer.
+- Availability: Zero account, zero cloud limits — works across Mac, Windows, Linux, iOS, and Android.
+
+### Browse and Clean iPhone or Android Photos, Screenshots & Huge Videos on Your Computer
+- Article URL: https://shajeen.github.io/products-showcase/blog/phone-on-the-big-screen.html
+- Category: Phone & Devices | Tool/Feature: Your phone on the big screen
+- Platforms: Mac & Windows (pairs with iPhone/Android) | Replaces: Cramped mobile gallery sorting
+- Summary: Play phone videos, sort large photo libraries on a full monitor, and review duplicates or screenshots — while your phone still confirms every delete.
+- Problem: Sorting 15,000 photos, 4K screen recordings, and old screenshots on a small smartphone screen is tedious, yet trusting automatic remote cleaners feels risky.
+- How It Works: Your phone on the big screen lets your Mac or Windows monitor act as a fast viewport for your phone’s camera roll. Review duplicates, oversized videos, and screenshots comfortably with keyboard speed — and for safety, the phone itself prompts to confirm deletes.
+- Workflow:
+  1. Pair your iPhone or Android running Clean & Transfer with ByteSweep over local Wi-Fi.
+  2. Browse photos, play big videos full-size, and inspect clustered duplicates on your computer screen.
+  3. Queue items to clear and tap Confirm on your phone so nothing ever deletes silently.
+- Availability: Works directly over local Wi-Fi between ByteSweep desktop and phone apps.
+
+### Migrate to a New Mac or PC Over Wi-Fi Without Copying Years of Junk
+- Article URL: https://shajeen.github.io/products-showcase/blog/move-to-a-new-computer.html
+- Category: Phone & Devices | Tool/Feature: Move to a new computer
+- Platforms: Mac & Windows | Replaces: Bloated whole-disk cloning
+- Summary: Clean old build caches first, choose only the folders you want, and stream them directly to your new Mac or Windows PC over Wi-Fi.
+- Problem: Traditional migration assistants copy 100+ GB of forgotten installers, old app leftovers, and broken caches straight onto a brand-new SSD.
+- How It Works: Move to a new computer reverses the usual messy migration: first run ByteSweep’s safe cleaner to shed old gigabytes on your outgoing machine, select just your real user directories, and transfer them directly over encrypted local Wi-Fi to your new setup.
+- Workflow:
+  1. Run ByteSweep on your old Mac or PC to purge safe junk and trim duplicates first.
+  2. Select the exact project, document, and media folders worth moving.
+  3. Stream your clean workspace directly over Wi-Fi onto the new computer.
+- Availability: Supported between Mac and Windows computers on the same local network.
+
+### Completely Uninstall Apps With All Their Leftovers — Plus Orphan Files From Years Ago
+- Article URL: https://shajeen.github.io/products-showcase/blog/app-uninstaller.html
+- Category: Keep Apps in Order | Tool/Feature: App uninstaller
+- Platforms: Mac & Windows | Replaces: AppCleaner, App Cleaner & Uninstaller, Revo Uninstaller, IObit Uninstaller
+- Summary: Remove software together with application support caches, plists/registry traces, orphaned folders from long-deleted apps, and browser or system extensions.
+- Problem: Dragging an app to Trash on macOS or running basic uninstallers leaves behind multi-gigabyte Application Support folders, updater daemons, preferences, and stale browser extensions.
+- How It Works: App uninstaller maps installed applications to their hidden support directories, caches, containers, and launch agents so you can remove an app cleanly in one step. It also sweeps leftover folders orphaned by software deleted years ago and centralizes browser and system extensions.
+- Workflow:
+  1. Open App uninstaller in ByteSweep to inspect installed software along with total true footprint (binary + hidden support data).
+  2. Switch to Leftovers to spot orphaned containers and preferences belonging to apps no longer installed.
+  3. Remove selected software or orphaned traces cleanly with Undo safety.
+- Availability: Available on ByteSweep Pro for Mac and ByteSweep for Windows.
+
+### Audit Login Items, Broken Launch Daemons, and Local Adware Without Cloud Scans
+- Article URL: https://shajeen.github.io/products-showcase/blog/startup-and-security-check.html
+- Category: Keep Apps in Order | Tool/Feature: Startup and security check
+- Platforms: Mac & Windows | Replaces: KnockKnock, Autoruns
+- Summary: Inspect everything that auto-launches at boot, highlight dead pointers referencing uninstalled apps, and run a local check for known adware.
+- Problem: Slow boot times and background RAM bloat come from hidden helpers, scheduled tasks, and Login Items left running long after you stopped using the parent program.
+- How It Works: Startup and security check enumerates login items, launch agents, daemons, and startup registry entries alongside plain-English ownership details. It flags broken triggers pointing to missing binaries, lets you toggle startup entries cleanly, and performs an offline check against known adware signatures.
+- Workflow:
+  1. Open Startup and security check to inspect all active boot & login helpers.
+  2. Disable unnecessary updater daemons or clean dangling helpers pointing to deleted apps.
+  3. Run the on-device adware check anytime — zero cloud file submissions.
+- Availability: Reviewing startup items & privacy permissions is free during the 3-day trial.
+
+### Update Mac and Windows Apps From Sparkle, App Store, Homebrew, winget & Scoop in One Place
+- Article URL: https://shajeen.github.io/products-showcase/blog/app-updater.html
+- Category: Keep Apps in Order | Tool/Feature: App updater
+- Platforms: Mac & Windows | Replaces: MacUpdater, Latest, UniGetUI, Patch My PC
+- Summary: Check available updates across Sparkle, App Store, Homebrew, and GitHub on Mac — or winget, Microsoft Store, Chocolatey, and Scoop on Windows.
+- Problem: Software updates fragment across Mac App Store, Homebrew casks, Sparkle feeds, GitHub releases, winget, Chocolatey, and Scoop — meaning security patches sit unapplied for months.
+- How It Works: App updater consolidates package managers and direct update feeds into one unified checklist tailored to your OS. See version diffs clearly across Homebrew, Sparkle, GitHub releases, App Store, winget, Microsoft Store, Chocolatey, and Scoop without opening four terminals or store windows.
+- Workflow:
+  1. Open App updater in ByteSweep to check version status across all installed apps.
+  2. Review available updates across Homebrew, Sparkle, GitHub, winget, Chocolatey, Scoop, or store channels.
+  3. Trigger updates directly from one unified queue.
+- Availability: Free update scanning included inside the 3-day trial.
+
+### Recover Deleted Photos, Videos & Docs From USB Drives, SD Cards, NTFS & Recycle Bin
+- Article URL: https://shajeen.github.io/products-showcase/blog/file-recovery.html
+- Category: Recover & Protect | Tool/Feature: File recovery
+- Platforms: Mac & Windows | Replaces: Disk Drill, Recuva, EaseUS Data Recovery, PhotoRec
+- Summary: Scan removable USB sticks, camera SD cards, external disks — plus Windows NTFS volumes and Recycle Bin — to recover accidentally erased files.
+- Problem: Formatting the wrong SD card or emptying the Recycle Bin before checking a folder can lose irreplaceable shoots or documents unless recovered before new writes overwrite the sectors.
+- How It Works: ByteSweep includes built-in deep file recovery alongside daily cleanup: scan external SSDs, USB flash drives, SD cards, and Windows NTFS partitions to locate recoverable deleted photos, videos, and documents — and scanning is free during the 3-day trial so you can verify recoverable files before unlocking.
+- Workflow:
+  1. Avoid writing new files to the affected SD card, USB drive, or disk and connect it safely.
+  2. Open File recovery in ByteSweep and scan the removable volume or Windows partition for lost items.
+  3. Preview found files and save recovered copies to a different healthy drive.
+- Availability: Scanning for deleted files works free in the 3-day trial; restoring files unlocks with a single $15 once licence (50% off $29.99 until Dec 31).
+
+### Audit Camera, Mic & Screen Access Before Screen Sharing — Plus Windows Privacy Clean
+- Article URL: https://shajeen.github.io/products-showcase/blog/privacy-check.html
+- Category: Recover & Protect | Tool/Feature: Privacy check
+- Platforms: Mac & Windows | Replaces: Manual TCC privacy diving & Windows history cleanup
+- Summary: See every app granted camera, microphone, or screen capture permissions, preview screen-sharing exposure, and clear Windows local traces.
+- Problem: Permissions granted months ago to forgotten meeting tools or screen recorders stay enabled silently, while unprepared screen sharing risks exposing sensitive desktop content or recent Windows histories.
+- How It Works: Privacy check maps which apps hold sensitive macOS or Windows permissions (camera, microphone, screen recording), helps verify what viewers could see before you share your display, and includes a built-in Windows privacy cleaner.
+- Workflow:
+  1. Open Privacy check in ByteSweep before calls or during periodic security audits.
+  2. Review apps holding microphone, camera, and screen-recording permissions and revoke stale entries.
+  3. On Windows, clear tracking/session leftovers cleanly with the integrated privacy cleaner.
+- Availability: 100% local privacy audit — ByteSweep sends zero telemetry.
+
+### Clean iPhone Photo Clutter, Large Videos & Duplicate Contacts by Swiping Left or Right
+- Article URL: https://shajeen.github.io/products-showcase/blog/clean-and-transfer-iphone.html
+- Category: Mobile Apps | Tool/Feature: Clean & Transfer for iPhone
+- Platforms: iPhone (iOS 17+, App Store) | Replaces: Manual Photos scrolling & pricey mobile cleaner subs
+- Summary: Tinder-style swipe sorting for iPhone photos, automatic duplicate & big-video discovery, plus encrypted Wi-Fi file transfer to your Mac or PC.
+- Problem: Apple Photos fills up quickly with burst shots, 4K screen recordings, and duplicate snapshots while App Store cleaner apps demand $5–$10 weekly subscriptions.
+- How It Works: ByteSweep: Clean & Transfer for iPhone gives you a fast, tactile photo review flow — swipe left to mark junk, swipe right to keep — plus smart grouping for duplicates, huge videos, and duplicate contacts before anything deletes. It is free for your first 1 GB and 30 items, then a single $0.99 purchase (sale until 4 January 2027, reg. $4.99).
+- Workflow:
+  1. Install ByteSweep: Clean & Transfer from the iOS App Store (needs iOS 17 or later).
+  2. Swipe left/right through clustered bursts, duplicates, and heavy videos cleanly.
+  3. Optionally pair over Wi-Fi with ByteSweep desktop to view photos on a big screen or send folders directly.
+- Availability: Free for first 1 GB & 30 items; separate iOS App Store purchase ($0.99 sale until 4 Jan 2027).
+
+### Swipe-Clean Android Photos, Huge Videos & Unused Apps + Direct Wi-Fi File Transfer
+- Article URL: https://shajeen.github.io/products-showcase/blog/clean-and-transfer-android.html
+- Category: Mobile Apps | Tool/Feature: Clean & Transfer for Android
+- Platforms: Android (Android 11+, Google Play) | Replaces: Ad-heavy Android cleaners
+- Summary: Clean similar photos, oversized videos, duplicate contacts, and forgotten apps on Android 11+, and exchange files over local Wi-Fi cleanly.
+- Problem: Many Android cleaner utilities pack intrusive ads and bogus "RAM booster" buttons instead of honestly helping users spot large media files, similar photos, and dormant apps.
+- How It Works: ByteSweep: Clean & Transfer for Android runs natively on Android 11+, spotting near-similar photos, giant videos, duplicate contacts, and apps you never open — with review before deletion plus encrypted Wi-Fi transfers to your Linux, Windows, or Mac machine. Free for your first 1 GB and 30 items, then $0.99 once (until 4 January 2027, reg. $4.99).
+- Workflow:
+  1. Download ByteSweep: Clean & Transfer from Google Play (Android 11+).
+  2. Swipe cleanly through similar photos and inspect large videos or unused apps taking storage.
+  3. Transfer folders straight over Wi-Fi between Android and your desktop without cloud uploads or accounts.
+- Availability: Free for first 1 GB & 30 items; separate Google Play purchase ($0.99 sale until 4 Jan 2027).
+
+## Findow Guides (6)
+
+- Filter URL: https://shajeen.github.io/products-showcase/blog/index.html?product=findow
+- Product Site: https://findowmac.com/
+
+### Replace macOS Window Hunting With Findow’s Hold-and-Type Switcher and 14 Views
+- Article URL: https://shajeen.github.io/products-showcase/blog/findow-window-switcher.html
+- Category: Findow · Window Switcher | Tool/Feature: ⌥Tab Switcher & 14 Visual Styles
+- Platforms: macOS 14+ (Apple Silicon & Intel) | Replaces: AltTab, macOS Command-Tab per-app cycling
+- Summary: Jump straight to any window, minimized tab, or other Space by holding ⌥Tab and typing — with live video previews across 7 3D and 7 flat views.
+- Problem: macOS native ⌘Tab only switches applications, not individual windows, leaving minimized spreadsheets or second-display browser windows hidden unless you trawl through Mission Control.
+- How It Works: Findow leaves ⌘Tab intact and adds ⌥Tab for instant window switching plus ⌃⌥Space for a full overview of every window, minimized view, and Space. Hold ⌥Tab and type even with typos or initials, see live video keep playing in the highlighted preview, inspect Safari/Chrome tabs, and switch using 14 styles (3D Arc, Covers, Carousel, Ring, Flip stack, Panorama, Wheel — or flat Screen map, Grid, Row, Cascade, Fan, Thumbnails, List). Mouse middle or side buttons can trigger Findow too.
+- Workflow:
+  1. Hold `⌥Tab` (or press `⌃⌥Space` for the full overview) without changing your muscle memory for `⌘Tab`.
+  2. Type a few letters, initials, or tab title while holding — filter to minimized windows or other desktops.
+  3. Use `⌘W`, `⌘M`, `⌘H`, or `⌘Q` right inside the switcher, or drag a file onto a preview card to drop it directly.
+- Availability: Only macOS Accessibility permission is required; optional Screen Recording enables live local previews that never leave your Mac.
+
+### Restore Every App, Window Placement, and Browser Tab Set in One Shortcut
+- Article URL: https://shajeen.github.io/products-showcase/blog/findow-saved-workflows.html
+- Category: Findow · Workspaces | Tool/Feature: Saved Workflows (⌃⌥1–⌃⌥9)
+- Platforms: macOS 14+ | Replaces: Manual morning window & tab setup
+- Summary: Press ⌃⌥1 to ⌃⌥9 to reopen apps, exact multi-monitor window coordinates, and Chrome, Arc, Brave, Edge, or Safari tabs in seconds.
+- Problem: Rebuilding coding, writing, and admin setups after rebooting or disconnecting a desk monitor wastes minutes dragging panes back into position and digging through browser bookmarks.
+- How It Works: Save any desk arrangement once as a named Findow Workflow assigned to `⌃⌥1` through `⌃⌥9`. Triggering a workflow launches needed apps, restores exact bounds, reopens tab sets across Chrome, Arc, Brave, and Edge (plus Safari optionally, skipping private windows), and can tidy other windows on arrival without ever quitting open apps with unsaved work.
+- Workflow:
+  1. Arrange your apps, split windows, and research browser tabs just the way a project requires.
+  2. Save the layout as a Findow Workflow and assign a hotkey from `⌃⌥1` to `⌃⌥9`.
+  3. Switch setups anytime via hotkey or ⌥Tab search — Findow never quits apps so unsaved drafts stay protected.
+- Availability: Included in Findow’s single $9.99 Holiday licence alongside tiling, switcher, strip, and focus tools.
+
+### Snap Overlapping Mac Windows Into Clean Custom Grids With ⌃⌥T and Undo
+- Article URL: https://shajeen.github.io/products-showcase/blog/findow-auto-tiling.html
+- Category: Findow · Tiling Manager | Tool/Feature: One-Key Tidy & Custom Grids (⌃⌥T)
+- Platforms: macOS 14+ | Replaces: Rectangle Pro, Magnet
+- Summary: Press ⌃⌥T to tile desktop windows cleanly into built-in or custom grids without touching full-screen apps — and press ⌃⌥U to undo anytime.
+- Problem: Keeping reference notes beside code editors or spreadsheets quickly turns into manual corner dragging, while aggressive always-on tilers fight full-screen apps or fixed dialogs.
+- How It Works: Press `⌃⌥T` only when you want clutter arranged: Findow snaps desktop windows cleanly into your grid, preserves full-screen apps, lets unshrinkable dialogs float sensibly without covering neighbors, and stashes overflow cleanly. Press `⌃⌥T` again or `⌃⌥U` to undo arrangements step by step.
+- Workflow:
+  1. Open the windows you want side-by-side on your current desktop.
+  2. Press `⌃⌥T` to auto-arrange them into your chosen layout grid without altering full-screen Spaces.
+  3. Press `⌃⌥U` (or Menu Bar › Undo) anytime to restore the exact prior window sizes and positions.
+- Availability: Findow runs as a lightweight notarized menu-bar app with 1-day free trial and 14-day refund.
+
+### Work Without Shrinking Windows Using Findow’s Infinite Scrolling Strip
+- Article URL: https://shajeen.github.io/products-showcase/blog/findow-window-strip.html
+- Category: Findow · Scrolling WM | Tool/Feature: Scrolling Window Strip (⌃⌥→)
+- Platforms: macOS 14+ | Replaces: PaperWM / Niri scrolling WM workarounds
+- Summary: Keep every active window at full legible width along a horizontal scrolling strip so opening a fifth window never crushes the first four.
+- Problem: Traditional tiling managers divide fixed monitor pixels endlessly until browser docs and terminals become unreadable 300px slivers.
+- How It Works: Press `⌃⌥→` to switch desktop organization into an infinite horizontal scrolling strip inspired by scrolling window managers like Niri and PaperWM. Each window keeps a comfortable readable size; off-screen windows park cleanly at the edge with an indicator badge showing how many wait off-screen, and turning Strip off immediately brings every window back onto screen.
+- Workflow:
+  1. Use `⌃⌥→` to toggle Findow’s scrolling Strip layout on any desktop.
+  2. Keep writing, reading, and coding windows at full width while sliding horizontally along the strip.
+  3. Check the edge stash pill to jump directly to parked windows or switch back to grid mode seamlessly.
+- Availability: Zero SIP disabling, zero config-file maintenance, and full GUI control inside macOS Settings.
+
+### Dim Background Clutter and Blur Sensitive Windows Before Mac Screen Sharing
+- Article URL: https://shajeen.github.io/products-showcase/blog/findow-blackout-privacy.html
+- Category: Findow · Focus & Privacy | Tool/Feature: Blackout, Solo & Private Blur
+- Platforms: macOS 14+ | Replaces: Standalone screen-dimming & privacy utilities
+- Summary: Protect private chats and tabs during Zoom calls with Blackout/Solo dimming and automatic private-window blurring inside the switcher.
+- Problem: Sharing your Mac screen during demos or calls leaves noisy background chats, client folders, and personal tabs sitting one misclick away.
+- How It Works: Findow builds screen hygiene directly into window management: enable Solo or Blackout to darken everything behind your focused presentation window, and configure the ⌥Tab switcher to blur, hide thumbnails, or exclude private windows and non-active Spaces completely.
+- Workflow:
+  1. Configure Private Window rules inside Findow Settings to blur or conceal private windows in previews.
+  2. Turn on This Desktop Only when presenting so other Spaces never leak into `⌥Tab`.
+  3. Activate Blackout or Solo mode to dim surrounding distractions behind one window during live walkthroughs.
+- Availability: All window thumbnails stay strictly on-device with zero cloud recording.
+
+### Automate Window Layouts When Pluggable Monitors Connect or Office Wi-Fi Joins
+- Article URL: https://shajeen.github.io/products-showcase/blog/findow-auto-switching.html
+- Category: Findow · Multi-Display Automation | Tool/Feature: Monitor, Wi-Fi, Schedule & iCloud Sync
+- Platforms: macOS 14+ | Replaces: Per-location manual monitor re-arranging
+- Summary: Have workflows activate automatically when external displays plug in, at specific hours, on office Wi-Fi, or via Focus — synced over iCloud Drive.
+- Problem: Plugging an ultrawide desk monitor into a MacBook or switching from home studio to coffee shop forces tedious manual window resizing twice a day.
+- How It Works: Findow workflows attach triggers directly to hardware and context events: fire automatically when specific monitors attach, on scheduled weekday hours, upon joining a Wi-Fi SSID, or via Focus mode Shortcuts. Workflows and custom grids store cleanly in iCloud Drive or export to a portable file for your next Mac.
+- Workflow:
+  1. Save separate Findow Workflows for Desk Monitor, Laptop Travel, and Evening Focus.
+  2. Bind monitor-connect, schedule, Wi-Fi network, or Shortcuts triggers inside the workflow editor.
+  3. Enable iCloud Drive sync so your workflows and grids stay identical across Macs.
+- Availability: One $9.99 licence transfers between Macs anytime from Findow Settings.
+
+## Earmix Guides (6)
+
+- Filter URL: https://shajeen.github.io/products-showcase/blog/index.html?product=earmix
+- Product Site: https://earmix.app/
+
+### Control Every Mac App and Individual Browser Tab Volume Independently
+- Article URL: https://shajeen.github.io/products-showcase/blog/earmix-per-app-tab-volume.html
+- Category: Earmix · Mixer & Browser Tabs | Tool/Feature: Per-App & Browser-Tab Sliders (0–400%)
+- Platforms: macOS 14.2+ (Chrome, Edge, Brave, Arc, Vivaldi, Opera, Firefox, Safari) | Replaces: SoundSource, Background Music
+- Summary: Adjust Zoom, Spotify, and noisy autoplay browser tabs from silent to 400% boost with a non-clipping limiter — remembered per app.
+- Problem: macOS ships only one global system volume slider, making one quiet podcast tab or loud YouTube preview disrupt music and video meetings together.
+- How It Works: Earmix puts an individual fader for every running Mac app directly in your menu bar — ranging from muted up to a 400% boost safeguarded by an anti-clipping limiter. Native connectors even adjust Spotify, Apple Music, Apple TV, and QuickTime directly without reprocessing their audio, while the free Earmix Tabs extension isolates individual browser tabs across Chromium browsers, Firefox, and Safari.
+- Workflow:
+  1. Install Earmix (`macOS 14.2+`) and open its compact menu-bar mixer.
+  2. Add the free Earmix Tabs extension in Chrome, Edge, Brave, Arc, Vivaldi, Opera, Firefox, or Safari Settings › Extensions.
+  3. Set comfortable levels per app or tab (and even boost quiet talks above 100% cleanly) — Earmix remembers every level.
+- Availability: Free 1-day trial with no account or card; unadjusted apps take zero latency via normal macOS audio paths.
+
+### Automatically Lower Music During Calls and Record Mixed Meetings Locally to .m4a
+- Article URL: https://shajeen.github.io/products-showcase/blog/earmix-call-ducking-recording.html
+- Category: Earmix · Calls & Recording | Tool/Feature: Auto Call Ducking & .m4a Recorder
+- Platforms: macOS 14.2+ | Replaces: Manual Spotify pausing & separate call recorders
+- Summary: Drop background apps smoothly to 30% when Zoom, Meet, or FaceTime opens your mic, mute globally via ⌃⌥⇧A, and save local .m4a recordings.
+- Problem: Joining an unexpected huddle while music plays leaves you scrambling for two apps, while built-in meeting tools often forbid clean local reference audio.
+- How It Works: When Zoom, Google Meet, or FaceTime accesses your microphone, Earmix detects the call automatically and smoothly lowers other apps to 30% (adjustable), restoring them cleanly on hangup. Hit Record anytime to capture a single app or mixed call with your microphone directly to `Music › Earmix Recordings` as `.m4a`, or press `⌃⌥⇧A` to mute your mic everywhere (with muted-mic speaking reminders).
+- Workflow:
+  1. Enable Call ducking inside Earmix and choose your target dip percentage (default `30%`).
+  2. Use `⌃⌥⇧A` anytime to toggle a global microphone mute across all calling apps.
+  3. Click Record during calls or streams to save local `.m4a` files cleanly on your Mac (respecting local consent laws).
+- Availability: Audio recordings never leave your Mac or touch cloud servers.
+
+### Calibrate 52 Popular Headphones and Add 10-Band Per-App EQ on Mac
+- Article URL: https://shajeen.github.io/products-showcase/blog/earmix-headphone-eq-profiles.html
+- Category: Earmix · EQ & Headphone Calibration | Tool/Feature: 10-Band EQ, 52 AutoEq Curves & Spike Guard
+- Platforms: macOS 14.2+ | Replaces: eqMac, Boom 3D
+- Summary: Apply measured AutoEq correction curves for 52 headphone models, 10-band per-app EQ (`32 Hz–16 kHz`), Audio Unit plugins, and 12 dB Spike Guard.
+- Problem: Voices in poorly mastered meetings sound muddy while your studio headphones benefit from a completely different tonal curve than laptop speakers.
+- How It Works: Earmix equips every application row with a 10-band parametric/graphic equalizer (`32 Hz` to `16 kHz`, 8 presets), stereo balance, auto-leveling, and Audio Unit effect hosting. Pick your headphone model (AirPods through Sennheiser HD 600) under Devices › Headphone EQ to apply measured open-source AutoEq frequency curves automatically, protected by Spike Guard so abrupt ads never exceed +12 dB.
+- Workflow:
+  1. Open any app row in Earmix to dial in voice clarity or load an Audio Unit effect cleanly per app.
+  2. Choose your headphones under Devices › Headphone EQ from 52 measured AutoEq profiles.
+  3. Keep Spike Guard active to tame sudden volume jumps from loud trailers or alerts.
+- Availability: Early-bird $12.99 one-time licence (regular $49) covers 1 Mac with all updates.
+
+### Send Music to HomePod, Calls to AirPods, and Unlock HDMI Display Volume Keys
+- Article URL: https://shajeen.github.io/products-showcase/blog/earmix-output-routing.html
+- Category: Earmix · Audio Routing & Sync | Tool/Feature: Per-App Outputs, Dual Sync & AirPlay
+- Platforms: macOS 14.2+ | Replaces: Audio MIDI Setup multi-output hacks & SoundControl
+- Summary: Route each app to a different speaker or AirPlay receiver, drive two outputs in sync, and restore volume keys on external HDMI monitors.
+- Problem: External HDMI and DisplayPort monitors famously disable Mac keyboard volume buttons, while macOS forces all apps onto one default output device.
+- How It Works: With Earmix, each app can target its own physical output or AirPlay speaker — keeping Zoom on AirPods while Apple Music plays on HomePod. Need two outputs at once? Pair them in sync natively. Plugging into external HDMI/DisplayPort displays regains native volume key control immediately, and device profiles recall per-headphone volume caps automatically.
+- Workflow:
+  1. Pick a custom output device or AirPlay target directly beside any app inside Earmix.
+  2. Set a device profile (such as safe max loudness) so plugging in headphones recalls its own mix.
+  3. Adjust external HDMI/DisplayPort display loudness directly from your Mac keyboard (`⌥ + Volume` targets just the front app).
+- Availability: If Earmix closes, macOS seamlessly returns all apps to standard routing without losing settings.
+
+### Control Mac Volume From the Edge of Your Trackpad and Set Quiet-Hours Caps
+- Article URL: https://shajeen.github.io/products-showcase/blog/earmix-trackpad-shortcuts.html
+- Category: Earmix · Trackpad & Hearing Health | Tool/Feature: Edge Trackpad Volume, Quiet Hours & Sleep
+- Platforms: macOS 14.2+ | Replaces: Reaching for top function keys repeatedly
+- Summary: Slide along the right edge of your trackpad over any window for haptic volume control, set Quiet Hours (`22:00–07:00`), and add a sleep fade-out.
+- Problem: Touchbar-era habits or external keyboards make small volume adjustments clumsy when listening late at night.
+- How It Works: Turn on Edge Trackpad Volume in Earmix Settings to glide up or down along the right edge of your trackpad over any app (optionally without clicking, or holding `⇧⌥` for fine quarter-step precision). Pair with Quiet Hours (`22:00–07:00` or tied to a Focus mode) and a bedtime fade-out sleep timer.
+- Workflow:
+  1. Enable Edge trackpad control in Earmix Settings (granting Accessibility permission).
+  2. Slide up/down along the right trackpad edge to nudge volume smoothly with haptic feedback (`⇧⌥` for quarter steps).
+  3. Set Quiet Hours or Focus caps inside Earmix to protect hearing late at night.
+- Availability: Includes built-in hearing health exposure tracking.
+
+### Control Every Mac App Slider, Pause Music, and Mute Your Call Mic From iPhone
+- Article URL: https://shajeen.github.io/products-showcase/blog/earmix-iphone-remote.html
+- Category: Earmix · Companion Mobile App | Tool/Feature: Free Earmix iPhone Wi-Fi Remote
+- Platforms: iOS (App Store) + macOS 14.2+ | Replaces: Walking back to the desk or paid remote control apps
+- Summary: Pair your iPhone over local Wi-Fi QR code (free with Earmix) to adjust Mac app sliders, pause by placing iPhone face-down, or mute from Lock Screen.
+- Problem: Stepping across the studio to fix coffee or answering an unexpected phone call leaves Mac audio playing unless you run back to your keyboard.
+- How It Works: Included free on the iOS App Store, the Earmix iPhone app pairs over local Wi-Fi via a private QR token (resettable anytime, zero internet cloud relay). Use physical iPhone volume buttons to adjust your Mac, mute your Mac call mic from the Lock Screen, Control Center, or Action button, or lay the phone face-down (or receive an incoming iPhone call) to pause Mac playback automatically.
+- Workflow:
+  1. Enable Phone remote in Earmix Mac Settings and scan the QR code with the free Earmix iOS app.
+  2. Control per-app Mac sliders and output routes directly from your iPhone screen.
+  3. Use face-down pause or Lock Screen / Action button mic-mute shortcuts across your studio.
+- Availability: Free companion app included with Earmix for Mac ($12.99 once).
+
+## PaneStack Guides (6)
+
+- Filter URL: https://shajeen.github.io/products-showcase/blog/index.html?product=panestack
+- Product Site: https://panestack.app/
+
+### Organize Mac Files 10x Faster With Up to 16 Floating Panes and Instant Scenes
+- Article URL: https://shajeen.github.io/products-showcase/blog/panestack-16-panes-scenes.html
+- Category: PaneStack · Multi-Pane File Manager | Tool/Feature: 16 Floating Panes, F5/F6 & Scenes
+- Platforms: macOS 14+ (Apple Silicon & Intel) | Replaces: Path Finder, ForkLift, Commander One
+- Summary: Open Start (`⌘0`) for disk rings and recent work, split windows up to 16 panes (`72 ms` for 100k files), copy/move via F5/F6, and save Scenes (`⇧⌘L`).
+- Problem: Classic Apple Finder pushes you into awkward overlapping windows or single-column tabs whenever organizing releases across multiple project, client, and backup directories.
+- How It Works: PaneStack starts on a clean dashboard (`⌘0`) displaying disk capacity rings, recent files, and quick tidy jobs, then lets you split any direction up to 16 floating panes in one window — listing a 100,000-file folder in roughly `72 ms`. Press `F5` to copy or `F6` to move across panes, link pane scrolling with `⌃⌘L`, or save complete layouts as keyboard Scenes (`⌃⌘1–9`).
+- Workflow:
+  1. Open PaneStack (`⌘0`) and drag folders onto pane borders to split side-by-side or stacked views.
+  2. Use `F5` (Copy) and `F6` (Move) to transfer selected items straight into your second pane, or filter inline with folder spectrum Kind chips.
+  3. Save frequent multi-folder layouts as named Scenes (`⇧⌘L`, recall with `⌃⌘1–9`) across 8 light/dark themes.
+- Availability: $9.99 one-time licence for 1 Mac including every future version + 7-day refund guarantee.
+
+### Inspect Giant Directories With Uncropped Photo Mosaic and Visual Size Maps
+- Article URL: https://shajeen.github.io/products-showcase/blog/panestack-mosaic-size-views.html
+- Category: PaneStack · Visual Folder Views | Tool/Feature: 6 Folder Views Including Mosaic & Size Map
+- Platforms: macOS 14+ | Replaces: Cropped Finder icon grids & third-party media browsers
+- Summary: Switch per-pane between Cards (`⌘1`), List (with background folder sizes), Columns, Gallery, Size map, and Mosaic (`⌘6`) showing every image uncropped.
+- Problem: Finder icon view crops vertical and wide assets into awkward squares and hides actual folder sizes unless recalculated painfully slowly.
+- How It Works: Every pane in PaneStack maintains its own view independently. Pick `Cards (⌘1)` to peek inside subdirectories before clicking, `List` for automatic background-computed folder sizes, `Size map` to spot storage hogs instantly, or `Mosaic (⌘6)` to lay photos out in tidy, uncropped rows respecting true aspect ratios.
+- Workflow:
+  1. Click inside any active pane in PaneStack and switch view modes (`⌘1`–`⌘6`).
+  2. Inspect the thin colored type-spectrum line under each folder title and click Kind chips (Pictures, Documents, Video) to narrow results fast.
+  3. Turn on Zoom anytime to maximize one photo Mosaic pane temporarily, then snap back to all open panes.
+- Availability: Trial runs free for 1 full day with no credit card or sign-up.
+
+### Find Mac Files Using Plain English ("pdfs over 5 MB") and On-Device Photo Text
+- Article URL: https://shajeen.github.io/products-showcase/blog/panestack-library-vision-search.html
+- Category: PaneStack · On-Device Library Search | Tool/Feature: Plain-English Search, Vision OCR & Offline Drives
+- Platforms: macOS 14+ | Replaces: Memorizing Finder Spotlight metadata syntax
+- Summary: Open Library (`⇧⌘0`) to query local documents and scans naturally, read screenshot text with Apple Vision, and search unplugged external drives.
+- Problem: Finding a photo showing a whiteboard diagram or locating last week’s oversized attachment across folders and disconnected USB drives usually fails in filename-only search.
+- How It Works: PaneStack’s Library (`⇧⌘0`) aggregates Pictures, Videos, Music, and Documents into a unified local index searchable in plain English (`"pdfs from last week over 5 MB"`). Apple’s on-device Vision framework reads text inside screenshots and recognizes photo content strictly offline, while remembering offline external drives so you know which disk to plug in.
+- Workflow:
+  1. Press `⇧⌘0` to open PaneStack Library across all key local folders and indexed external drives.
+  2. Search using plain sizes, dates, download sources, or visual descriptions — all evaluated locally via Apple’s on-device models.
+  3. Inspect origin tracking to remember exactly where a downloaded asset came from.
+- Availability: Strict privacy: zero files, filenames, or prompts ever leave your Mac.
+
+### Sort Cluttered Folders Safely With Plan Previews and Relaunch-Proof ⌘Z Undo
+- Article URL: https://shajeen.github.io/products-showcase/blog/panestack-organize-undo.html
+- Category: PaneStack · Safe Organize & 20-Step Undo | Tool/Feature: Preview Sort Plans & Persistent 20-Step Undo
+- Platforms: macOS 14+ | Replaces: Risky batch shell scripts & manual drag-sorting
+- Summary: Preview folder sorts by kind or date, batch rename live, deduplicate by content hash, and press ⌘Z across 20 operations — even after relaunch.
+- Problem: Finder’s undo stack vanishes on quit and rarely covers automated renames or rule-based sorts cleanly.
+- How It Works: Organize analyzes messy directories, protects files still downloading or locked inside open projects, and presents the full destination tree before moving a single byte — uncheck or rename anything first. Even after closing and reopening PaneStack, its undo log preserves the past 20 file operations over the day so one `⌘Z` restores everything cleanly.
+- Workflow:
+  1. Click Organize on any cluttered folder to preview groupings by Kind or Date before confirming.
+  2. Use live preview Batch Rename or set automated Folder Rules to tag, convert, or sort arriving files.
+  3. Press `⌘Z` anytime (even after relaunching PaneStack) to undo up to 20 past moves, renames, or PDF edits.
+- Availability: Replaced originals in PDF/file transforms go safely into Trash rather than instant deletion.
+
+### Combine Images/PDFs, Split Page Ranges, and OCR Scans Directly From Your File Manager
+- Article URL: https://shajeen.github.io/products-showcase/blog/panestack-built-in-pdf-tools.html
+- Category: PaneStack · Built-In PDF Tools | Tool/Feature: Right-Click Combine, Split, Compress & OCR PDFs
+- Platforms: macOS 14+ | Replaces: Opening heavy standalone PDF editors for quick jobs
+- Summary: Right-click selected files in PaneStack to merge PDFs/images, split pages (`1-3, 5, 8-`), rotate/reorder thumbnails, shrink sizes, or run local OCR.
+- Problem: Combining receipts, extracting page 3 from a contract, or making a scan text-searchable normally interrupts file browsing to open separate heavy apps or sketchy websites.
+- How It Works: Select documents or images in any PaneStack pane, right-click › PDF, and work visually right in-app: merge PDFs and photos in dragged order, split by exact ranges (`1-3, 5, 8-`), drag page thumbnails to reorder or rotate, pick from 3 compression tiers with pre-computed before/after sizes, embed an invisible Apple Vision OCR text layer locally, or preserve PDF passwords — all undoable.
+- Workflow:
+  1. Select PDFs or images inside any PaneStack pane, right-click, and open PDF tools.
+  2. Reorder or rotate page thumbnails, enter split ranges, pick compression strength, or run on-device OCR.
+  3. Save a copy or replace in place safely (replaced files move cleanly to Trash with `⌘Z` undo).
+- Availability: Includes Wi-Fi local phone transfers & Trash safety with zero cloud PDF uploads.
+
+### Mount S3, SFTP & WebDAV Beside Local Folders and Transfer Files Over Wi-Fi
+- Article URL: https://shajeen.github.io/products-showcase/blog/panestack-servers-wifi-transfer.html
+- Category: PaneStack · Remote Servers & Phone Exchange | Tool/Feature: WebDAV, S3, SFTP Mounting & Local Wi-Fi Transfer
+- Platforms: macOS 14+ | Replaces: Separate FTP clients & cloud transfer workarounds
+- Summary: Connect SFTP, WebDAV, and S3 buckets directly in PaneStack’s sidebar using macOS Keychain, plus send files straight to your phone over local Wi-Fi.
+- Problem: Finder’s built-in Go › Connect to Server struggles with SFTP and S3 object storage, forcing users to juggle an FTP client beside Finder every day.
+- How It Works: Add any SFTP, WebDAV, or S3 endpoint once and keep it pinned under Servers in PaneStack’s sidebar, with credentials stored exclusively in your macOS Keychain and traffic moving straight between your Mac and host. For mobile devices, open a temporary local Wi-Fi drop link secured with a random per-session secret that closes the instant you dismiss the panel.
+- Workflow:
+  1. Click Add Server in PaneStack’s sidebar to configure WebDAV, SFTP, or S3 credentials in your Mac Keychain.
+  2. Drag files effortlessly between a local folder pane (`Pane 1`) and your remote server pane (`Pane 2`).
+  3. Use local Wi-Fi transfer when moving assets between your Mac and phone with zero cloud accounts.
+- Availability: Direct server connections only contact hosts you explicitly open.
+
+## Toggleworks Guides (7)
+
+- Filter URL: https://shajeen.github.io/products-showcase/blog/index.html?product=toggleworks
+- Product Site: https://togglework.app/
+
+### Replace a Dozen Heavy WordPress Plugins With One Clean Modular Switchboard
+- Article URL: https://shajeen.github.io/products-showcase/blog/toggleworks-zero-bloat-architecture.html
+- Category: Toggleworks · Modular WordPress | Tool/Feature: 188 Parts, 540+ Switches, Zero Unused Overhead
+- Platforms: WordPress (any theme) | Replaces: Installing 7–15 separate security, SEO, cache, backup & SMTP plugins
+- Summary: Manage 188 built-in tools from one unified wp-admin search across 1,150+ settings — anything switched off loads zero code on your site.
+- Problem: Running separate plugins for firewalls, caching, SEO, backups, SMTP, forms, and WooCommerce creates dashboard clutter, database bloat, update conflicts, and overlapping scripts on every page load.
+- How It Works: Toggleworks ships as a single lightweight WordPress plugin organizing 188 tools across 13 functional areas behind 540+ explicit switches and 1,150+ searchable settings. Recommended quick wins tailor to your setup in one screen with a site health checklist — and any part left toggled off executes zero PHP or frontend assets.
+- Workflow:
+  1. Upload Toggleworks once under `Plugins → Add New → Upload` and activate your licence key.
+  2. Check the Home screen quick wins or search any setting across all 13 functional areas.
+  3. Toggle on only the security, speed, SEO, or store tools your site uses — unused parts stay completely dormant.
+- Availability: All 188 parts included on every plan ($26/yr Solo to $299/yr Enterprise, or lifetime; staging sites free).
+
+### Lock Down WordPress With Built-In Firewall Rules, Passkey 2FA, and File Scanning
+- Article URL: https://shajeen.github.io/products-showcase/blog/toggleworks-wordpress-security.html
+- Category: Toggleworks · Security (18 Parts) | Tool/Feature: Firewall, 2FA, Passkeys & Malware Scanner
+- Platforms: WordPress | Replaces: Wordfence, iThemes / Solid Security, standalone 2FA & login plugins
+- Summary: Block SQL/XSS injection, bad bots, and brute-force logins while enabling native Passkeys/2FA, custom login URLs, and malware scans.
+- Problem: Standalone WordPress firewall suites often consume heavy admin memory, nag for pricey annual add-ons, or slow shared hosting with heavy background scanners.
+- How It Works: Toggleworks’ 18 Security parts harden wp-admin directly from your unified dashboard: deploy edge request filtering against SQL injection, script injection, path traversal, and scraper spikes by IP or country; add two-factor or passkey sign-ins; relocate the default login screen cleanly; and verify core/plugin integrity with the built-in Malware & File Scanner.
+- Workflow:
+  1. Toggle on Firewall (`TW-SEC-06`), Login Rate Limiting, and Hide Login URL in Toggleworks › Security.
+  2. Enable Passkeys or TOTP Two-Factor Authentication for all administrator and editor accounts.
+  3. Run the built-in Malware & File Scanner to catch unauthorized edits without third-party cloud agents.
+- Availability: Included at no extra tier fee across Solo, Freelancer, Studio, and Agency licences.
+
+### Speed Up WordPress 5–20x With Built-In HTML Caching, WebP Conversion & Lazy Loading
+- Article URL: https://shajeen.github.io/products-showcase/blog/toggleworks-page-cache-performance.html
+- Category: Toggleworks · Performance (18 Parts) | Tool/Feature: 5–20x HTML Page Cache, WebP & Lazy Load
+- Platforms: WordPress | Replaces: WP Rocket, LiteSpeed / W3 Total Cache, standalone WebP & lazy-load plugins
+- Summary: Serve static HTML pages before WordPress boots (skipping carts, checkouts, and logged-in users automatically) alongside WebP image optimization.
+- Problem: Paying separate yearly renewals for caching plugins and image optimization SaaS quotas adds ongoing costs and breaks dynamic WooCommerce cart fragments when misconfigured.
+- How It Works: Toggleworks Performance (`18 parts`) pairs a ready-made HTML Page Cache (`TW-PRF-13`, commonly 5–20x faster TTFB by bypassing PHP execution for anonymous visitors while smartly excluding carts, checkouts, and logged-in sessions) with automatic WebP compression and scroll-triggered lazy loading — invalidating edited pages cleanly.
+- Workflow:
+  1. Switch on Page Cache inside Toggleworks › Performance so anonymous visitors receive cached static HTML.
+  2. Keep automatic cart, checkout, and logged-in session bypass rules active for dynamic stores.
+  3. Enable Image Optimizer (WebP generation) and Lazy Load from the same screen without external API subscriptions.
+- Availability: Compatible with any modern theme or page builder.
+
+### Build Dynamic Pricing Tiers, Buy-X-Get-Y Sales & Slide-Out Carts Without Store Bloat
+- Article URL: https://shajeen.github.io/products-showcase/blog/toggleworks-woocommerce-growth.html
+- Category: Toggleworks · WooCommerce (35 Parts) | Tool/Feature: Dynamic Pricing, BOGO, Side Cart & Recommendations
+- Platforms: WordPress + WooCommerce | Replaces: Paid WooCommerce Dynamic Pricing, Side Cart & Upsell add-ons
+- Summary: Unlock 35 modular store tools automatically when WooCommerce is active: scheduled sales, tiered discounts, BOGO, recommendations, and side cart.
+- Problem: Adding quantity breaks, Buy X Get Y offers, and a fast drawer cart in WooCommerce usually costs three $79/yr extensions stacked atop an already busy checkout.
+- How It Works: As soon as Toggleworks detects WooCommerce installed, all 35 commerce modules become available cleanly inside wp-admin: build code-free promotional rules (BOGO, quantity price breaks, cart-threshold rewards, scheduled user-role offers), attach smart product recommendations, and activate a conversion-focused Slide-Out Side Cart.
+- Workflow:
+  1. Install Toggleworks on any WooCommerce store to reveal the 35 WooCommerce modules automatically.
+  2. Create quantity-tier or Buy X Get Y campaigns in Dynamic Pricing Rules targeting guest, wholesale, or VIP roles.
+  3. Enable the native Side Cart & Smart Recommendations to lift average order value without three extra extension subscriptions.
+- Availability: Test every store campaign risk-free on staging/dev copies (staging always uses 0 seats).
+
+### Make Any WordPress Site Readable by ChatGPT, Claude & Perplexity With Dualmark AEO
+- Article URL: https://shajeen.github.io/products-showcase/blog/toggleworks-ai-aeo-markdown.html
+- Category: Toggleworks · AI & Dualmark AEO (22 Parts) | Tool/Feature: Auto Markdown Mirrors, llms.txt & BYOK AI Agent
+- Platforms: WordPress | Replaces: Manual llms.txt generators & unguarded AI crawler HTML scrapes
+- Summary: Automatically serve clean `.md` Markdown versions to AI crawlers, generate `llms.txt` & Markdown sitemaps, control AI training bots, and run BYOK agents.
+- Problem: Most WordPress themes bury core product pricing and docs inside div-heavy HTML and scripts, wasting LLM tokens and causing AI answers to misread your pages.
+- How It Works: Toggleworks’ 22 AI parts bring full Dualmark AEO spec support (14/14 checks) natively to WordPress: every post and page automatically exposes clean Markdown (served cleanly to AI bots or at `.md`), generates `llms.txt` and Markdown sitemaps, configures per-bot AI crawler & training policies in `robots.txt`, and supports BYOK Anthropic, OpenAI, or Google agents capped by monthly budget and explicit approval.
+- Workflow:
+  1. Toggle on Markdown for AI Agents, `llms.txt`, and AI Crawler Rules inside Toggleworks › AI.
+  2. Configure robots policy rules choosing which answer engines index pages vs train on content.
+  3. Connect your own Anthropic, OpenAI, or Google key optionally with hard monthly limits and step-by-step approval.
+- Availability: Includes Agent Readiness diagnostics directly inside wp-admin.
+
+### Handle WordPress SEO, Off-Site S3 Backups, Code Snippets & SMTP Email in One Place
+- Article URL: https://shajeen.github.io/products-showcase/blog/toggleworks-seo-backups-smtp.html
+- Category: Toggleworks · SEO, Core & Email (43 Parts) | Tool/Feature: Titles/Schema, Off-Site Backups & SMTP Reliability
+- Platforms: WordPress | Replaces: Yoast SEO, UpdraftPlus, WP Mail SMTP, Code Snippets, Redirection
+- Summary: Unify titles, XML sitemaps, Schema markup, scheduled S3/Dropbox/FTP backups, redirects, safe code snippets, SMTP logs, forms, popups, and content tools.
+- Problem: Routine site plumbing — SEO tags, 301 redirects, off-site database backups, reliable transactional email, custom snippets, and lead forms — often requires half a dozen freemium plugins pushing constant upgrade banners.
+- How It Works: Toggleworks consolidates Core (`27 parts`: S3/Dropbox/FTP backups, redirects, code snippets), SEO (`11 parts`: meta tags, OG social previews, XML sitemaps, Schema), Email (`5 parts`: SMTP routing, sent email log, staging Test Mode), Marketing (`9 parts`: forms inbox, popups, GA4), and Content (`10 parts`: custom fields, calendar, bulk editor) cleanly with zero nag banners.
+- Workflow:
+  1. Switch on Titles & Meta, XML Sitemap, and Schema Markup under Toggleworks › SEO.
+  2. Connect S3, Dropbox, or FTP credentials in Core › Database Backups for automated off-site protection.
+  3. Configure SMTP and enable Mail Control Test Mode on staging sites so test checkouts never email real customers.
+- Availability: Includes 12 Interface tidying tools (Admin Menu Manager, Media Folders, Columns) at zero extra fee.
+
+### Manage Client Fleets, Automate Uptime Reports, White-Label Admin & Extend Bricks Builder
+- Article URL: https://shajeen.github.io/products-showcase/blog/toggleworks-agency-bricks-whitelabel.html
+- Category: Toggleworks · Agency, Bricks & White Label (21 Parts) | Tool/Feature: Multi-Site Dashboard, Client Reports, White Label & Bricks
+- Platforms: WordPress + optional Bricks Builder | Replaces: Separate fleet managers, uptime pingers, white-label & Bricks add-ons
+- Summary: Equip agencies with central Site Manager, Uptime Monitor, Client Reports, login/plugin branding, and 7 native Bricks Builder elements & dynamic tags.
+- Problem: Agencies maintaining dozens of client sites lose hours bouncing between external monitoring dashboards, PDF report generators, branding snippets, and Bricks extension packs.
+- How It Works: Toggleworks scales smoothly from single-site Freelancers ($69/yr 5 sites) up to Studio ($109/yr 25 sites), Agency (100 sites), Agency Pro (250 sites), and Enterprise (unlimited sites): bundle uptime checks, multi-site status management, automated client reports, white-label login/admin branding, and 7 deep Bricks Builder integration parts right inside one plugin.
+- Workflow:
+  1. Activate White Label (`3 parts`) to put your agency name and logo cleanly onto client login and wp-admin.
+  2. Connect client sites to Agency Site Manager, Uptime Monitor, and automated monthly Client Reports.
+  3. On sites using Bricks Builder, enable Toggleworks’ 7 extra elements, dynamic tags, interactions, and display conditions.
+- Availability: All lifetime plan options keep every update permanently with no yearly renewal lock-in.
+
+## Docsi.si Guides (6)
+
+- Filter URL: https://shajeen.github.io/products-showcase/blog/index.html?product=docsi
+- Product Site: https://docsi.si/
+
+### Merge, Split, and Compress Sensitive PDFs Inside Your Browser Tab With Zero Uploads
+- Article URL: https://shajeen.github.io/products-showcase/blog/docsi-local-pdf-essentials.html
+- Category: Docsi.si · WebAssembly PDF Tools | Tool/Feature: Zero-Upload Merge, Split & Compress PDF
+- Platforms: Web Browser (Offline WebAssembly) | Replaces: Cloud PDF sites with upload queues, limits & privacy risks
+- Summary: Combine PDFs, convert images to PDF, split page ranges cleanly, or compress oversized documents directly in browser RAM — free with no watermarks.
+- Problem: Uploading signed leases, bank statements, passports, or client contracts to unknown free PDF websites exposes private documents to external servers and slaps limits or watermarks on downloads.
+- How It Works: Docsi.si compiles its entire PDF & document engine into local browser WebAssembly. Your files stay completely on your computer (`0 KB` uploaded over the internet), process instantly at native speeds with no file queues or sign-ups, and continue working even if you turn Wi-Fi off once loaded.
+- Workflow:
+  1. Open docsi.si (`Free, no sign-up`) and pick Merge PDF, Split PDF, Compress PDF, or drop any file into the Smart Detector.
+  2. Arrange pages visually or specify exact page split ranges directly inside the browser tab.
+  3. Download clean, watermark-free PDFs immediately without uploading a single byte.
+- Availability: 100% free with zero daily limits, accounts, or server uploads.
+
+### Sign Contracts, Edit PDF Text Inline, and Flatten Form Fields Without Installing Software
+- Article URL: https://shajeen.github.io/products-showcase/blog/docsi-sign-edit-flatten-pdf.html
+- Category: Docsi.si · Sign, Edit & Forms | Tool/Feature: Sign, Edit Text, Fill & Flatten Forms Locally
+- Platforms: Web Browser (Offline WebAssembly) | Replaces: Expensive desktop PDF subscription suites
+- Summary: Draw or upload e-signatures, edit PDF lines directly, fill form fields, annotate or strip markups, convert to editable Word, and bake/flatten forms cleanly.
+- Problem: Signing an HR offer, fixing a typo in a generated invoice, or baking form entries so recipients cannot alter figures typically pushes people toward trial-gated subscriptions.
+- How It Works: Inside Docsi.si’s 93 PDF utilities, you can draw/type/upload clean signatures (`Sign PDF`), click a line to rewrite existing PDF text (`Edit PDF text`), convert PDFs to editable `.docx` (`PDF to Word`), inspect/fill interactive form fields (`Fill PDF form`), stamp headers/footers or text annotations, and lock completed pages with `Flatten PDF`.
+- Workflow:
+  1. Drop your PDF onto docsi.si to sign, edit text inline, fill form boxes, or add highlights.
+  2. Run `Flatten PDF` when sending final contracts or expenses so form fields and stamps bake permanently into pages.
+  3. Save locally right from memory — private contracts never touch any cloud bucket.
+- Availability: Part of 93 free local PDF tools on docsi.si.
+
+### Make Scanned PDFs Searchable With Browser OCR, Build Booklets & Layout ID Cards
+- Article URL: https://shajeen.github.io/products-showcase/blog/docsi-ocr-booklet-nup-print.html
+- Category: Docsi.si · OCR, Imposition & Print Layout | Tool/Feature: Local OCR, N-Up (`2–16`), Booklet & ID Card Sheet
+- Platforms: Web Browser (Offline WebAssembly) | Replaces: Manual print layout guesswork & cloud OCR queues
+- Summary: Turn scans into searchable text locally via OCR PDF, arrange 2-sided booklets, tile 2–16 pages per sheet (N-up), or place ID front & back at true size.
+- Problem: Printing double-sided booklets, shrinking slides cleanly to 4-up handouts, or aligning both sides of an ID card at actual physical dimensions onto one A4 sheet causes endless printer misfires.
+- How It Works: Docsi.si turns complex print imposition and OCR into single-step browser utilities: `OCR PDF` embeds searchable text locally without uploading scans; `Make a booklet` reorders pages cleanly for duplex printing; `N-up` fits 2, 4, 6, 8, 9, or 16 sharp pages onto every sheet; and `ID card front and back on one page` centers both sides at real-world size on A4 or Letter.
+- Workflow:
+  1. Pick `OCR PDF`, `Make a booklet`, `N-up`, `Large print PDF`, or `ID card front and back on one page` on docsi.si.
+  2. Adjust page margins, numbering templates (`Page {n} of {total}`, Roman numerals), or dark-mode color inversion.
+  3. Download print-ready vector PDF output with zero server latency.
+- Availability: Includes 26 printable template tools alongside PDF print utilities.
+
+### Repair Damaged PDFs, Extract Embedded Originals, Audit Fonts, and Stamp QR Codes Offline
+- Article URL: https://shajeen.github.io/products-showcase/blog/docsi-pdf-audit-extract-repair.html
+- Category: Docsi.si · Repair, Fonts & Extraction | Tool/Feature: Repair PDFs, Inspect Fonts, Stamp QR & Extract Assets
+- Platforms: Web Browser (Offline WebAssembly) | Replaces: Lossy screenshot workarounds for broken PDFs
+- Summary: Rebuild corrupted PDF structures, pull embedded images/attachments at full quality, audit embedded fonts, apply letterheads, and prune blank pages.
+- Problem: Corrupted downloads fail to open in Preview or Acrobat, while pulling high-res images back out of a presentation PDF via screenshots ruins image resolution.
+- How It Works: Docsi.si includes deep structural utilities alongside visual editors: `Repair PDF` reconstructs damaged xref tables and streams; `Extract images from PDF` and `Extract PDF attachments` recover original unmodified assets/portfolios; `PDF fonts` audits embedded typefaces and encodings; `Remove blank pages` strips stray blank scans; and `Add QR code to PDF` / `Add letterhead` stamps cleanly on chosen pages.
+- Workflow:
+  1. Use `PDF info` or `PDF fonts` to inspect document properties, bookmarks, annotations, and embedded typefaces locally.
+  2. Recover high-resolution embedded photos (`Extract images from PDF`) or attached portfolio files without re-rendering.
+  3. Run `Repair PDF`, reorder or reverse pages, and stamp dynamic QR links directly in your browser tab.
+- Availability: Zero uploads make it safe for sensitive corporate, medical, or legal archives.
+
+### Edit Video, Audio, Images & Documents — 225 Free Browser Tools With Zero Server Uploads
+- Article URL: https://shajeen.github.io/products-showcase/blog/docsi-media-image-audio-video.html
+- Category: Docsi.si · Media, Video, Audio & Background Tools | Tool/Feature: 101 Image Tools, 124 Video/Audio & BG Removal
+- Platforms: Web Browser (Offline WebAssembly) | Replaces: Paid online media converters with watermark & file size gates
+- Summary: Cut photo backgrounds, convert audio/video tracks, convert formats, and batch edit documents directly in WebAssembly without uploading multi-MB media.
+- Problem: Uploading a 300 MB video clip or portrait photo just to trim audio, remove a background, or convert container formats wastes bandwidth and risks file retention.
+- How It Works: Beyond PDFs (`93`), Docsi.si runs `92` Document utilities, `101` Image editors (including offline `Remove background`), `124` Video & Audio processors, and fun output tools like `Text to handwriting` completely locally inside your browser sandbox.
+- Workflow:
+  1. Browse Documents, Images, or Video & audio categories from the header at docsi.si.
+  2. Drop audio clips, video snippets, or portrait photos right onto the browser workspace.
+  3. Export processed files immediately with no queues, zero accounts, and zero watermarks.
+- Availability: Works across desktop and mobile browsers even offline after load.
+
+### 1,065 Free Everyday Browser Utilities: Developer Formatters, Calculators & Smart File Routing
+- Article URL: https://shajeen.github.io/products-showcase/blog/docsi-developer-calculators-offline.html
+- Category: Docsi.si · Dev, Calculators & Smart Detector | Tool/Feature: 130 Dev Tools, 145 Calculators, Security & Auto-Detect
+- Platforms: Web Browser (Offline WebAssembly) | Replaces: Ad-cluttered single-purpose calculator & dev formatter tabs
+- Summary: Access 130 developer/design utilities, 145 calculators, 106 math/date tools, 15 security checks, and local smart file detection in one bookmark.
+- Problem: Jumping across dozens of ad-ridden online utilities for regex testing, UUID/hash checks, date math, unit conversion, and ID validation slows daily engineering and admin work.
+- How It Works: Docsi.si consolidates `1,065` cleanly organized client-side tools across `14` categories (`Calculators 145`, `Developer & design 130`, `Maths & dates 106`, `Text & languages 99`, `Files & data 55`, `Health & fitness 39`, `Printables 26`, `ID & number checks 22`, `Search & AI 18`, `Security 15`). Not sure which tool fits? Drop your file onto the homepage and Docsi inspects its local signature to suggest the right tool cleanly.
+- Workflow:
+  1. Press `Ctrl K` on docsi.si to jump immediately to any of the 1,065 utilities by keyword.
+  2. Or drop any mystery file on the home page so Docsi diagnoses its type locally and suggests matching actions.
+  3. Bookmark docsi.si once to cover documents, media, dev utilities, and offline calculators free forever.
+- Availability: 100% free across all 14 categories with zero tracking or sign-ups.
+
+## ImageCompressor.si Guides (6)
+
+- Filter URL: https://shajeen.github.io/products-showcase/blog/index.html?product=imagecompressor
+- Product Site: https://imagecompressor.si/
+
+### Shrink JPEG, PNG, WebP, AVIF, and Animated GIF Files Up to 88% Smaller Without Sign-Up
+- Article URL: https://shajeen.github.io/products-showcase/blog/imagecompressor-format-compression.html
+- Category: ImageCompressor.si · Format Optimization | Tool/Feature: Compress JPG, PNG, WebP, AVIF, HEIC & GIF
+- Platforms: Web Browser (287 Free Tools) | Replaces: Single-format upload limiters & TinyPNG daily caps
+- Summary: Drop up to 20 images (`20 MB` each) or a whole folder to cut file weight drastically while preserving sharp PNG transparency and animated GIF frames.
+- Problem: Uploading heavy 4.8 MB camera photos slows pages, fills email quotas, and hits tight single-file limits across web portals.
+- How It Works: ImageCompressor.si optimizes every major raster format cleanly in seconds — shrinking typical JPEGs up to ~88%, compressing transparent PNGs cleanly, lightening next-gen WebP and AVIF assets, taming heavy iPhone HEIC captures, and slimming multi-frame animated GIFs without breaking animations. Batch up to 20 images (20 MB each) at once free, over encrypted EU connections with auto-deletion inside 1 hour.
+- Workflow:
+  1. Open imagecompressor.si (`No Sign-up`) and drag up to 20 files or an entire folder directly onto the page.
+  2. Compare original vs optimized output sizes (for example `4.8 MB JPG → 612 KB` or `WebP`).
+  3. Download compressed assets individually or in one clean batch — uploads delete automatically within 1 hour.
+- Availability: 287 free image tools; originals are never retained and generated outputs clear within 1 hour.
+
+### Compress (or Resize) Any Photo, Signature, or Scanned PDF to an Exact 20 KB–200 KB Cap
+- Article URL: https://shajeen.github.io/products-showcase/blog/imagecompressor-exact-kb-target.html
+- Category: ImageCompressor.si · Exact Size Targeting | Tool/Feature: 39 Exact KB/MB Tools (`20 KB`–`2 MB` & DPI)
+- Platforms: Web Browser | Replaces: Trial-and-error slider exporting in Photoshop/Preview
+- Summary: Choose hard targets like `20 KB`, `50 KB`, `100 KB`, `150 KB`, `200 KB`, `500 KB`, `1 MB`, or exact DPI — including increasing KB when portals enforce minimums.
+- Problem: Government visa forms, job portals, university applications, and exam uploads reject images that exceed 50 KB or 200 KB by a single kilobyte — or reject files too small.
+- How It Works: Instead of guessing JPEG quality percentages ten times in a row, pick one of ImageCompressor.si’s 39 exact-size presets (`20 KB`, `50 KB`, `100 KB`, `150 KB`, `200 KB`, `500 KB`, `1 MB`, `2 MB`, DPI adjusters, scanned-PDF compression under target size, and minimum-KB file inflation). The engine converges cleanly under your chosen cap while keeping faces and signatures crisp.
+- Workflow:
+  1. Pick your exact form cap (`Compress to 20 KB`, `100 KB`, `200 KB`, etc.) from Exact Size tools.
+  2. Drop your JPG, PNG, WebP, or scanned PDF document and let the optimizer hit the KB budget automatically.
+  3. Check exact pixel DPI or download immediately ready to upload.
+- Availability: Dedicated JPG-to-100KB, PNG-to-100KB, and PDF-under-cap tools work with zero login.
+
+### Convert HEIC, RAW, PSD, PDF, AVIF, SVG & Webpages Across 100+ Formats in One Place
+- Article URL: https://shajeen.github.io/products-showcase/blog/imagecompressor-format-conversion.html
+- Category: ImageCompressor.si · 100+ Format Conversion | Tool/Feature: Convert Across 100+ Formats & Webpage Screenshots
+- Platforms: Web Browser | Replaces: Fragmented single-format converter bookmarks
+- Summary: Open Apple HEIC, Photoshop PSD, Camera RAW (Pro), WebP, or AVIF everywhere — plus HTML-to-image captures, favicons (.ico), and ordered image-to-PDF sets.
+- Problem: iPhone `.heic` photos, design `.psd` layers, modern `.avif`/`.webp` downloads, and multi-page PDFs constantly collide with older portals expecting plain JPG or PNG.
+- How It Works: With 68 conversion workflows spanning 100+ formats (`JPEG, PNG, WebP, AVIF, HEIC, PSD, PDF, GIF, TIFF, BMP, SVG, ICO`, plus Camera RAW on Pro), ImageCompressor.si converts cleanly in seconds — including Webpage/HTML screenshot generation, Base64 data URIs, favicon `.ico` generators, and compiling ordered JPG sets into PDFs under strict KB caps.
+- Workflow:
+  1. Choose a conversion pair (`HEIC → JPG`, `JPG → WebP`, `PDF → JPG`, `PSD → JPG`, or `PNG → ICO`).
+  2. Drop your files or folder and preserve clarity/ordering automatically.
+  3. Optionally pair conversion with exact KB limits (e.g., `JPG to PDF under 200 KB`).
+- Availability: Interface supports both English and Slovenian with System/Light/Dark appearance modes.
+
+### Format Passport, UPSC, IBPS, NEET UG, RRB & Social Images Plus Strip EXIF Metadata
+- Article URL: https://shajeen.github.io/products-showcase/blog/imagecompressor-exam-id-resizing.html
+- Category: ImageCompressor.si · Edit, EXIF & Exam Presets | Tool/Feature: Crop, EXIF Strip, Redact & Exam/ID Presets
+- Platforms: Web Browser | Replaces: Manual pixel/cm calculators for strict application forms
+- Summary: Resize, circle-crop, stitch screenshots, strip GPS/camera EXIF metadata, blur/redact regions, and generate exact UPSC, IBPS, NEET UG, FPSC, BPSC & passport files.
+- Problem: Competitive exams and visa submissions enforce strict pixel ratios, KB caps, and signature dimensions while raw smartphone photos silently embed GPS location coordinates inside EXIF tags.
+- How It Works: ImageCompressor.si pairs 51+ core image editors (resize by px/%, locked ratio & circle crops, metadata inspector & one-click EXIF removal, blur/pixelate/redact, collage & long-screenshot stitcher, social OG/WhatsApp/YouTube banner presets) with dedicated purpose templates for Passport/ID, UPSC, IBPS, NEET UG, RRB Railway, FPSC, and BPSC forms.
+- Workflow:
+  1. Select your exact form template (`UPSC`, `IBPS`, `NEET UG`, `Passport/ID`, or `WhatsApp DP without cropping`).
+  2. Adjust framing cleanly and strip sensitive camera/GPS EXIF tags before saving.
+  3. Download upload-verified photos and signatures ready for submission.
+- Availability: Includes QR & Wi-Fi QR code generators and A4 print-size resizers.
+
+### Scan Any Website or Sitemap Page-by-Page and Download Optimized Assets in One ZIP
+- Article URL: https://shajeen.github.io/products-showcase/blog/imagecompressor-website-optimizer.html
+- Category: ImageCompressor.si · Website Optimizer | Tool/Feature: Whole-Website & Sitemap Image Scanner
+- Platforms: Web Browser (imagecompressor.si/website-optimizer) | Replaces: Running manual Lighthouse audits + re-exporting hundreds of assets
+- Summary: Enter a URL, sitemap, or page list (up to 5 pages free per scan) to audit bloated images, scripts, and CSS per page — downloading ready replacement ZIPs.
+- Problem: Checking only a homepage misses oversized hero banners, wrong-sized logos, and uncompressed PNGs hiding across blog posts, landing pages, and category archives.
+- How It Works: ImageCompressor.si’s Website Optimizer crawls pages starting from a root URL, XML sitemap, or custom page list (free up to 5 pages per scan), deduplicating shared assets across hundreds of routes while pinpointing files larger than displayed containers. It outputs a ready ZIP containing optimized replacements mapped cleanly back to your paths.
+- Workflow:
+  1. Visit `imagecompressor.si/website-optimizer` and paste your website URL, sitemap URL, or page list.
+  2. Inspect per-page image, script, CSS, and font breakdowns highlighting oversized assets.
+  3. Download the optimized asset ZIP alongside its exact replacement path map.
+- Availability: Free up to 5 pages per scan; larger full-site crawls supported on upgraded tiers.
+
+### Automate Exact-KB Compression and Format Pipelines via REST API, CLI & MCP Server
+- Article URL: https://shajeen.github.io/products-showcase/blog/imagecompressor-api-mcp-developers.html
+- Category: ImageCompressor.si · Developers API & MCP | Tool/Feature: OpenAPI REST API, TypeScript/Python SDKs & MCP
+- Platforms: HTTP REST API, TypeScript, Python, CLI & MCP | Replaces: Maintaining custom sharp/libvips microservice infrastructure
+- Summary: Compress to exact bytes (`target_bytes`), convert formats, remove backgrounds, and run signed webhook pipelines from code or AI coding agents via MCP.
+- Problem: Building elastic Sharp/ImageMagick workers to enforce strict target KB sizes, run multi-step media pipelines, and handle bursts adds backend DevOps overhead.
+- How It Works: Every capability on ImageCompressor.si is exposed via a clean OpenAPI-documented REST endpoint (for example `POST /api/v1/compress?format=webp&target_bytes=100000`), dependency-free TypeScript and Python SDKs, a terminal build CLI, multi-step async pipelines with signed webhooks, and an HTTP MCP Server so AI agents can optimize images autonomously.
+- Workflow:
+  1. Generate an API key from `imagecompressor.si/developers` and call `POST /api/v1/compress` with `?format=webp&target_bytes=100000`.
+  2. Install the zero-dependency TypeScript or Python client or wire the build CLI into CI.
+  3. Connect the HTTP MCP server endpoint to give AI assistants exact-KB image optimization directly.
+- Availability: Clean OpenAPI spec with zero-dependency TypeScript and Python SDK clients.
+
+## Print My Year Guides (5)
+
+- Filter URL: https://shajeen.github.io/products-showcase/blog/index.html?product=printmyyear
+- Product Site: https://printmyyear.com/
+
+### How Print My Year Generates Unique 2027 Calendar Art Directly From Your Family Name
+- Article URL: https://shajeen.github.io/products-showcase/blog/printmyyear-name-grown-artwork.html
+- Category: Print My Year · Generative Artwork | Tool/Feature: 54 Designs Grown From Your Family Name
+- Platforms: Web Browser (printmyyear.com) | Replaces: Generic stock-photo calendars identical for every buyer
+- Summary: Type your family name and watch flowers, contours, spirographs, or constellations redraw dynamically — pick from 54 themes across 7 visual collections.
+- Problem: Store-bought or template photo calendars look identical across thousands of homes, requiring hours of tedious clip-art dragging just to add basic personalization.
+- How It Works: Print My Year feeds the letters of your family name into generative illustrations spanning 54 themes (`Signature 8`, `Nature 9`, `Modern & pop 10`, `Art & craft 9`, `Kids 6`, `Faith & culture 6`, `Minimal & classic 6`). Change even one letter and the artwork — seasonal flowers (`Garden`), island topography (`Contours`), growth rings (`Tree rings`), geometric ceramics (`Bauhaus`), ink fractures (`Kintsugi`), or kids’ `Little monsters` — redraws distinctly for your family.
+- Workflow:
+  1. Open `printmyyear.com` and type your family or household name into the live designer.
+  2. Preview and switch freely across all 54 designs (`Signature`, `Nature`, `Modern & pop`, `Art & craft`, `Kids`, `Faith & culture`, `Minimal`).
+  3. Customize palette, Sunday or Monday week start, and download a free watermarked proof anytime.
+- Availability: Free to customize and download watermarked proofs; $1.99 once removes the watermark for print-ready PDF.
+
+### Turn Family Birthdays Into Constellations, Planetary Orbits, or Topographic Landmarks
+- Article URL: https://shajeen.github.io/products-showcase/blog/printmyyear-constellations-moon-phases.html
+- Category: Print My Year · Milestones Embedded in Art | Tool/Feature: Real 2027 Moon Phases, Constellations & Orbits
+- Platforms: Web Browser | Replaces: Plain text birthday lists scribbled onto paper boxes
+- Summary: In themes like Night sky, Family orbit, Contours, and Space adventure, added birthdays become luminous stars, planet orbits, or map landmarks.
+- Problem: Important anniversaries and family birthdays usually end up scribbled unevenly in pen inside tiny boxed grid cells that easily get missed.
+- How It Works: Several signature Print My Year designs transform milestones right into monthly artwork: `Night sky` combines real astronomical 2027 moon phases with a custom family birthday constellation; `Family orbit` maps each person’s birthday onto a dedicated planetary ring through the year; `Spirograph` layers one looping mathematical curve per person into a family rosette; and `Contours` pins birthdays as landmarks on your family island map.
+- Workflow:
+  1. Select a milestone-driven design such as `Night sky`, `Family orbit`, `Spirograph`, or `Contours`.
+  2. Add birthdays, anniversaries, and custom milestones — watch every preview regenerate live as you type.
+  3. Check the included year-at-a-glance summary page listing every important date together.
+- Availability: Also supports Family Planner multi-column layouts with a dedicated color per family member.
+
+### Auto-Fill 2027 Public Holidays for 200+ Countries and Print in 79 Languages
+- Article URL: https://shajeen.github.io/products-showcase/blog/printmyyear-global-holidays-languages.html
+- Category: Print My Year · 200+ Countries & 79 Languages | Tool/Feature: 200+ Country Holidays, 79 Languages & Sunrise/Sunset
+- Platforms: Web Browser | Replaces: Manually cross-checking regional bank holidays every January
+- Summary: Include automatic national/regional holidays for 200+ countries, print in 79 languages, pick Monday/Sunday weeks, week numbers, and city sunrise/sunset.
+- Problem: Expat families, distributed teams, and multilingual households rarely find wall calendars localized accurately in their native script with authentic national holidays.
+- How It Works: Print My Year pre-populates 2027 public holidays automatically across 200+ countries and territories, localizes calendar headers, weekdays, and month labels across 79 languages, lets you toggle ISO week numbers and Monday/Sunday first days, adds city-accurate sunrise and sunset times, and bundles matching extras like habit, meal, chore planners, and printable sticker sheets.
+- Workflow:
+  1. Pick your country (or countries) under Holidays to auto-fill official 2027 dates.
+  2. Choose any of 79 supported languages, Monday/Sunday week start, and optional city sunrise/sunset or week numbers.
+  3. Inspect extra organizer sheets and download an `.ics` file for your phone calendar alongside the PDF.
+- Availability: Includes matching digital phone wallpaper plus `.ics` import file in every download.
+
+### 2027 Tilework, Mandala & Cultural Calendars With Hijri, Panchang, Chinese & Jewish Dates
+- Article URL: https://shajeen.github.io/products-showcase/blog/printmyyear-faith-cultural-calendars.html
+- Category: Print My Year · Faith & Cultural Calendars | Tool/Feature: Hijri Dates, Ramadan Shading, Hindu, Chinese & Jewish
+- Platforms: Web Browser | Replaces: Juggling separate wall calendars for lunar & cultural dates
+- Summary: Explore Zellige tilework, Crescent moonlight, Rangoli & Lotus editions featuring accurate Umm al-Qura Hijri dates, Ramadan shading, prayer times, and lunar calendars.
+- Problem: Standard Western wall calendars omit Hijri dates, Ramadan highlights, prayer timetables, Hindu panchang festivals, Chinese lunar dates, and Jewish calendar observances.
+- How It Works: Print My Year includes dedicated cultural designs (`Zellige`, `Crescent`, `Andalus`, `Mihrab glass`, `Rangoli`, `Lotus`) and optional multi-tradition overlays across any template: track Islamic Umm al-Qura Hijri dates, optional Ramadan visual shading and prayer timetables, Hindu panchang dates, Chinese lunar dates, and Jewish holidays side by side with Gregorian dates.
+- Workflow:
+  1. Browse the Faith & culture collection (`Zellige`, `Crescent`, `Andalus`, `Mihrab glass`, `Rangoli`, `Lotus`) or enable overlays on any of the 54 styles.
+  2. Toggle Islamic Hijri dates, Ramadan shading, prayer timetables, Hindu, Chinese, or Jewish calendar dates.
+  3. Remember local moon sightings can shift a date by one day where relevant — preview clearly before printing.
+- Availability: Supports editing anytime even after purchase so you can fine-tune community dates before printing.
+
+### How Client-Side Calendar Rendering Protects Family Photos + Tips for Crisp Home Printing
+- Article URL: https://shajeen.github.io/products-showcase/blog/printmyyear-browser-privacy-print-guide.html
+- Category: Print My Year · Browser Privacy & Home Printing | Tool/Feature: 100% Client-Side Photos, A4/Letter/A5/A3 Vector PDF
+- Platforms: Web Browser (printmyyear.com) | Replaces: $25+ shipped photo calendars with slow delivery & cloud photo uploads
+- Summary: Add personal monthly photos with zero server uploads, choose low-ink vector PDFs (`A4`, `US Letter`, `A5`, `A3`), and share unlocked links as gifts.
+- Problem: Uploading private family photos to third-party photobook printers raises privacy concerns and costs $25–$40 plus weeks of shipping every December.
+- How It Works: Print My Year generates the entire 12-month bundle locally inside your browser — your family photographs never upload to any server. Output exports as razor-sharp vector PDFs in `A4`, `US Letter`, `A5`, or large-wall `A3`, with a Low-ink option for home inkjets. Paying $1.99 via Dodo Payments keeps your design unlocked forever so you can tweak photos, email an unlocked link across devices, or share it as an editable gift.
+- Workflow:
+  1. Attach personal monthly photos right inside your browser (processed locally, zero server uploads) and test free watermarked previews.
+  2. Unlock the crisp watermark-free vector PDF for `$1.99` once — unlimited edits and print-shop `A3` re-exports stay unlocked.
+  3. For best print quality at home, print at 100% / Actual Size on 160–200 gsm matte paper (never "Fit to page"), or use Low-ink mode on plain paper.
+- Availability: Zero account required; save or gift unlocked customizer links directly after payment.

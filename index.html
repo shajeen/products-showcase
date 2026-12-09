@@ -7,6 +7,7 @@
   <meta name="description" content="Software catalog developed by an independent indie team: eight focused tools for macOS, Windows, Linux, WordPress and the web — with live workflow previews, direct free trials and one-time licenses from $1.99.">
   <link rel="canonical" href="https://shajeen.github.io/products-showcase/">
   <link rel="alternate" type="text/plain" title="LLM Documentation" href="llms.txt">
+  <link rel="alternate" type="text/plain" title="LLM Full Reference" href="llms-full.txt">
   <meta property="og:title" content="Software Catalog · Developed by Your Trusted Indie Team">
   <meta property="og:description" content="Eight focused desktop, WordPress and web tools built by one independent team. Direct free trials and one-time licenses from $1.99.">
   <meta property="og:type" content="website">
@@ -41,7 +42,7 @@
           "operatingSystem": "macOS, Windows, Linux",
           "applicationCategory": "UtilitiesApplication",
           "url": "https://bytesweep.app/",
-          "offers": { "@type": "Offer", "price": "29.99", "priceCurrency": "USD" }
+          "offers": { "@type": "Offer", "price": "15.00", "priceCurrency": "USD", "priceValidUntil": "2026-12-31" }
         }
       },
       {
@@ -127,6 +128,62 @@
           "url": "https://printmyyear.com/",
           "offers": { "@type": "Offer", "price": "1.99", "priceCurrency": "USD" }
         }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Software Catalog Indie Studio",
+        "url": "https://shajeen.github.io/products-showcase/",
+        "sameAs": [
+          "https://bytesweep.app/",
+          "https://findowmac.com/",
+          "https://earmix.app/",
+          "https://panestack.app/",
+          "https://togglework.app/",
+          "https://docsi.si/",
+          "https://imagecompressor.si/",
+          "https://printmyyear.com/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "name": "Software Catalog",
+        "url": "https://shajeen.github.io/products-showcase/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do the Mac and desktop utilities require recurring subscriptions?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. ByteSweep Pro ($15 once until Dec 31, reg. $29.99), Findow ($9.99 once), Earmix ($12.99 once), and PaneStack ($9.99 once) all use one-time licenses with free trials (1 to 3 days) and 7-day or 14-day refund policies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which tools process files completely locally without uploading anything?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Docsi.si runs 1,065 PDF, media, and utility tools offline in browser WebAssembly with zero uploads; ByteSweep Pro scans disks on-device with 7-day restore points; Print My Year renders personal photos inside your browser with zero uploads; and PaneStack runs Apple Vision search/OCR locally on macOS."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What makes Toggleworks different from installing 15 separate WordPress plugins?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Toggleworks bundles 188 modular tools across security, caching, SEO, backups, WooCommerce, SMTP, and Dualmark AI optimization into one plugin where disabled modules load zero code, with staging and local sites always free."
+            }
+          }
+        ]
       }
     ]
   }
@@ -1636,6 +1693,7 @@ twq('config','rhtpd');
             <li><a href="#catalog" data-filter-link="web">Browser Tools</a></li>
             <li><a href="blog/index.html">Product Blog (73 Guides)</a></li>
             <li><a href="llms.txt">AI / LLM Catalog (llms.txt)</a></li>
+            <li><a href="llms-full.txt">Full AI Reference (llms-full.txt)</a></li>
           </ul>
         </div>
       </div>
@@ -1701,12 +1759,12 @@ twq('config','rhtpd');
         description: 'Visualize disk usage and separate caches, duplicates and developer clutter into safe-to-clear, review-first and keep groups with 7-day restore points.',
         valueLine: 'Separates safe Xcode/Docker/npm caches from personal files with 7-day undo.',
         specs: ['macOS / Win / Linux', 'Restore points', 'Local scan'],
-        priceLabel: '$29.99 once',
-        regularPrice: '',
-        trialLabel: '3-day scan free · CLI free',
+        priceLabel: '$15 once',
+        regularPrice: '$29.99',
+        trialLabel: '3-day scan free · CLI free · $0.99 mobile',
         primaryText: 'Download Free',
         downloadUrl: 'https://bytesweep.app/download.html',
-        buyText: 'Buy $29.99',
+        buyText: 'Buy $15',
         buyUrl: 'https://bytesweep.app/pricing.html',
         brewCmd: 'brew install --cask bytesweep',
         privacy: 'Website documentation states files remain on your device and are not uploaded; cleanup creates seven-day restore points.',
