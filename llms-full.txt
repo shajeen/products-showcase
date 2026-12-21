@@ -1,8 +1,9 @@
-# Software Catalog — Eight Focused Indie Tools
+# ThreeDock Indie Tech Blog & Product Showcase — Full Reference
 
 > Independent product catalog at https://shajeen.github.io/products-showcase/ covering eight tools built by one indie engineering team: four native desktop utilities (`ByteSweep Pro`, `Findow`, `Earmix`, `PaneStack`), one modular WordPress suite (`Toggleworks`), and three browser tools (`Docsi.si`, `ImageCompressor.si`, `Print My Year`). Every product favors local-first execution, zero forced subscriptions for desktop software, free trials or free tiers with no credit card required, direct notarized/signed installers, and human builder support across 70+ countries and territories.
 
-- Canonical Showcase: https://shajeen.github.io/products-showcase/
+- Author & Publisher: Shajeen Ahamed · ThreeDock Indie
+- Canonical Tech Blog & Showcase: https://shajeen.github.io/products-showcase/
 - Full Combined AI Reference (All 8 Apps + 73 Guides): https://shajeen.github.io/products-showcase/llms-full.txt
 - Product Feature Blog (73 Guides across all 8 apps): https://shajeen.github.io/products-showcase/blog/
 - XML Sitemap: https://shajeen.github.io/products-showcase/sitemap.xml
