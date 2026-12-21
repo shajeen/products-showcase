@@ -99,30 +99,67 @@
       ]
     },
     {
+      "@type": "HowTo",
+      "name": "How to Merge, Split, Sign, and Compress Sensitive PDFs Offline in Your Browser",
+      "description": "Use Docsi.si's WebAssembly-powered browser tools to merge, split, compress, OCR, and sign confidential PDFs with 0 KB uploaded to any server.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Open Docsi.si in any modern desktop or mobile browser",
+          "text": "No account, signup, or desktop installer is required; the PDF engine loads into your local browser tab."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Verify zero-upload privacy in DevTools (optional)",
+          "text": "Open the Network tab if you handle legal, medical, or tax documents and confirm 0 KB of file data leaves your device."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Drop your PDFs into Merge, Split, or Compress",
+          "text": "Reorder pages, extract specific page ranges, or downscale embedded images locally using client-side WebAssembly."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Sign, flatten form fields, or run local OCR",
+          "text": "Add signatures or make scanned PDFs searchable without sending contracts to third-party cloud queues."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Save the processed PDF directly to your disk",
+          "text": "Download the resulting file straight from browser memory and close the tab cleanly."
+        }
+      ]
+    },
+    {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How does Docsi.si handle Zero-Upload Merge, Split & Compress PDF differently from Cloud PDF sites with upload queues, limits & privacy risks?",
+          "name": "Are my PDFs ever uploaded to a server on Docsi.si?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Instead of requiring separate single-purpose utilities or recurring SaaS fees, Docsi.si integrates Zero-Upload Merge, Split & Compress PDF directly into one workflow. Combine PDFs, convert images to PDF, split page ranges cleanly, or compress oversized documents directly in browser RAM — free with no watermarks. Pricing stays transparent at 100% Free · Zero sign-up · Zero watermarks (Unlimited free access · Works offline after initial load)."
+            "text": "No. Docsi.si processes PDFs inside your browser tab using WebAssembly and the local File API—0 KB of your document leaves your device, which you can verify in DevTools."
           }
         },
         {
           "@type": "Question",
-          "name": "Does Docsi.si upload my files or require an account for Zero-Upload Merge, Split & Compress PDF?",
+          "name": "Is there a daily file limit or watermark on free exports?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No account is required. 0 KB uploaded; everything runs locally in browser RAM. All operations stay transparent so you review what changes before committing."
+            "text": "No. Docsi.si is free with no daily task caps, no account wall, and no watermarks added to your documents."
           }
         },
         {
           "@type": "Question",
-          "name": "Which operating systems or browsers support Zero-Upload Merge, Split & Compress PDF in Docsi.si?",
+          "name": "Does Docsi.si support OCR and flattening signed forms?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Zero-Upload Merge, Split & Compress PDF is built for Web Browser (Offline WebAssembly). Full platform scope for Docsi.si covers Modern Web Browsers (Offline WebAssembly), with direct downloads, documentation, and indie builder support at docsi.si."
+            "text": "Yes. Alongside merge, split, and compress, Docsi.si includes browser-based OCR for scanned PDFs, inline text editing, signing, form flattening, and PDF repair."
           }
         }
       ]
@@ -171,7 +208,7 @@ twq('config','rhtpd');
             <p class="lead">Combine PDFs, convert images to PDF, split page ranges cleanly, or compress oversized documents directly in browser RAM — free with no watermarks.</p>
             <div class="byline-bar">
               <span class="cat-pill">Docsi.si · WebAssembly PDF Tools · Guide 1 of 6</span>
-              <span class="plat-tag">Web Browser (Offline WebAssembly) · 4 min read</span>
+              <span class="plat-tag">Web Browser (Offline WebAssembly) · 8 min read</span>
               <span>By <strong>Shajeen Ahamed</strong> · <a href="../index.html#team">ThreeDock Indie</a></span>
               <span>Published <time datetime="2026-12-08">Dec 8, 2026</time> · Updated <time datetime="2026-12-21">Dec 21, 2026</time></span>
             </div>
@@ -202,68 +239,116 @@ twq('config','rhtpd');
           </div>
 
           <div class="article-body">
-            <h2 id="problem">Why this problem keeps coming back</h2>
-            <p>Uploading signed leases, bank statements, passports, or client contracts to unknown free PDF websites exposes private documents to external servers and slaps limits or watermarks on downloads.</p>
+<h2 id="problem">Why uploading sensitive PDFs to cloud portals is an unnecessary risk</h2>
+            <p>Most "free online PDF" search results work the same way: you drag in a signed NDA, tax return, passport scan, or bank statement, and the site uploads your file to a remote server for processing before giving you a download link—often capped at two tasks per hour unless you pay a monthly subscription. Even when a portal promises "auto-delete after 1 hour," your confidential document still crossed the public internet and sat on someone else's cloud storage.</p>
+            <p>For legal, healthcare, finance, HR, and government workflows, installing heavy desktop software just to merge three pages or compress a 12 MB scan under a 2 MB portal limit is overkill—especially when modern browsers can run the entire PDF pipeline locally.</p>
 
-            <h2 id="architecture">How Docsi.si handles Zero-Upload Merge, Split &amp; Compress PDF</h2>
-            <p>Docsi.si compiles its entire PDF &amp; document engine into local browser WebAssembly. Your files stay completely on your computer (<code>0 KB</code> uploaded over the internet), process instantly at native speeds with no file queues or sign-ups, and continue working even if you turn Wi-Fi off once loaded.</p>
-            <p>Docsi.si compiles 1,065 PDF, document, media, developer, and calculator utilities into client-side WebAssembly modules. When you drop a sensitive contract, passport scan, or dataset into the browser tab, local magic-byte inspection selects matching tools without sending a single byte over the network. Once cached, PDF merging, splitting, signing, N-up imposition, and local OCR operate even with Wi-Fi switched off.</p>
+            <figure class="article-figure">
+              <img src="../assets/docsi.svg" alt="Docsi.si zero-upload browser PDF, OCR, media, and developer utilities diagram" width="1200" height="630" loading="lazy">
+              <figcaption>Docsi.si executes PDF merge, split, compression, OCR, signing, and 1,000+ everyday utilities locally inside your browser tab via WebAssembly with 0 KB uploaded.</figcaption>
+            </figure>
 
-            <h2 id="comparison">Docsi.si vs. Cloud PDF sites with upload queues, limits &amp; privacy risks</h2>
-            <p>Comparing Docsi.si against Cloud PDF sites with upload queues, limits &amp; privacy risks clarifies where an integrated indie tool saves setup time and subscription cost.</p>
+            <h2 id="anatomy">How WebAssembly keeps PDF processing inside your browser tab</h2>
+            <p><a href="https://developer.mozilla.org/en-US/docs/WebAssembly" target="_blank" rel="noopener noreferrer">WebAssembly (Wasm)</a> lets a web page execute compiled binary libraries at near-native speed directly inside your browser's memory sandbox. Combined with the browser's <a href="https://developer.mozilla.org/en-US/docs/Web/API/File_API" target="_blank" rel="noopener noreferrer">File API</a> and local Blob URLs, reading, splitting, re-encoding, and saving a PDF happens strictly between your local disk and your device's RAM—no <code>POST /upload</code> request is ever made.</p>
+
+            <h2 id="architecture">What Docsi.si runs locally (beyond basic merge &amp; split)</h2>
+            <p>Docsi.si is completely free with zero sign-up and zero watermarks, bundling both document workflows and everyday utilities in one local-first web app:</p>
+            <ul>
+              <li><strong>Core PDF Essentials:</strong> Merge multiple PDFs, reorder or delete pages, split by range, and compress oversized scans.</li>
+              <li><strong>Sign, Edit &amp; Flatten:</strong> Draw or place signatures, edit inline text, and flatten interactive form fields so recipients cannot alter signed values.</li>
+              <li><strong>Browser OCR, Booklets &amp; Repair:</strong> Make scanned PDFs searchable via client-side OCR, lay out N-up/booklet print sheets, audit embedded fonts, extract original embedded images, and repair damaged cross-reference tables.</li>
+              <li><strong>225+ Media Tools &amp; 1,065+ Developer/Math Utilities:</strong> Audio/video/image converters, background removal, text-to-handwriting, and offline formatters/calculators running under the same zero-upload privacy model.</li>
+            </ul>
+
+            <h2 id="workflow">Step-by-step zero-upload PDF workflow</h2>
+            <ol>
+              <li><strong>Open the specific PDF tool on <a href="https://docsi.si/" target="_blank" rel="noopener noreferrer">docsi.si</a>:</strong> Choose Merge, Split, Compress, Sign, or OCR directly in Chrome, Safari, Edge, or Firefox—no account or extension required.</li>
+              <li><strong>Drop your confidential files:</strong> Files are read via the browser File API into local tab memory. Even if you disconnect your Wi-Fi after the page loads, the processing continues to work offline.</li>
+              <li><strong>Adjust order, compression, or signature placement:</strong> Preview pages locally, remove blank pages, or flatten form fields before exporting.</li>
+              <li><strong>Export directly from browser memory:</strong> Click Download to write the finished PDF straight to your Downloads folder via a local <code>blob:</code> URL.</li>
+            </ol>
+
+            <h2 id="verify">How compliance teams can verify 0 KB uploaded in 10 seconds</h2>
+            <p>Do not take any privacy claim on faith—verify it yourself in your browser's Developer Tools:</p>
+<pre><code>1. Open Docsi.si in Chrome, Firefox, or Safari.
+2. Press Cmd+Option+I (Mac) or F12 (Windows/Linux) to open DevTools.
+3. Select the "Network" tab and clear existing entries (🚫).
+4. Drop a test PDF into Docsi.si Merge or Compress and export the result.
+5. Observe the Network log: 0 bytes of your PDF are transmitted to any remote host.</code></pre>
+
+            <h2 id="comparison">Docsi.si vs. Cloud PDF Portals &amp; Desktop Subscriptions</h2>
             <div class="table-wrap">
               <table class="compare-table">
                 <thead>
                   <tr>
                     <th>Criteria</th>
                     <th>Docsi.si</th>
-                    <th>Cloud PDF sites with upload queues, limits &amp; privacy risks</th>
+                    <th>Cloud PDF Portals (iLovePDF / Smallpdf)</th>
+                    <th>Adobe Acrobat Pro</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td><strong>Data &amp; privacy</strong></td>
-                    <td>0 KB uploaded; strictly offline-capable client-side WebAssembly</td>
-                    <td>Uploads private documents to remote SaaS servers for processing</td>
+                    <td><strong>File privacy</strong></td>
+                    <td>0 KB uploaded; runs locally via WebAssembly</td>
+                    <td>Files uploaded to remote cloud servers</td>
+                    <td>Desktop local (cloud features optional)</td>
                   </tr>
                   <tr>
-                    <td><strong>Safety &amp; reversibility</strong></td>
-                    <td>Original source file on disk is never modified or overwritten</td>
-                    <td>Server-side queues with 2-file/hour limits unless you subscribe</td>
+                    <td><strong>Daily task limits &amp; sign-up</strong></td>
+                    <td>Unlimited, no account, no watermark</td>
+                    <td>Hourly task caps / paywall after 1–2 files</td>
+                    <td>Requires Adobe account &amp; installer</td>
                   </tr>
                   <tr>
-                    <td><strong>Pricing model</strong></td>
-                    <td>100% free with zero watermarks, daily quotas, or account walls</td>
-                    <td>$7–$20/mo subscriptions or watermarked free exports</td>
+                    <td><strong>Extra toolkit included</strong></td>
+                    <td>OCR, PDF repair, 225 media + 1,065 dev tools</td>
+                    <td>PDF tools only</td>
+                    <td>PDF suite only</td>
                   </tr>
                   <tr>
-                    <td><strong>Platform scope</strong></td>
-                    <td>Web Browser (Offline WebAssembly)</td>
-                    <td>Usually single-OS or single-task utility</td>
+                    <td><strong>Pricing</strong></td>
+                    <td>Free</td>
+                    <td>Freemium / $9–$15/mo</td>
+                    <td>$22.99+/mo subscription</td>
                   </tr>
                 </tbody>
               </table>
             </div>
 
-            <h2 id="workflow">Step-by-step workflow</h2>
-            <ol>
-          <li>Open docsi.si (<code>Free, no sign-up</code>) and pick Merge PDF, Split PDF, Compress PDF, or drop any file into the Smart Detector.</li>
-          <li>Arrange pages visually or specify exact page split ranges directly inside the browser tab.</li>
-          <li>Download clean, watermark-free PDFs immediately without uploading a single byte.</li>
-        </ol>
-
-            <h2 id="limitations">Trade-offs and when another tool fits better</h2>
+            <h2 id="limitations">Trade-offs &amp; browser memory limits</h2>
             <div class="limits-box">
               <strong>Verified constraints &amp; honest fit</strong>
-              <ul><li>Processing runs inside browser tab RAM, so multi-gigabyte 4K video transcodes are better handled by native desktop tools than a browser tab.</li><li>Mobile browsers with tight memory limits may process very large 500-page PDFs slower than desktop Chrome, Safari, or Firefox.</li><li>No cloud document storage—download your output file directly when finished because nothing is saved on a server.</li></ul>
+              <ul>
+                <li><strong>Very large multi-hundred-MB PDFs:</strong> Because processing runs inside your browser tab's RAM rather than a cloud cluster, 300+ MB high-DPI print proofs may hit mobile browser memory limits—use a desktop browser for giant files.</li>
+                <li><strong>Offline availability:</strong> Once the tool page is loaded in your browser, file processing requires no internet connection.</li>
+              </ul>
             </div>
 
-            <h2 id="pricing">Availability, trial &amp; pricing</h2>
-            <p>100% free with zero daily limits, accounts, or server uploads. (100% Free · Zero sign-up · Zero watermarks · Offline WebAssembly).</p>
+            <h2 id="pricing">Availability &amp; pricing</h2>
+            <p>Docsi.si is <strong>100% free</strong> with no account required at <a href="https://docsi.si/" target="_blank" rel="noopener noreferrer">docsi.si</a>.</p>
+
+            <h2 id="checklist">PDF hygiene checklist before sharing contracts or tax filings</h2>
+            <p>When preparing confidential PDFs for clients, HR portals, or government submissions, run through these five quick checks inside Docsi.si before hitting send:</p>
+            <ul>
+              <li><strong>Flatten interactive form fields &amp; signatures:</strong> If you filled out a W-9, NDA, or visa form, flatten the fields in Docsi.si before exporting so downstream viewers cannot edit text boxes or hide signature layers.</li>
+              <li><strong>Strip unnecessary pages instead of black-box redacting:</strong> Never "redact" sensitive pages by drawing a black rectangle in Preview—the underlying text remains selectable in the PDF stream. Use Docsi.si Split to remove confidential appendix pages completely.</li>
+              <li><strong>Run local OCR on phone-scanned documents:</strong> Scanned receipts and IDs are raster images with zero searchable text. Running Docsi.si's client-side OCR embeds an invisible text layer so accounting and search tools can index the PDF without cloud uploads.</li>
+              <li><strong>Verify final file size against portal caps:</strong> Most government and HR portals reject PDFs above 2 MB or 5 MB; run Docsi.si Compress locally to downscale embedded 300+ DPI photos to crisp 150 DPI screen/print quality.</li>
+              <li><strong>Audit embedded fonts &amp; metadata:</strong> Before sending external proposals, use Docsi.si's local PDF audit tool to check for missing fonts or leftover author metadata you prefer not to expose.</li>
+            </ul>
+
+            <h2 id="references">Primary technical references</h2>
+            <ul>
+              <li><a href="https://developer.mozilla.org/en-US/docs/WebAssembly" target="_blank" rel="noopener noreferrer">MDN Web Docs — WebAssembly client-side execution</a></li>
+              <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/File_API" target="_blank" rel="noopener noreferrer">MDN Web Docs — Browser File API &amp; local Blob URLs</a></li>
+            </ul>
 
             <h2 id="faq">Frequently asked questions</h2>
             <div class="faq-list">
-              <div class="faq-item"><h3>How does Docsi.si handle Zero-Upload Merge, Split &amp; Compress PDF differently from Cloud PDF sites with upload queues, limits &amp; privacy risks?</h3><p>Instead of requiring separate single-purpose utilities or recurring SaaS fees, Docsi.si integrates Zero-Upload Merge, Split &amp; Compress PDF directly into one workflow. Combine PDFs, convert images to PDF, split page ranges cleanly, or compress oversized documents directly in browser RAM — free with no watermarks. Pricing stays transparent at 100% Free · Zero sign-up · Zero watermarks (Unlimited free access · Works offline after initial load).</p></div><div class="faq-item"><h3>Does Docsi.si upload my files or require an account for Zero-Upload Merge, Split &amp; Compress PDF?</h3><p>No account is required. 0 KB uploaded; everything runs locally in browser RAM. All operations stay transparent so you review what changes before committing.</p></div><div class="faq-item"><h3>Which operating systems or browsers support Zero-Upload Merge, Split &amp; Compress PDF in Docsi.si?</h3><p>Zero-Upload Merge, Split &amp; Compress PDF is built for Web Browser (Offline WebAssembly). Full platform scope for Docsi.si covers Modern Web Browsers (Offline WebAssembly), with direct downloads, documentation, and indie builder support at docsi.si.</p></div>
+              <div class="faq-item"><h3>Are my PDFs ever uploaded to a server on Docsi.si?</h3><p>No. Docsi.si processes PDFs inside your browser tab using WebAssembly and the local File API—0 KB of your document leaves your device, which you can verify in DevTools.</p></div>
+              <div class="faq-item"><h3>Is there a daily file limit or watermark on free exports?</h3><p>No. Docsi.si is free with no daily task caps, no account wall, and no watermarks added to your documents.</p></div>
+              <div class="faq-item"><h3>Does Docsi.si support OCR and flattening signed forms?</h3><p>Yes. Alongside merge, split, and compress, Docsi.si includes browser-based OCR for scanned PDFs, inline text editing, signing, form flattening, and PDF repair.</p></div>
             </div>
           </div>
 
@@ -302,12 +387,14 @@ twq('config','rhtpd');
         <div class="aside-card">
           <div class="aside-title">On this page</div>
           <ul class="toc-list">
-            <li><a href="#problem">Why this problem returns</a></li>
-            <li><a href="#architecture">How Docsi.si solves it</a></li>
-            <li><a href="#comparison">Side-by-side comparison</a></li>
-            <li><a href="#workflow">Step-by-step workflow</a></li>
-            <li><a href="#limitations">Trade-offs &amp; limits</a></li>
-            <li><a href="#pricing">Availability &amp; pricing</a></li>
+            <li><a href="#problem">Why uploading contracts to free PDF sites is a risk</a></li>
+            <li><a href="#anatomy">How WebAssembly keeps PDFs inside your tab</a></li>
+            <li><a href="#architecture">What Docsi.si runs locally (and how to verify it)</a></li>
+            <li><a href="#workflow">Step-by-step zero-upload PDF workflow</a></li>
+            <li><a href="#verify">How to verify 0 KB uploaded in DevTools</a></li>
+            <li><a href="#comparison">Docsi.si vs. Cloud PDF portals & Acrobat</a></li>
+            <li><a href="#limitations">Trade-offs & large-file limits</a></li>
+            <li><a href="#references">Primary technical references</a></li>
             <li><a href="#faq">Frequently asked questions</a></li>
           </ul>
         </div>

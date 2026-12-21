@@ -99,30 +99,67 @@
       ]
     },
     {
+      "@type": "HowTo",
+      "name": "How to Set Up Multi-Monitor Workspaces and Instant Window Switching on macOS",
+      "description": "Configure Findow for per-monitor window switching, fuzzy tab search, saved multi-app layouts, and automatic profile switching when plugging into external displays.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Grant Accessibility and Screen Recording permissions once",
+          "text": "Enable Findow in macOS Privacy & Security so it can read live window titles, browser tabs, and multi-display geometry locally."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Bind your primary fuzzy-search hotkey",
+          "text": "Map Command+Tab or Option+Space in Findow to search open windows and browser tabs across every Space and monitor simultaneously."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Define your docked vs. laptop display profiles",
+          "text": "Save one workspace layout for your ultrawide or dual-4K desk setup and a compact layout for your standalone MacBook screen."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Enable automatic monitor-connect switching",
+          "text": "Configure Findow's Auto-Switching triggers so plugging in your USB-C/Thunderbolt dock automatically snaps apps into your desk zones."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Use Blackout Privacy Mode during screen sharing",
+          "text": "Toggle Blackout with one shortcut to mask sensitive windows or secondary displays before starting a Zoom, Meet, or OBS session."
+        }
+      ]
+    },
+    {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How does Findow handle Multi-Monitor Workspaces & Triggers differently from Manual window dragging after plugging in external displays?",
+          "name": "Does Findow replace both AltTab and Rectangle/Magnet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Instead of requiring separate single-purpose utilities or recurring SaaS fees, Findow integrates Multi-Monitor Workspaces & Triggers directly into one workflow. Automatically rearrange per-display window layouts and restore project apps when plugging into a studio monitor, joining office Wi-Fi, or toggling macOS Focus. Pricing stays transparent at $9.99 once (Holiday offer, reg. $19.99) (1-day free trial · 14-day refund · No subscription)."
+            "text": "Yes. Findow combines fuzzy keyboard window and browser-tab switching, drag/hotkey window tiling, a persistent Window Strip, saved multi-monitor workflows, and Blackout screen-sharing privacy in one $14.99 app."
           }
         },
         {
           "@type": "Question",
-          "name": "Does Findow upload my files or require an account for Multi-Monitor Workspaces & Triggers?",
+          "name": "Why does Findow ask for Screen Recording permission?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No account is required. 100% native macOS; previews stay in local RAM. All operations stay transparent so you review what changes before committing."
+            "text": "macOS groups window thumbnail capture and per-window visual masking under the Screen Recording privacy category. Findow captures thumbnails locally in memory only to render the switcher preview and never transmits or saves screen data off your Mac."
           }
         },
         {
           "@type": "Question",
-          "name": "Which operating systems or browsers support Multi-Monitor Workspaces & Triggers in Findow?",
+          "name": "Can Findow restore my window layout automatically when I plug into my desk monitor?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Multi-Monitor Workspaces & Triggers is built for macOS 14+ (Apple Silicon & Intel). Full platform scope for Findow covers macOS 14+ (Apple Silicon & Intel), with direct downloads, documentation, and indie builder support at findowmac.com."
+            "text": "Yes. Save a workflow while docked, enable Auto-Switching for that display configuration, and Findow automatically reapplies your zones when the monitor reconnects."
           }
         }
       ]
@@ -171,7 +208,7 @@ twq('config','rhtpd');
             <p class="lead">Automatically rearrange per-display window layouts and restore project apps when plugging into a studio monitor, joining office Wi-Fi, or toggling macOS Focus.</p>
             <div class="byline-bar">
               <span class="cat-pill">Findow · Workspaces · Guide 8 of 9</span>
-              <span class="plat-tag">macOS 14+ (Apple Silicon &amp; Intel) · 4 min read</span>
+              <span class="plat-tag">macOS 14+ (Apple Silicon &amp; Intel) · 8 min read</span>
               <span>By <strong>Shajeen Ahamed</strong> · <a href="../index.html#team">ThreeDock Indie</a></span>
               <span>Published <time datetime="2026-12-08">Dec 8, 2026</time> · Updated <time datetime="2026-12-21">Dec 21, 2026</time></span>
             </div>
@@ -202,64 +239,150 @@ twq('config','rhtpd');
           </div>
 
           <div class="article-body">
-            <h2 id="problem">Why this problem keeps coming back</h2>
-            <p>Unplugging a MacBook from an external monitor collapses carefully positioned code editors, browsers, and terminals onto one screen—forcing 5 minutes of manual resizing every time you dock or switch desks.</p>
+<h2 id="problem">Why macOS Mission Control slows down multi-monitor setups</h2>
+            <p>Once you connect a 14-inch or 16-inch MacBook Pro to an external 4K or ultrawide monitor, macOS window management starts fighting your muscle memory. Pressing <code>⌘Tab</code> switches <em>applications</em>, not individual windows—so if you have four VS Code projects and three Chrome windows spread across two displays and four Spaces, <code>⌘Tab</code> just highlights the app name without telling you which window is where.</p>
+            <p>Meanwhile, macOS does not reliably remember where windows belonged when you unplug from a Thunderbolt dock for a coffee-shop session and plug back in later. Even with Apple's built-in window tiling introduced in macOS Sequoia, you still end up stitching together three separate utilities—one for window switching, one for snapping/tiling, and another for display profiles—each demanding its own Accessibility permissions and background helper.</p>
 
-            <h2 id="architecture">How Findow handles Multi-Monitor Workspaces &amp; Triggers</h2>
-            <p>Findow Workspaces record per-display frame coordinates, open apps, and browser tabs, then trigger automatically on monitor connect/disconnect, Wi-Fi SSID changes, time schedules, Focus modes, or Apple Shortcuts—without quitting unsaved apps.</p>
-            <p>Findow runs as a lightweight native macOS menu-bar utility requiring only Accessibility permission to raise and arrange windows. Optional Screen Recording enables live video thumbnails and cross-Space previews without any screen frames leaving your Mac, while optional Automation captures Chrome, Arc, Brave, Edge, and Safari tab titles (automatically skipping incognito windows). It leaves Apple’s native <code>⌘Tab</code> app switcher untouched and binds window-level switching to <code>⌥Tab</code> and <code>⌃⌥Space</code>.</p>
+            <figure class="article-figure">
+              <img src="../assets/findow.webp" alt="Findow fuzzy window switcher, multi-monitor workspace strip, and tiling interface on macOS" width="1200" height="720" loading="lazy">
+              <figcaption>Findow combines fuzzy window and browser-tab switching, multi-monitor tiling zones, saved workflows, and display auto-switching in a single native macOS app.</figcaption>
+            </figure>
 
-            <h2 id="comparison">Findow vs. Manual window dragging after plugging in external displays</h2>
-            <p>Comparing Findow against Manual window dragging after plugging in external displays clarifies where an integrated indie tool saves setup time and subscription cost.</p>
+            <h2 id="anatomy">Where built-in macOS window switching breaks down</h2>
+            <p>Understanding the exact gaps in Apple's default windowing stack makes it clear what needs to be replaced versus kept:</p>
             <div class="table-wrap">
               <table class="compare-table">
                 <thead>
                   <tr>
-                    <th>Criteria</th>
-                    <th>Findow</th>
-                    <th>Manual window dragging after plugging in external displays</th>
+                    <th>Workflow Action</th>
+                    <th>Default macOS Behavior</th>
+                    <th>Multi-Monitor Friction</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td><strong>Data &amp; privacy</strong></td>
-                    <td>Local Accessibility/window APIs; zero telemetry or cloud sync</td>
-                    <td>Varies; multi-tool stacks require configuring separate utilities</td>
+                    <td><strong>Switch between 2+ windows of the same app</strong></td>
+                    <td><code>⌘Tab</code> picks app; <code>⌘`</code> cycles only current Space</td>
+                    <td>Windows on another Space or minimized are skipped or invisible</td>
                   </tr>
                   <tr>
-                    <td><strong>Safety &amp; reversibility</strong></td>
-                    <td>Reversible window tiling (⌃⌥U) and non-destructive workspace switches</td>
-                    <td>No unified undo across switcher, tiler, and tab-restoring workspaces</td>
+                    <td><strong>Find a buried browser tab</strong></td>
+                    <td>Must focus the browser first, then hunt tabs</td>
+                    <td>No cross-browser fuzzy search across Safari, Chrome, Arc, Brave</td>
                   </tr>
                   <tr>
-                    <td><strong>Pricing model</strong></td>
-                    <td>$9.99 once (reg. $19.99), includes all future updates</td>
-                    <td>Separate $10–$30 apps or recurring workspace subscriptions</td>
+                    <td><strong>Unplug &amp; replug external monitor</strong></td>
+                    <td>Windows collapse onto laptop screen; positions drift</td>
+                    <td>Manual dragging every morning after docking</td>
                   </tr>
                   <tr>
-                    <td><strong>Platform scope</strong></td>
-                    <td>macOS 14+ (Apple Silicon &amp; Intel)</td>
-                    <td>Usually single-OS or single-task utility</td>
+                    <td><strong>Share screen on a call</strong></td>
+                    <td>Full-display share exposes Slack DMs or passwords</td>
+                    <td>Requires closing apps or sharing tiny single windows</td>
                   </tr>
                 </tbody>
               </table>
             </div>
 
-            <h2 id="workflow">Step-by-step workflow</h2>
-            <ol><li>Arrange your apps across your laptop and external monitor, then save the layout as a Workspace (<code>⌃⌥1</code>–<code>⌃⌥9</code>).</li><li>Attach an automatic trigger: display connect/disconnect, Wi-Fi network, time of day, or Focus mode.</li><li>Optionally sync saved workspaces via iCloud Drive or portable export to keep home and office Macs aligned.</li></ol>
+            <h2 id="architecture">How Findow unifies switching, tiling, and display profiles</h2>
+            <p>Findow replaces three separate utilities—an Alt-Tab window switcher, a Rectangle/Magnet-style tiler, and a workspace launcher—with one lightweight native macOS binary. Everything runs 100% locally using macOS's <a href="https://developer.apple.com/documentation/applicationservices/axuielement_h" target="_blank" rel="noopener noreferrer">Accessibility (AXUIElement)</a> and CoreGraphics window APIs with zero cloud accounts or telemetry.</p>
+            <ul>
+              <li><strong>Fuzzy Window &amp; Tab Switcher:</strong> Type 2–3 characters of a window title, project folder, or open browser tab to jump straight to that exact window on any monitor or Space.</li>
+              <li><strong>Window Strip &amp; Auto-Tiling:</strong> Snap windows into halves, thirds, quarters, or custom multi-monitor zones via keyboard shortcuts or drag-zones, plus a persistent per-screen Window Strip for mouse-first switching.</li>
+              <li><strong>Saved Workflows &amp; Auto-Switching:</strong> Save complete multi-app layouts tied to your monitor UUIDs. When you connect your desk display, Findow can automatically trigger your coding or design layout; when you unplug, it switches to your laptop profile.</li>
+              <li><strong>Blackout Privacy Mode:</strong> Blank out non-essential apps or secondary displays instantly before sharing your screen on Zoom, Google Meet, or OBS.</li>
+            </ul>
 
-            <h2 id="limitations">Trade-offs and when another tool fits better</h2>
-            <div class="limits-box">
-              <strong>Verified constraints &amp; honest fit</strong>
-              <ul><li>Built strictly for macOS 14 Sonoma or later—there is no Windows or Linux version.</li><li>Live window thumbnails and cross-Space searching require granting macOS Screen Recording permission (though the core switcher works with Accessibility alone).</li><li>Each single-Mac license is active on one computer at a time, though you can deactivate and move it anytime.</li></ul>
+            <h2 id="workflow">Step-by-step setup for dual-monitor &amp; laptop workflows</h2>
+            <ol>
+              <li><strong>Grant required macOS permissions once:</strong> Open Findow and approve Accessibility (required by macOS to move/resize windows across apps) and Screen Recording (used locally only for live window thumbnails and Blackout masking; see <a href="https://support.apple.com/guide/mac-help/control-access-to-screen-recording-on-mac-mchl32b1152c/mac" target="_blank" rel="noopener noreferrer">Apple's Screen Recording privacy guide</a>).</li>
+              <li><strong>Configure your primary switcher shortcut:</strong> Set Findow's Window Switcher to <code>⌥Space</code> or replace <code>⌘Tab</code>. Enable cross-Space and cross-monitor listing so minimized or off-Space windows stay reachable in two keystrokes.</li>
+              <li><strong>Build your "Docked Desk" and "Laptop Only" workflows:</strong> Arrange your IDE, terminal, browser, and docs across your external monitor and MacBook display, then click <strong>Save Current Workflow</strong> in Findow. Unplug your dock, arrange your compact laptop layout, and save it as a second profile.</li>
+              <li><strong>Attach Auto-Switching triggers:</strong> In Findow's Auto-Switching settings, bind your Docked Desk profile to your external monitor's connection event and optionally bind focus rules (e.g., opening Figma switches to your design layout).</li>
+              <li><strong>Verify Blackout Privacy before your next call:</strong> Bind a global shortcut to Blackout Privacy Mode and test it once so you can hide sensitive terminals, email, or messaging windows without closing them.</li>
+            </ol>
+
+            <h2 id="shortcuts">Recommended keyboard bindings for fast muscle memory</h2>
+<pre><code>Switcher (Fuzzy Window + Tab Search) : ⌥ + Space  (or ⌘ + Tab override)
+Snap Left / Right Half               : ⌃ + ⌥ + ← / →
+Snap Top / Bottom Half               : ⌃ + ⌥ + ↑ / ↓
+Move Window to Next Monitor          : ⌃ + ⌥ + ⌘ + →
+Toggle Blackout Privacy Mode         : ⌃ + ⌥ + B
+Restore Saved Workspace Layout       : ⌃ + ⌥ + W</code></pre>
+
+            <h2 id="comparison">Findow vs. AltTab, Mission Control &amp; Rectangle</h2>
+            <div class="table-wrap">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Capability</th>
+                    <th>Findow</th>
+                    <th>AltTab + Rectangle</th>
+                    <th>Built-in macOS Mission Control</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Fuzzy window + browser tab search</strong></td>
+                    <td>Built-in across monitors &amp; Spaces</td>
+                    <td>Window search only (no saved workflows)</td>
+                    <td>Visual thumbnails only; no keyboard search</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Auto-switch layout on monitor plug-in</strong></td>
+                    <td>Yes (hardware display UUID triggers)</td>
+                    <td>No native workflow auto-switching</td>
+                    <td>No; windows often drift on reconnect</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Screen-share Blackout privacy</strong></td>
+                    <td>One-shortcut window/display mask</td>
+                    <td>Not included</td>
+                    <td>Not included</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Pricing</strong></td>
+                    <td>$14.99 one-time license</td>
+                    <td>Free OSS (2 separate apps, no workflows)</td>
+                    <td>Built into macOS</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
 
-            <h2 id="pricing">Availability, trial &amp; pricing</h2>
-            <p>Available now for macOS 14+ (Apple Silicon &amp; Intel). $9.99 once (Holiday offer, reg. $19.99) (1-day free trial · 14-day refund · No subscription).</p>
+            <h2 id="limitations">Trade-offs &amp; macOS permission notes</h2>
+            <div class="limits-box">
+              <strong>Verified constraints &amp; honest fit</strong>
+              <ul>
+                <li><strong>macOS permissions:</strong> Like all third-party macOS window managers, Findow requires Accessibility permission to resize windows and Screen Recording permission for live thumbnail previews—both stay strictly local on your Mac.</li>
+                <li><strong>Fullscreen Spaces:</strong> Apps placed into native macOS green-button Fullscreen live on isolated OS Spaces where third-party tilers cannot resize them; use Findow's borderless/maximized tiling zone instead for instant switching.</li>
+                <li><strong>Platform scope:</strong> Findow is built specifically for macOS (Apple Silicon &amp; Intel) and is not a Windows or Linux utility.</li>
+              </ul>
+            </div>
+
+            <h2 id="pricing">Availability &amp; pricing</h2>
+            <p>Findow is available for macOS at <strong>$14.99 one-time</strong> (no recurring subscription) via <a href="https://findowmac.com/" target="_blank" rel="noopener noreferrer">findowmac.com</a>.</p>
+
+            <h2 id="troubleshooting">Troubleshooting common multi-monitor &amp; Space edge cases</h2>
+            <p>If a window refuses to snap cleanly or disappears behind a macOS Space, check these three macOS settings before blaming your layout profile:</p>
+            <ul>
+              <li><strong>"Displays have separate Spaces":</strong> In <em>System Settings → Desktop &amp; Dock</em>, macOS defaults to giving each monitor its own Spaces. Findow supports both modes, but if you span a single window across two monitors, disabling separate Spaces is required by macOS WindowServer.</li>
+              <li><strong>Minimum window size constraints:</strong> Certain Electron or macOS system dialogs enforce a minimum pixel width (for example, 640 px or 800 px). If you try to snap a wide app into a narrow 1/4 column on a 13-inch display, macOS clamps the frame; use a 1/2 or 2/3 zone on laptop screens and 1/3 or 1/4 zones on 4K/ultrawide displays.</li>
+              <li><strong>Stage Manager conflicts:</strong> If Apple's Stage Manager is active simultaneously, it fights third-party window tilers for frame control. Turn Stage Manager off when using Findow's Window Strip and Auto-Tiling so one system owns window geometry.</li>
+              <li><strong>Resetting stale Accessibility permissions after OS updates:</strong> After a major macOS point update, if shortcuts stop resizing windows, toggle Findow off and back on inside <em>System Settings → Privacy &amp; Security → Accessibility</em>.</li>
+            </ul>
+
+            <h2 id="references">Primary technical references</h2>
+            <ul>
+              <li><a href="https://developer.apple.com/documentation/applicationservices/axuielement_h" target="_blank" rel="noopener noreferrer">Apple Developer — AXUIElement Accessibility API Reference</a></li>
+              <li><a href="https://support.apple.com/guide/mac-help/control-access-to-screen-recording-on-mac-mchl32b1152c/mac" target="_blank" rel="noopener noreferrer">Apple Support — Control access to Screen Recording on Mac</a></li>
+            </ul>
 
             <h2 id="faq">Frequently asked questions</h2>
             <div class="faq-list">
-              <div class="faq-item"><h3>How does Findow handle Multi-Monitor Workspaces &amp; Triggers differently from Manual window dragging after plugging in external displays?</h3><p>Instead of requiring separate single-purpose utilities or recurring SaaS fees, Findow integrates Multi-Monitor Workspaces &amp; Triggers directly into one workflow. Automatically rearrange per-display window layouts and restore project apps when plugging into a studio monitor, joining office Wi-Fi, or toggling macOS Focus. Pricing stays transparent at $9.99 once (Holiday offer, reg. $19.99) (1-day free trial · 14-day refund · No subscription).</p></div><div class="faq-item"><h3>Does Findow upload my files or require an account for Multi-Monitor Workspaces &amp; Triggers?</h3><p>No account is required. 100% native macOS; previews stay in local RAM. All operations stay transparent so you review what changes before committing.</p></div><div class="faq-item"><h3>Which operating systems or browsers support Multi-Monitor Workspaces &amp; Triggers in Findow?</h3><p>Multi-Monitor Workspaces &amp; Triggers is built for macOS 14+ (Apple Silicon &amp; Intel). Full platform scope for Findow covers macOS 14+ (Apple Silicon &amp; Intel), with direct downloads, documentation, and indie builder support at findowmac.com.</p></div>
+              <div class="faq-item"><h3>Does Findow replace both AltTab and Rectangle/Magnet?</h3><p>Yes. Findow combines fuzzy keyboard window and browser-tab switching, drag/hotkey window tiling, a persistent Window Strip, saved multi-monitor workflows, and Blackout screen-sharing privacy in one $14.99 app.</p></div>
+              <div class="faq-item"><h3>Why does Findow ask for Screen Recording permission?</h3><p>macOS groups window thumbnail capture and per-window visual masking under the Screen Recording privacy category. Findow captures thumbnails locally in memory only to render the switcher preview and never transmits or saves screen data off your Mac.</p></div>
+              <div class="faq-item"><h3>Can Findow restore my window layout automatically when I plug into my desk monitor?</h3><p>Yes. Save a workflow while docked, enable Auto-Switching for that display configuration, and Findow automatically reapplies your zones when the monitor reconnects.</p></div>
             </div>
           </div>
 
@@ -298,12 +421,14 @@ twq('config','rhtpd');
         <div class="aside-card">
           <div class="aside-title">On this page</div>
           <ul class="toc-list">
-            <li><a href="#problem">Why this problem returns</a></li>
-            <li><a href="#architecture">How Findow solves it</a></li>
-            <li><a href="#comparison">Side-by-side comparison</a></li>
-            <li><a href="#workflow">Step-by-step workflow</a></li>
-            <li><a href="#limitations">Trade-offs &amp; limits</a></li>
-            <li><a href="#pricing">Availability &amp; pricing</a></li>
+            <li><a href="#problem">Why macOS Mission Control slows down multi-monitor work</a></li>
+            <li><a href="#anatomy">Where macOS built-in switching breaks down</a></li>
+            <li><a href="#architecture">How Findow unifies switching, tiling & profiles</a></li>
+            <li><a href="#workflow">Step-by-step multi-monitor setup</a></li>
+            <li><a href="#shortcuts">Recommended keyboard & layout bindings</a></li>
+            <li><a href="#comparison">Findow vs. AltTab, Mission Control & Rectangle</a></li>
+            <li><a href="#limitations">Trade-offs & macOS permission notes</a></li>
+            <li><a href="#references">Primary technical references</a></li>
             <li><a href="#faq">Frequently asked questions</a></li>
           </ul>
         </div>

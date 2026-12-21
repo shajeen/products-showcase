@@ -99,30 +99,67 @@
       ]
     },
     {
+      "@type": "HowTo",
+      "name": "How to Resize and Compress Passport Photos & Signatures to Exact KB Limits (20KB, 50KB, 100KB)",
+      "description": "Hit strict government, visa, and university portal photo and signature requirements (exact pixel dimensions + exact 20KB/50KB/100KB ceiling) without blurry artifacts or server uploads.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Check the portal's exact pixel dimensions and KB range",
+          "text": "Note the required width x height (e.g. 200x230 px or 35x45 mm at 300 DPI), format (JPG/JPEG), and min/max KB window."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Open ImageCompressor.si Exact-KB / Exam ID mode",
+          "text": "Load your photo or scanned signature in your browser with zero file uploads of sensitive ID documents."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Set the target dimensions and aspect ratio first",
+          "text": "Crop and resize to the exact required pixel dimensions before compression so faces and signatures are never stretched."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Enter your exact KB ceiling (e.g. 48 KB for a 50 KB limit)",
+          "text": "Let ImageCompressor.si binary-search the highest JPEG quality that stays strictly under the portal's byte ceiling."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Inspect clarity and download the portal-ready JPEG",
+          "text": "Verify that eyes, facial features, or signature ink strokes remain crisp and upload directly."
+        }
+      ]
+    },
+    {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How does ImageCompressor.si handle Exact-KB Exam & Passport Presets differently from Manual Photoshop Save-for-Web guesswork & watermarked sites?",
+          "name": "Why does a portal reject my 49.8 KB file when the limit is 50 KB?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Instead of requiring separate single-purpose utilities or recurring SaaS fees, ImageCompressor.si integrates Exact-KB Exam & Passport Presets directly into one workflow. Hit strict portal caps like 20 KB, 50 KB, or 100 KB and compliant pixel/DPI dimensions for Passport, UPSC, NEET UG, IBPS, RRB, FPSC, and BPSC uploads in seconds. Pricing stays transparent at Free online suite (up to 20 images / 20 MB each) (No sign-up · 5-page free site audit · Paid Pro/API tiers for bulk)."
+            "text": "Some portals measure 1 KB as 1,000 bytes while operating systems display KiB (1,024 bytes), or include filesystem overhead. Targeting 47–48 KB for a 50 KB limit avoids borderline rejections."
           }
         },
         {
           "@type": "Question",
-          "name": "Does ImageCompressor.si upload my files or require an account for Exact-KB Exam & Passport Presets?",
+          "name": "Can I convert iPhone HEIC photos directly for exam portals?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No account is required. Encrypted EU transit; originals never kept; outputs purge <= 1 hr. All operations stay transparent so you review what changes before committing."
+            "text": "Yes. ImageCompressor.si reads HEIC, PSD, RAW, PNG, WebP, and JPEG directly and outputs a clean portal-compliant JPEG."
           }
         },
         {
           "@type": "Question",
-          "name": "Which operating systems or browsers support Exact-KB Exam & Passport Presets in ImageCompressor.si?",
+          "name": "Does ImageCompressor.si also offer an API or MCP server for developers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Exact-KB Exam & Passport Presets is built for Web Browser (Free, No Sign-Up). Full platform scope for ImageCompressor.si covers Web Browser, REST API, CLI & HTTP MCP, with direct downloads, documentation, and indie builder support at imagecompressor.si."
+            "text": "Yes. Beyond the free browser UI, developers can automate batch compression and format conversion via its REST API and MCP server."
           }
         }
       ]
@@ -171,7 +208,7 @@ twq('config','rhtpd');
             <p class="lead">Hit strict portal caps like 20 KB, 50 KB, or 100 KB and compliant pixel/DPI dimensions for Passport, UPSC, NEET UG, IBPS, RRB, FPSC, and BPSC uploads in seconds.</p>
             <div class="byline-bar">
               <span class="cat-pill">ImageCompressor.si · Exam &amp; ID · Guide 7 of 9</span>
-              <span class="plat-tag">Web Browser (Free, No Sign-Up) · 4 min read</span>
+              <span class="plat-tag">Web Browser (Free, No Sign-Up) · 8 min read</span>
               <span>By <strong>Shajeen Ahamed</strong> · <a href="../index.html#team">ThreeDock Indie</a></span>
               <span>Published <time datetime="2026-12-08">Dec 8, 2026</time> · Updated <time datetime="2026-12-21">Dec 21, 2026</time></span>
             </div>
@@ -202,64 +239,140 @@ twq('config','rhtpd');
           </div>
 
           <div class="article-body">
-            <h2 id="problem">Why this problem keeps coming back</h2>
-            <p>Government and exam portals reject photos that are even 2 KB over limit or slightly off aspect ratio—forcing applicants through frustrating trial-and-error quality sliders.</p>
+<h2 id="problem">Why government, exam, and visa portals reject normal phone photos</h2>
+            <p>A modern smartphone portrait is 3 MB to 8 MB at 4000×3000 pixels. When an online application portal for a government exam, university admission, or passport renewal demands a <strong>JPEG between 20 KB and 50 KB at 200×230 pixels</strong> (or a signature between <strong>10 KB and 20 KB</strong>), standard image compressors make you guess a "Quality: 65%" slider, download the file, check its size in Finder/Explorer, realize it is 54 KB, and repeat the whole loop five times.</p>
+            <p>Even worse, uploading your passport photo or handwritten signature to random ad-heavy websites is a privacy risk, and stretching a rectangular photo into a fixed box without proper cropping causes instant automated portal rejection.</p>
 
-            <h2 id="architecture">How ImageCompressor.si handles Exact-KB Exam &amp; Passport Presets</h2>
-            <p>ImageCompressor.si provides 39+ exact file-size targeters (<code>20 KB</code>, <code>50 KB</code>, <code>100 KB</code>, <code>200 KB</code>, <code>500 KB</code>) plus dedicated presets for Passport/ID, UPSC, IBPS, NEET UG, RRB Railway, FPSC, and BPSC—automatically binary-searching quality to land just under the cap.</p>
-            <p>ImageCompressor.si unites 287 image optimization, format conversion (100+ formats including HEIC, WebP, AVIF, PSD, PDF), exact-KB binary search targeting, exam/ID dimension presets (UPSC, NEET, IBPS, Passport), and a Website Optimizer crawler into one fast interface. For engineering pipelines, it also exposes an OpenAPI REST endpoint, dependency-free TypeScript and Python SDKs, CLI builds, and an HTTP MCP server.</p>
+            <figure class="article-figure">
+              <img src="../assets/imagecompressor.svg" alt="ImageCompressor.si exact KB target compression, exam ID presets, and REST API/MCP pipeline" width="1200" height="630" loading="lazy">
+              <figcaption>ImageCompressor.si combines exact-KB target compression, exam/ID dimension presets, HEIC/PSD/RAW batch conversion, and a developer REST API &amp; MCP server.</figcaption>
+            </figure>
 
-            <h2 id="comparison">ImageCompressor.si vs. Manual Photoshop Save-for-Web guesswork &amp; watermarked sites</h2>
-            <p>Comparing ImageCompressor.si against Manual Photoshop Save-for-Web guesswork &amp; watermarked sites clarifies where an integrated indie tool saves setup time and subscription cost.</p>
+            <h2 id="specs">Typical exam, passport, and portal specifications</h2>
+            <p>Always verify the exact PDF instructions on your specific application portal, as requirements vary slightly by agency, but most portals enforce three simultaneous constraints (dimensions, format, and byte window):</p>
+            <div class="table-wrap">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Document Type</th>
+                    <th>Common Dimensions</th>
+                    <th>Typical KB Window</th>
+                    <th>Format &amp; Notes</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Passport / Exam Photograph</strong></td>
+                    <td><code>200×230 px</code>, <code>3.5×4.5 cm</code>, or <code>600×600 px</code></td>
+                    <td>20 KB – 50 KB (or 50–100 KB)</td>
+                    <td><code>.jpg</code> / <code>.jpeg</code>; plain light background, centered face</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Handwritten Signature</strong></td>
+                    <td><code>140×60 px</code> or <code>256×64 px</code></td>
+                    <td>10 KB – 20 KB</td>
+                    <td><code>.jpg</code> / <code>.jpeg</code>; dark ink on clean white paper</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Academic / ID Certificates</strong></td>
+                    <td>A4 scan at 150–200 DPI</td>
+                    <td>100 KB – 300 KB</td>
+                    <td><code>.jpg</code> or <code>.pdf</code>; text must remain legible</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h2 id="architecture">Why exact-KB binary search beats quality-slider guessing</h2>
+            <p>In JPEG encoding (<a href="https://www.w3.org/Graphics/JPEG/" target="_blank" rel="noopener noreferrer">ITU-T T.81 / W3C JPEG specification</a>), there is no linear formula linking "Quality 70" to "45 KB" because file size depends heavily on image texture, background uniformity, and pixel dimensions. A plain white studio backdrop compresses dramatically smaller at Quality 85 than an outdoor photo with leaves.</p>
+            <p><a href="https://imagecompressor.si/" target="_blank" rel="noopener noreferrer">ImageCompressor.si</a> solves this in two ways:</p>
+            <ul>
+              <li><strong>Exact-KB Binary Search:</strong> Instead of guessing a percentage, you enter your exact ceiling (for example, <code>48 KB</code> for a 50 KB max portal, or <code>18 KB</code> for a 20 KB signature). ImageCompressor.si automatically iterates across quality levels and strips unnecessary EXIF/camera metadata until it finds the <strong>highest visual quality that fits strictly below your KB target</strong>.</li>
+              <li><strong>Built-in Exam/ID Presets &amp; Cropper:</strong> Resize and crop to exact pixel or millimeter dimensions first, so your photo is never squished or rejected for aspect-ratio mismatch.</li>
+              <li><strong>Also Handles WebP, AVIF, HEIC, PSD &amp; RAW:</strong> Need to convert iPhone <code>.heic</code> photos or optimize site assets with <a href="https://web.dev/articles/choose-the-right-image-format" target="_blank" rel="noopener noreferrer">WebP/AVIF</a>? The same app handles single files, batches, and a REST API / MCP server for developer pipelines.</li>
+            </ul>
+
+            <h2 id="workflow">Step-by-step: Compress a photo or signature to an exact KB limit</h2>
+            <ol>
+              <li><strong>Open ImageCompressor.si Exact-KB / Exam ID mode:</strong> Load <a href="https://imagecompressor.si/" target="_blank" rel="noopener noreferrer">imagecompressor.si</a> in your browser and drop your original high-res photo or signature scan (even iPhone <code>.heic</code> works directly).</li>
+              <li><strong>Apply dimensions &amp; aspect ratio first:</strong> Enter the portal's required pixel width and height (or pick an Exam/ID preset) and frame your face or signature cleanly.</li>
+              <li><strong>Set your target KB slightly below the hard cap:</strong> If the portal says "Max 50 KB," enter <code>47 KB</code> or <code>48 KB</code> so minor KiB vs. KB (1000 vs. 1024 bytes) rounding differences never trigger a rejection.</li>
+              <li><strong>Run exact-KB compression &amp; inspect:</strong> Preview the compressed JPEG at 100% zoom to ensure eyes and signature strokes look sharp, then download.</li>
+            </ol>
+
+            <h2 id="tips">4 practical tips for ultra-clean signatures under 20 KB</h2>
+<pre><code>1. Crop tightly around the ink so white margins don't waste pixel budget.
+2. Sign with a dark blue or black pen on unruled white paper in bright daylight.
+3. Convert the signature to grayscale before JPEG compression to cut chroma bytes.
+4. Target 18 KB when the portal cap is 20 KB (1 KB = 1,000 vs 1,024 bytes safety buffer).</code></pre>
+
+            <h2 id="comparison">ImageCompressor.si vs. generic online compressors</h2>
             <div class="table-wrap">
               <table class="compare-table">
                 <thead>
                   <tr>
                     <th>Criteria</th>
                     <th>ImageCompressor.si</th>
-                    <th>Manual Photoshop Save-for-Web guesswork &amp; watermarked sites</th>
+                    <th>Generic "Compress JPEG" Sites</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td><strong>Data &amp; privacy</strong></td>
-                    <td>No account required; zero original retention; 1-hour EU auto-purge</td>
-                    <td>Ad-heavy portals or unclear retention policies on uploaded photos</td>
+                    <td><strong>Exact-KB target mode</strong></td>
+                    <td>Yes (automatic quality search to hit exact KB)</td>
+                    <td>No (manual % slider guessing)</td>
                   </tr>
                   <tr>
-                    <td><strong>Safety &amp; reversibility</strong></td>
-                    <td>Non-destructive download; source files remain untouched</td>
-                    <td>Guesswork slider quality loops requiring 4–5 manual re-exports</td>
+                    <td><strong>Exam/ID dimension presets</strong></td>
+                    <td>Built-in pixel &amp; aspect presets</td>
+                    <td>Separate resize tool required</td>
                   </tr>
                   <tr>
-                    <td><strong>Pricing model</strong></td>
-                    <td>Free up to 20 files/batch; transparent Pro &amp; REST API tiers</td>
-                    <td>Credit packs or restrictive 5-MB free caps</td>
+                    <td><strong>Modern &amp; pro formats</strong></td>
+                    <td>JPEG, PNG, WebP, AVIF, HEIC, PSD, RAW</td>
+                    <td>Usually JPEG/PNG only</td>
                   </tr>
                   <tr>
-                    <td><strong>Platform scope</strong></td>
-                    <td>Web Browser (Free, No Sign-Up)</td>
-                    <td>Usually single-OS or single-task utility</td>
+                    <td><strong>Automation</strong></td>
+                    <td>Free web UI + REST API, SDK &amp; MCP server</td>
+                    <td>Web-only</td>
                   </tr>
                 </tbody>
               </table>
             </div>
 
-            <h2 id="workflow">Step-by-step workflow</h2>
-            <ol><li>Open <code>imagecompressor.si</code> and choose your exam preset (UPSC, NEET, IBPS, Passport) or exact KB cap (e.g., <code>50 KB</code>).</li><li>Upload up to 20 images (<code>20 MB</code> each) with zero account sign-up; optionally strip EXIF metadata.</li><li>Download the portal-ready JPEG/PDF under the exact byte limit; outputs auto-delete from EU servers within 1 hour.</li></ol>
-
-            <h2 id="limitations">Trade-offs and when another tool fits better</h2>
+            <h2 id="limitations">Trade-offs &amp; format rules</h2>
             <div class="limits-box">
               <strong>Verified constraints &amp; honest fit</strong>
-              <ul><li>The free web interface caps batches at 20 images (20 MB each) and Website Optimizer audits at 5 pages per scan; camera RAW and larger crawls require a paid plan.</li><li>Unlike Docsi.si's browser-only WebAssembly, ImageCompressor.si processes files over encrypted EU servers (auto-deleting generated files within 1 hour).</li><li>Extreme exact-KB targets (e.g., shrinking a 12 MB photo under 20 KB) will inevitably trade fine detail for compliance with strict portal limits.</li></ul>
+              <ul>
+                <li><strong>Physics of tiny byte caps:</strong> If you leave an image at 4000×3000 pixels and ask for 20 KB, no compressor can keep it sharp—always resize to the portal's pixel dimensions (e.g. 200×230 px) <em>first</em>.</li>
+                <li><strong>Portal format rules:</strong> Even though AVIF and WebP compress smaller than JPEG, most government and exam portals strictly require <code>.jpg</code>/<code>.jpeg</code>. Keep output format set to JPEG for portal uploads and use AVIF/WebP for websites.</li>
+              </ul>
             </div>
 
-            <h2 id="pricing">Availability, trial &amp; pricing</h2>
-            <p>Available now for Web Browser (Free, No Sign-Up). Free online suite (up to 20 images / 20 MB each) (No sign-up · 5-page free site audit · Paid Pro/API tiers for bulk).</p>
+            <h2 id="pricing">Availability &amp; pricing</h2>
+            <p>ImageCompressor.si's browser tool is <strong>free</strong> for everyday photo, signature, and web compression at <a href="https://imagecompressor.si/" target="_blank" rel="noopener noreferrer">imagecompressor.si</a>, with REST API / MCP automation available for developer pipelines.</p>
+
+            <h2 id="checklist">Portal upload troubleshooting checklist</h2>
+            <p>If an application form still throws an error after hitting the exact pixel dimensions and KB ceiling, check these four common portal quirks:</p>
+            <ul>
+              <li><strong>Strict <code>.jpg</code> vs <code>.jpeg</code> extension check:</strong> Older government portals sometimes validate filename extensions with a naive string check. Rename <code>photo.jpeg</code> to <code>photo.jpg</code> if the uploader rejects it without reading the file header.</li>
+              <li><strong>Spaces or special characters in filenames:</strong> Use a clean alphanumeric filename like <code>applicant_photo.jpg</code> instead of <code>IMG_2026 (1).jpg</code>.</li>
+              <li><strong>EXIF orientation rotation mismatch:</strong> Phone cameras often store portrait photos sideways with an EXIF rotation flag. ImageCompressor.si normalizes pixel orientation during export so your face never appears rotated 90 degrees in legacy portals.</li>
+              <li><strong>Minimum KB floor:</strong> If a portal requires <em>20 KB – 50 KB</em> and your ultra-clean white-background signature compresses to 11 KB, slightly increase the target KB or output dimensions within the allowed range so you clear the minimum floor.</li>
+            </ul>
+
+            <h2 id="references">Primary technical references</h2>
+            <ul>
+              <li><a href="https://web.dev/articles/choose-the-right-image-format" target="_blank" rel="noopener noreferrer">web.dev — Choosing the right image format (JPEG vs. WebP vs. AVIF)</a></li>
+              <li><a href="https://www.w3.org/Graphics/JPEG/" target="_blank" rel="noopener noreferrer">W3C — JPEG Graphics Standard Overview</a></li>
+            </ul>
 
             <h2 id="faq">Frequently asked questions</h2>
             <div class="faq-list">
-              <div class="faq-item"><h3>How does ImageCompressor.si handle Exact-KB Exam &amp; Passport Presets differently from Manual Photoshop Save-for-Web guesswork &amp; watermarked sites?</h3><p>Instead of requiring separate single-purpose utilities or recurring SaaS fees, ImageCompressor.si integrates Exact-KB Exam &amp; Passport Presets directly into one workflow. Hit strict portal caps like 20 KB, 50 KB, or 100 KB and compliant pixel/DPI dimensions for Passport, UPSC, NEET UG, IBPS, RRB, FPSC, and BPSC uploads in seconds. Pricing stays transparent at Free online suite (up to 20 images / 20 MB each) (No sign-up · 5-page free site audit · Paid Pro/API tiers for bulk).</p></div><div class="faq-item"><h3>Does ImageCompressor.si upload my files or require an account for Exact-KB Exam &amp; Passport Presets?</h3><p>No account is required. Encrypted EU transit; originals never kept; outputs purge &lt;= 1 hr. All operations stay transparent so you review what changes before committing.</p></div><div class="faq-item"><h3>Which operating systems or browsers support Exact-KB Exam &amp; Passport Presets in ImageCompressor.si?</h3><p>Exact-KB Exam &amp; Passport Presets is built for Web Browser (Free, No Sign-Up). Full platform scope for ImageCompressor.si covers Web Browser, REST API, CLI &amp; HTTP MCP, with direct downloads, documentation, and indie builder support at imagecompressor.si.</p></div>
+              <div class="faq-item"><h3>Why does a portal reject my 49.8 KB file when the limit is 50 KB?</h3><p>Some portals measure 1 KB as 1,000 bytes while operating systems display KiB (1,024 bytes), or include filesystem overhead. Targeting 47–48 KB for a 50 KB limit avoids borderline rejections.</p></div>
+              <div class="faq-item"><h3>Can I convert iPhone HEIC photos directly for exam portals?</h3><p>Yes. ImageCompressor.si reads HEIC, PSD, RAW, PNG, WebP, and JPEG directly and outputs a clean portal-compliant JPEG.</p></div>
+              <div class="faq-item"><h3>Does ImageCompressor.si also offer an API or MCP server for developers?</h3><p>Yes. Beyond the free browser UI, developers can automate batch compression and format conversion via its REST API and MCP server.</p></div>
             </div>
           </div>
 
@@ -298,12 +411,14 @@ twq('config','rhtpd');
         <div class="aside-card">
           <div class="aside-title">On this page</div>
           <ul class="toc-list">
-            <li><a href="#problem">Why this problem returns</a></li>
-            <li><a href="#architecture">How ImageCompressor.si solves it</a></li>
-            <li><a href="#comparison">Side-by-side comparison</a></li>
-            <li><a href="#workflow">Step-by-step workflow</a></li>
-            <li><a href="#limitations">Trade-offs &amp; limits</a></li>
-            <li><a href="#pricing">Availability &amp; pricing</a></li>
+            <li><a href="#problem">Why exam & visa portals reject normal photos</a></li>
+            <li><a href="#specs">Common portal photo & signature limits</a></li>
+            <li><a href="#architecture">Why exact-KB binary search beats trial-and-error</a></li>
+            <li><a href="#workflow">Step-by-step exact-KB resize & compress</a></li>
+            <li><a href="#tips">Pro tips for crisp signatures & faces under 20 KB</a></li>
+            <li><a href="#comparison">ImageCompressor.si vs. generic compressors</a></li>
+            <li><a href="#limitations">Trade-offs & format rules</a></li>
+            <li><a href="#references">Primary technical references</a></li>
             <li><a href="#faq">Frequently asked questions</a></li>
           </ul>
         </div>

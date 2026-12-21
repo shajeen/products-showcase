@@ -99,30 +99,67 @@
       ]
     },
     {
+      "@type": "HowTo",
+      "name": "How to Clean a Cluttered Downloads Folder Safely With Plan Previews and 20-Step Undo",
+      "description": "Sort hundreds of mixed PDFs, installers, screenshots, and archives in your Downloads folder using PaneStack's dry-run Organize preview and relaunch-proof 20-step Undo.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Open your Downloads folder in a dual-pane PaneStack view",
+          "text": "View ~/Downloads in the left pane and your target archive or category folders in the right pane."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Generate a dry-run Organize Plan before moving any file",
+          "text": "Click Organize to group files by type, date, or extension and inspect every proposed source-to-destination move."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Exclude active project folders or incomplete downloads",
+          "text": "Pin or uncheck any folder or .crdownload/.part file you want left untouched."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Execute the batch move with persistent undo logging",
+          "text": "Apply the plan so PaneStack writes a durable 20-step undo journal to local disk."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Verify or roll back with Command+Z even after quitting",
+          "text": "Inspect the sorted folders, or press Command+Z—even after restarting PaneStack—to reverse any move cleanly."
+        }
+      ]
+    },
+    {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How does PaneStack handle Safe Folder Organize & ⌘Z Undo differently from Manual Downloads sorting & irreversible batch renames?",
+          "name": "Does PaneStack's Command+Z undo really survive quitting the app?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Instead of requiring separate single-purpose utilities or recurring SaaS fees, PaneStack integrates Safe Folder Organize & ⌘Z Undo directly into one workflow. Preview kind- and date-based folder sort plans before a single file moves, skip active browser downloads automatically, and undo up to 20 steps even after relaunch. Pricing stays transparent at $9.99 once per Mac (transferable) (1-day free trial · 7-day refund · All updates included)."
+            "text": "Yes. PaneStack writes an explicit local transaction journal for up to 20 Organize/file operations so you can undo batch moves even after quitting and relaunching."
           }
         },
         {
           "@type": "Question",
-          "name": "Does PaneStack upload my files or require an account for Safe Folder Organize & ⌘Z Undo?",
+          "name": "Will Organize overwrite files if two PDFs have the same name?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No account is required. Native Apple Vision OCR & search locally; zero cloud AI. All operations stay transparent so you review what changes before committing."
+            "text": "No. The dry-run Plan Preview flags filename collisions before moving anything and lets you choose rename/skip rules rather than silently overwriting."
           }
         },
         {
           "@type": "Question",
-          "name": "Which operating systems or browsers support Safe Folder Organize & ⌘Z Undo in PaneStack?",
+          "name": "Can I use PaneStack with S3, SFTP, and external drives too?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Safe Folder Organize & ⌘Z Undo is built for macOS 14+ (Apple Silicon & Intel). Full platform scope for PaneStack covers macOS 14+ (Apple Silicon & Intel), with direct downloads, documentation, and indie builder support at panestack.app."
+            "text": "Yes. PaneStack supports SFTP, WebDAV, S3, offline drive cataloging, built-in PDF tools, and local Wi-Fi device transfers in the same multi-pane interface."
           }
         }
       ]
@@ -171,7 +208,7 @@ twq('config','rhtpd');
             <p class="lead">Preview kind- and date-based folder sort plans before a single file moves, skip active browser downloads automatically, and undo up to 20 steps even after relaunch.</p>
             <div class="byline-bar">
               <span class="cat-pill">PaneStack · File Hygiene · Guide 9 of 9</span>
-              <span class="plat-tag">macOS 14+ (Apple Silicon &amp; Intel) · 4 min read</span>
+              <span class="plat-tag">macOS 14+ (Apple Silicon &amp; Intel) · 8 min read</span>
               <span>By <strong>Shajeen Ahamed</strong> · <a href="../index.html#team">ThreeDock Indie</a></span>
               <span>Published <time datetime="2026-12-08">Dec 8, 2026</time> · Updated <time datetime="2026-12-21">Dec 21, 2026</time></span>
             </div>
@@ -202,64 +239,147 @@ twq('config','rhtpd');
           </div>
 
           <div class="article-body">
-            <h2 id="problem">Why this problem keeps coming back</h2>
-            <p>Mac Downloads folders accumulate thousands of PDFs, DMGs, screenshots, and invoices. Running blind auto-sort scripts can break active downloads or scatter files into folders you immediately regret.</p>
+<h2 id="problem">Why macOS Finder makes cleaning Downloads surprisingly risky</h2>
+            <p>Every Mac user's <code>~/Downloads</code> folder eventually turns into a 40 GB landfill of tax PDFs, unsigned <code>.dmg</code> installers, <code>Screenshot 2026-...png</code> captures, Slack exports, and zipped client assets. Cleaning it in <a href="https://support.apple.com/guide/mac-help/organize-files-in-folders-mh26885/mac" target="_blank" rel="noopener noreferrer">macOS Finder</a> has two classic traps: Finder's "Use Stacks" only changes the visual grouping without actually moving files into folders, and if you manually drag 300 files into subfolders and quit Finder—or your Mac reboots—Finder's single-session <code>⌘Z</code> undo stack disappears.</p>
+            <p>Running bash one-liners like <code>mv ~/Downloads/*.pdf ~/Documents/PDFs/</code> is even riskier: one filename collision silently overwrites an older invoice with the same name, and there is no built-in rollback.</p>
 
-            <h2 id="architecture">How PaneStack handles Safe Folder Organize &amp; ⌘Z Undo</h2>
-            <p>PaneStack previews every proposed kind/date move cleanly before executing, skips active/in-progress downloads automatically, supports live batch renaming, and records a 20-step <code>⌘Z</code> undo log that persists across app restarts.</p>
-            <p>PaneStack is a native macOS file manager engineered to load 100,000-item directories in roughly <code>72 ms</code> while splitting up to 16 floating folder panes. It pairs six visual modes (including Cards, Size Map, and uncropped Mosaic photo rows) with Keychain-backed SFTP/WebDAV/S3 mounts, on-device Apple Vision OCR/search, pre-move folder organization previews, and a persistent 20-step <code>⌘Z</code> undo log that survives app relaunches.</p>
+            <figure class="article-figure">
+              <img src="../assets/panestack.webp" alt="PaneStack multi-pane file manager showing Downloads organize plan preview and undo history on macOS" width="1200" height="720" loading="lazy">
+              <figcaption>PaneStack previews every file move in a dry-run Organize Plan and persists a 20-step Command+Z undo journal across app relaunches.</figcaption>
+            </figure>
 
-            <h2 id="comparison">PaneStack vs. Manual Downloads sorting &amp; irreversible batch renames</h2>
-            <p>Comparing PaneStack against Manual Downloads sorting &amp; irreversible batch renames clarifies where an integrated indie tool saves setup time and subscription cost.</p>
+            <h2 id="anatomy">What actually accumulates in <code>~/Downloads</code></h2>
+            <div class="table-wrap">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>File Category</th>
+                    <th>Typical Extensions</th>
+                    <th>Best Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Documents &amp; Receipts</strong></td>
+                    <td><code>.pdf</code>, <code>.docx</code>, <code>.xlsx</code>, <code>.csv</code></td>
+                    <td>Move to dated/project folders (keep)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>App Installers</strong></td>
+                    <td><code>.dmg</code>, <code>.pkg</code>, <code>.zip</code></td>
+                    <td>Delete once app is installed in <code>/Applications</code></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Screenshots &amp; Media</strong></td>
+                    <td><code>.png</code>, <code>.webp</code>, <code>.heic</code>, <code>.mp4</code></td>
+                    <td>Inspect with Mosaic / Size view; archive or compress</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Duplicate Exports</strong></td>
+                    <td><code>report (1).pdf</code>, <code>invoice (2).pdf</code></td>
+                    <td>Deduplicate before filing</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h2 id="architecture">How PaneStack Organize + 20-Step Relaunch-Proof Undo works</h2>
+            <p>PaneStack is a native macOS multi-pane file manager (up to 16 panes and saved scenes) built to handle heavy file reorganization without data-loss anxiety. Instead of executing moves immediately, its <strong>Organize</strong> engine runs in two distinct phases:</p>
+            <ul>
+              <li><strong>Phase 1 — Dry-Run Plan Preview:</strong> PaneStack scans the target folder locally and generates an inspectable manifest showing every source path, destination folder, and collision check before a single file moves.</li>
+              <li><strong>Phase 2 — Persistent 20-Step Undo Journal:</strong> When you confirm the plan, PaneStack logs the exact inverse operations to a local transaction journal. Even if you quit PaneStack or restart your Mac, your last <strong>20 batch operations</strong> remain reversible with <code>⌘Z</code>.</li>
+              <li><strong>Built-in Mosaic, Size Views &amp; PDF Tools:</strong> Spot giant forgotten <code>.dmg</code> or <code>.mov</code> files immediately in Mosaic/Size view, or merge/split PDFs right inside PaneStack without opening another app.</li>
+            </ul>
+
+            <h2 id="workflow">Step-by-step workflow: Clean <code>~/Downloads</code> in under 3 minutes</h2>
+            <ol>
+              <li><strong>Open a dual-pane layout in PaneStack:</strong> Load <code>~/Downloads</code> in Pane 1 and <code>~/Documents</code> (or an external archive drive) in Pane 2.</li>
+              <li><strong>Switch to Size View first to clear obvious bloat:</strong> Sort by total file/folder size to spot multi-gigabyte <code>.dmg</code> installers, VM images, or old zip archives you no longer need.</li>
+              <li><strong>Run Organize to generate a Plan Preview:</strong> Click <strong>Organize</strong> and choose rules by file type (Documents, Images, Archives, Installers) or date buckets. Review every proposed move in the preview list and uncheck anything tied to an active download.</li>
+              <li><strong>Apply the plan and verify:</strong> Confirm the plan. PaneStack executes atomic moves and writes an entry to your 20-step persistent undo stack.</li>
+              <li><strong>Use <code>⌘Z</code> anytime you change your mind:</strong> Realize a client zip belonged in a different folder? Press <code>⌘Z</code>—even days later after relaunching PaneStack—to restore the original layout.</li>
+            </ol>
+
+            <h2 id="remotes">Beyond local folders: SFTP, WebDAV, S3 &amp; Wi-Fi transfer</h2>
+            <p>Once your local workspace is organized, the same PaneStack panes can mount remote <strong>SFTP, WebDAV, and S3-compatible buckets</strong>, catalog offline external drives, or send folders to your phone/other computers over encrypted local Wi-Fi—avoiding separate FTP clients like Cyberduck or Transmit for everyday transfers.</p>
+<pre><code># Example multi-pane Triage Scene layout
+Pane 1 (Top-Left)     : ~/Downloads (sorted by size or date)
+Pane 2 (Top-Right)    : ~/Documents/Archive/2026
+Pane 3 (Bottom-Left)  : /Volumes/External-SSD/Backups (offline cataloged)
+Pane 4 (Bottom-Right) : sftp://prod-media@example.com/uploads</code></pre>
+
+            <h2 id="comparison">PaneStack vs. Finder, ForkLift &amp; Commander One</h2>
             <div class="table-wrap">
               <table class="compare-table">
                 <thead>
                   <tr>
                     <th>Criteria</th>
                     <th>PaneStack</th>
-                    <th>Manual Downloads sorting &amp; irreversible batch renames</th>
+                    <th>macOS Finder</th>
+                    <th>ForkLift / Commander One</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td><strong>Data &amp; privacy</strong></td>
-                    <td>On-device Apple Vision OCR &amp; Keychain credentials; zero file telemetry</td>
-                    <td>Finder lacks multi-pane depth; Electron tools consume heavy RAM</td>
+                    <td><strong>Batch Organize Plan Preview</strong></td>
+                    <td>Built-in dry-run manifest</td>
+                    <td>No (visual Stacks only)</td>
+                    <td>No automated Organize planner</td>
                   </tr>
                   <tr>
-                    <td><strong>Safety &amp; reversibility</strong></td>
-                    <td>20-step ⌘Z undo persisted across restarts + safe Trash backups</td>
-                    <td>Single-step Finder undo lost on quit or batch rename regret</td>
+                    <td><strong>Undo persistence</strong></td>
+                    <td>20-step relaunch-proof journal</td>
+                    <td>Lost on Finder relaunch/reboot</td>
+                    <td>Session-only or limited</td>
                   </tr>
                   <tr>
-                    <td><strong>Pricing model</strong></td>
-                    <td>$9.99 once with all future updates</td>
-                    <td>$29–$60+ dual-pane managers or subscription utilities</td>
+                    <td><strong>Multi-pane &amp; Scenes</strong></td>
+                    <td>Up to 16 panes + saved Scenes</td>
+                    <td>Tabs / single-pane windows</td>
+                    <td>Dual-pane only (2 panes)</td>
                   </tr>
                   <tr>
-                    <td><strong>Platform scope</strong></td>
-                    <td>macOS 14+ (Apple Silicon &amp; Intel)</td>
-                    <td>Usually single-OS or single-task utility</td>
+                    <td><strong>Pricing</strong></td>
+                    <td>$14.99 one-time</td>
+                    <td>Built-in</td>
+                    <td>$19.95–$29.95+ / renewals</td>
                   </tr>
                 </tbody>
               </table>
             </div>
 
-            <h2 id="workflow">Step-by-step workflow</h2>
-            <ol><li>Open your Downloads folder in PaneStack and launch the Organize preview to inspect the proposed subfolder plan.</li><li>Verify active downloads are skipped and adjust any automated folder rules or batch rename patterns.</li><li>Apply the sort cleanly—and press <code>⌘Z</code> anytime within 20 steps (even days later) to revert if needed.</li></ol>
-
-            <h2 id="limitations">Trade-offs and when another tool fits better</h2>
+            <h2 id="limitations">Trade-offs &amp; safety limits</h2>
             <div class="limits-box">
               <strong>Verified constraints &amp; honest fit</strong>
-              <ul><li>Designed exclusively for macOS 14 Sonoma and newer—Windows and Linux users should use ByteSweep CLI/GUI for cross-platform cleanup.</li><li>Natural-language Apple Intelligence summaries require compatible Apple Silicon hardware and macOS support, though fast Vision OCR and filter search run broadly.</li><li>Not intended as a cloud storage sync daemon; remote mounts connect on demand via SFTP, WebDAV, or S3.</li></ul>
+              <ul>
+                <li><strong>Cross-volume &amp; remote moves:</strong> The 20-step relaunch-proof Undo tracks local filesystem moves cleanly; operations across remote SFTP/S3 servers or permanent deletions depend on remote server permissions.</li>
+                <li><strong>macOS permissions:</strong> Grant Full Disk Access or specific folder access (Downloads, Documents, Desktop) in macOS Privacy &amp; Security when prompted so PaneStack can read and move files smoothly.</li>
+              </ul>
             </div>
 
-            <h2 id="pricing">Availability, trial &amp; pricing</h2>
-            <p>Available now for macOS 14+ (Apple Silicon &amp; Intel). $9.99 once per Mac (transferable) (1-day free trial · 7-day refund · All updates included).</p>
+            <h2 id="pricing">Availability &amp; pricing</h2>
+            <p>PaneStack is available for macOS at <strong>$14.99 one-time</strong> at <a href="https://panestack.app/" target="_blank" rel="noopener noreferrer">panestack.app</a>.</p>
+
+            <h2 id="troubleshooting">Practical rules for keeping <code>~/Downloads</code> clean permanently</h2>
+            <p>A one-time cleanup helps today, but a repeatable weekly routine prevents the 40 GB pileup from returning:</p>
+            <ul>
+              <li><strong>Save a dedicated "Triage" Scene in PaneStack:</strong> Bind one Scene with <code>~/Downloads</code> on the left, <code>~/Documents/Receipts</code> in the top-right pane, and your external archive drive in the bottom-right pane so Friday cleanup takes 60 seconds.</li>
+              <li><strong>Never organize inside an active browser download:</strong> Incomplete browser transfers use temporary extensions such as <code>.crdownload</code>, <code>.download</code>, or <code>.part</code>. PaneStack's Plan Preview lets you spot and exclude them before running batch moves.</li>
+              <li><strong>Separate installers from project assets immediately:</strong> Once an app is dragged into <code>/Applications</code> (or installed via Homebrew), its <code>.dmg</code> or <code>.pkg</code> is dead weight—use PaneStack's Size View to sort by largest files first and reclaim gigabytes in seconds.</li>
+              <li><strong>Verify cross-device transfers over local Wi-Fi:</strong> Instead of AirDrop failures on large multi-gigabyte folders or emailing files to yourself (which leaves copies in <code>~/Downloads</code>), use PaneStack's encrypted local Wi-Fi transfer directly into the destination folder.</li>
+            </ul>
+
+            <h2 id="references">Primary technical references</h2>
+            <ul>
+              <li><a href="https://support.apple.com/guide/mac-help/organize-files-in-folders-mh26885/mac" target="_blank" rel="noopener noreferrer">Apple Support — Organize files in folders on Mac (Finder Stacks vs. actual folder moves)</a></li>
+              <li><a href="https://developer.apple.com/documentation/foundation/filemanager" target="_blank" rel="noopener noreferrer">Apple Developer — Foundation FileManager atomic move &amp; volume semantics</a></li>
+            </ul>
 
             <h2 id="faq">Frequently asked questions</h2>
             <div class="faq-list">
-              <div class="faq-item"><h3>How does PaneStack handle Safe Folder Organize &amp; ⌘Z Undo differently from Manual Downloads sorting &amp; irreversible batch renames?</h3><p>Instead of requiring separate single-purpose utilities or recurring SaaS fees, PaneStack integrates Safe Folder Organize &amp; ⌘Z Undo directly into one workflow. Preview kind- and date-based folder sort plans before a single file moves, skip active browser downloads automatically, and undo up to 20 steps even after relaunch. Pricing stays transparent at $9.99 once per Mac (transferable) (1-day free trial · 7-day refund · All updates included).</p></div><div class="faq-item"><h3>Does PaneStack upload my files or require an account for Safe Folder Organize &amp; ⌘Z Undo?</h3><p>No account is required. Native Apple Vision OCR &amp; search locally; zero cloud AI. All operations stay transparent so you review what changes before committing.</p></div><div class="faq-item"><h3>Which operating systems or browsers support Safe Folder Organize &amp; ⌘Z Undo in PaneStack?</h3><p>Safe Folder Organize &amp; ⌘Z Undo is built for macOS 14+ (Apple Silicon &amp; Intel). Full platform scope for PaneStack covers macOS 14+ (Apple Silicon &amp; Intel), with direct downloads, documentation, and indie builder support at panestack.app.</p></div>
+              <div class="faq-item"><h3>Does PaneStack's Command+Z undo really survive quitting the app?</h3><p>Yes. PaneStack writes an explicit local transaction journal for up to 20 Organize/file operations so you can undo batch moves even after quitting and relaunching.</p></div>
+              <div class="faq-item"><h3>Will Organize overwrite files if two PDFs have the same name?</h3><p>No. The dry-run Plan Preview flags filename collisions before moving anything and lets you choose rename/skip rules rather than silently overwriting.</p></div>
+              <div class="faq-item"><h3>Can I use PaneStack with S3, SFTP, and external drives too?</h3><p>Yes. PaneStack supports SFTP, WebDAV, S3, offline drive cataloging, built-in PDF tools, and local Wi-Fi device transfers in the same multi-pane interface.</p></div>
             </div>
           </div>
 
@@ -298,12 +418,14 @@ twq('config','rhtpd');
         <div class="aside-card">
           <div class="aside-title">On this page</div>
           <ul class="toc-list">
-            <li><a href="#problem">Why this problem returns</a></li>
-            <li><a href="#architecture">How PaneStack solves it</a></li>
-            <li><a href="#comparison">Side-by-side comparison</a></li>
-            <li><a href="#workflow">Step-by-step workflow</a></li>
-            <li><a href="#limitations">Trade-offs &amp; limits</a></li>
-            <li><a href="#pricing">Availability &amp; pricing</a></li>
+            <li><a href="#problem">Why Finder makes Downloads cleanup risky</a></li>
+            <li><a href="#anatomy">What accumulates in ~/Downloads</a></li>
+            <li><a href="#architecture">How PaneStack Organize + 20-step Undo works</a></li>
+            <li><a href="#workflow">Step-by-step Downloads cleanup</a></li>
+            <li><a href="#remotes">Organizing across SFTP, WebDAV & S3 too</a></li>
+            <li><a href="#comparison">PaneStack vs. Finder & ForkLift</a></li>
+            <li><a href="#limitations">Trade-offs & safety limits</a></li>
+            <li><a href="#references">Primary technical references</a></li>
             <li><a href="#faq">Frequently asked questions</a></li>
           </ul>
         </div>

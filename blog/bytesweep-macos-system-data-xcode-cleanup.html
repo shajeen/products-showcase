@@ -99,30 +99,67 @@
       ]
     },
     {
+      "@type": "HowTo",
+      "name": "How to Inspect and Reclaim macOS System Data and Xcode DerivedData Safely",
+      "description": "Break down opaque macOS System Data into named caches, Xcode DerivedData, iOS simulators, Docker layers, and Homebrew tarballs with a 7-day local restore point.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Audit what is actually inside System Data",
+          "text": "Run a read-only scan in ByteSweep Pro or inspect ~/Library/Developer and ~/Library/Caches before deleting any directory."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Separate reproducible build caches from persistent user data",
+          "text": "Group Xcode DerivedData, Simulator runtimes, Homebrew download tarballs, and npm/pnpm stores apart from Docker volumes, SSH keys, and app preferences."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Verify active Xcode and simulator versions",
+          "text": "Keep the iOS/watchOS simulator runtime matching your current Xcode SDK and mark only older, unused runtimes for removal."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Clean with a 7-day same-disk restore point",
+          "text": "Apply the selected cleanup in ByteSweep Pro so removed caches move to a local 7-day restore net instead of permanent rm -rf deletion."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Verify reclaimed APFS space and purgeable snapshots",
+          "text": "Check Disk Utility or df -h after cleanup and confirm Time Machine local snapshots are not holding freed blocks."
+        }
+      ]
+    },
+    {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How does ByteSweep Pro handle macOS System Data & Xcode Cleanup differently from Blind ~/Library/Developer rm -rf commands?",
+          "name": "Is it safe to delete Xcode DerivedData and CoreSimulator caches?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Instead of requiring separate single-purpose utilities or recurring SaaS fees, ByteSweep Pro integrates macOS System Data & Xcode Cleanup directly into one workflow. Break down opaque macOS System Data into named app caches, Xcode DerivedData, old iOS simulators, and Homebrew downloads before clearing a single gigabyte. Pricing stays transparent at $15 once (50% off reg. $29.99 until Dec 31, 2026) (3-day full scan trial · 7-day Undo · 14-day refund)."
+            "text": "Deleting DerivedData is safe because Xcode regenerates compiled intermediates on your next build, though your first build afterward will take longer. Deleting CoreSimulator devices or runtimes removes 6–10 GB runtimes and simulator app logins/test data. ByteSweep Pro separates both and keeps a 7-day local restore point."
           }
         },
         {
           "@type": "Question",
-          "name": "Does ByteSweep Pro upload my files or require an account for macOS System Data & Xcode Cleanup?",
+          "name": "Why did System Data not drop immediately after deleting 30 GB?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No account is required. Local on-device scans; 0 KB file telemetry uploaded. All operations stay transparent so you review what changes before committing."
+            "text": "On APFS volumes, local Time Machine snapshots and OS purgeable allocations can continue referencing deleted blocks until macOS purges them or a Time Machine backup completes. Check tmutil listlocalsnapshots / or inspect the snapshot view inside ByteSweep Pro."
           }
         },
         {
           "@type": "Question",
-          "name": "Which operating systems or browsers support macOS System Data & Xcode Cleanup in ByteSweep Pro?",
+          "name": "Does ByteSweep Pro upload file paths or require an account?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "macOS System Data & Xcode Cleanup is built for macOS 14+ (Apple Silicon & Intel). Full platform scope for ByteSweep Pro covers macOS 14+, Windows 10/11, Linux, iOS 17+, Android 11+, with direct downloads, documentation, and indie builder support at bytesweep.app."
+            "text": "No account is required and 0 KB of file telemetry is uploaded. All scans, hashes, and 7-day restore manifests stay on your local disk."
           }
         }
       ]
@@ -171,7 +208,7 @@ twq('config','rhtpd');
             <p class="lead">Break down opaque macOS System Data into named app caches, Xcode DerivedData, old iOS simulators, and Homebrew downloads before clearing a single gigabyte.</p>
             <div class="byline-bar">
               <span class="cat-pill">macOS Storage · Guide 34 of 34</span>
-              <span class="plat-tag">macOS 14+ (Apple Silicon &amp; Intel) · 4 min read</span>
+              <span class="plat-tag">macOS 14+ (Apple Silicon &amp; Intel) · 9 min read</span>
               <span>By <strong>Shajeen Ahamed</strong> · <a href="../index.html#team">ThreeDock Indie</a></span>
               <span>Published <time datetime="2026-12-08">Dec 8, 2026</time> · Updated <time datetime="2026-12-21">Dec 21, 2026</time></span>
             </div>
@@ -202,64 +239,161 @@ twq('config','rhtpd');
           </div>
 
           <div class="article-body">
-            <h2 id="problem">Why this problem keeps coming back</h2>
-            <p>macOS System Settings lumps dozens of gigabytes into an opaque "System Data" bar without telling you which app or SDK created it. Deleting folders inside <code>~/Library</code> manually risks breaking active toolchains or removing app preferences.</p>
+<h2 id="problem">Why macOS System Data keeps growing silently</h2>
+            <p>Open <strong>System Settings → General → Storage</strong> on almost any Mac used for software development, design, or video editing and you will see a gray bar labeled <strong>System Data</strong> consuming anywhere from 40 GB to 250 GB. Unlike Applications or Documents, macOS groups dozens of unrelated subsystems—Xcode build artifacts, iOS Simulator disk images, Docker virtual disks, Homebrew tarballs, browser service worker caches, and APFS local snapshots—into one opaque bucket without listing which app owns each gigabyte.</p>
+            <p>Because System Settings does not show a per-folder breakdown inside <code>~/Library</code>, developers often fall back to aggressive terminal commands like <code>rm -rf ~/Library/Developer/Xcode/DerivedData</code> or third-party cleaners that wipe everything labeled "cache." That solves the disk-full alert for a week, but it also forces full clean rebuilds, wipes active simulator logins, or—worse—deletes local database volumes or app state that cannot be reconstructed.</p>
 
-            <h2 id="architecture">How ByteSweep Pro handles macOS System Data &amp; Xcode Cleanup</h2>
-            <p>ByteSweep Pro maps every gigabyte inside System Data by parent application—isolating Xcode DerivedData, obsolete watchOS/iOS simulators, Homebrew/npm tarballs, and OS update leftovers into plain-English groups backed by 7-day same-disk restore points.</p>
-            <p>Under the hood, ByteSweep Pro avoids blind auto-deletion by indexing filesystem allocations into three explicit review tiers: Safe to clear (reproducible OS, Xcode, Docker BuildKit, Homebrew, and npm caches), Review first (downloads, phone backups, and content-hashed duplicates), and Keep (photos, apps, and documents). Deleted items on macOS, Windows, and Linux move to a same-disk restore point for 7 days unless an OS action explicitly warns otherwise. A free standalone CLI (<code>bsweep</code>) is included for terminal and SSH workflows.</p>
+            <figure class="article-figure">
+              <img src="../assets/bytesweep.webp" alt="ByteSweep Pro storage treemap and developer cleanup interface on macOS" width="1200" height="720" loading="lazy">
+              <figcaption>ByteSweep Pro breaks opaque macOS System Data into named app caches, Xcode DerivedData, simulator runtimes, and package stores with a 7-day same-disk restore net.</figcaption>
+            </figure>
 
-            <h2 id="comparison">ByteSweep Pro vs. Blind ~/Library/Developer rm -rf commands</h2>
-            <p>Comparing ByteSweep Pro against Blind ~/Library/Developer rm -rf commands clarifies where an integrated indie tool saves setup time and subscription cost.</p>
+            <h2 id="anatomy">Where the gigabytes actually hide on a developer Mac</h2>
+            <p>Before deleting anything, it helps to understand which directories under <code>~/Library</code> and <code>/Library</code> are genuinely reproducible build outputs versus state you should inspect first. In typical macOS developer setups, five locations account for the majority of System Data growth:</p>
+            <div class="table-wrap">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Location on Disk</th>
+                    <th>What Lives Here</th>
+                    <th>Reproducible?</th>
+                    <th>Risk if Blindly Deleted</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><code>~/Library/Developer/Xcode/DerivedData</code></td>
+                    <td>Compiled intermediates, Swift module caches, index databases</td>
+                    <td>Yes (rebuilt on next build)</td>
+                    <td>Forces slow full-project recompile; loses index until re-indexed</td>
+                  </tr>
+                  <tr>
+                    <td><code>~/Library/Developer/CoreSimulator</code></td>
+                    <td>iOS, iPadOS, watchOS, and visionOS simulator device states &amp; runtimes</td>
+                    <td>Partially (runtimes re-downloadable, 6–10 GB each)</td>
+                    <td>Wipes simulator keychain, logged-in test accounts, and local SQLite data</td>
+                  </tr>
+                  <tr>
+                    <td><code>~/Library/Developer/Xcode/Archives</code></td>
+                    <td>Signed <code>.xcarchive</code> builds and dSYM symbol files</td>
+                    <td>No (unless tagged &amp; stored in CI)</td>
+                    <td>Loses symbolication for production crash reports of older releases</td>
+                  </tr>
+                  <tr>
+                    <td><code>~/Library/Caches/Homebrew</code></td>
+                    <td>Downloaded <code>.bottle.tar.gz</code> and cask installers</td>
+                    <td>Yes</td>
+                    <td>Low risk; only slows offline reinstalls of pinned formulae</td>
+                  </tr>
+                  <tr>
+                    <td><code>~/Library/Containers/com.docker.docker</code></td>
+                    <td>Docker Desktop raw VM disk image (<code>Docker.raw</code>)</td>
+                    <td>Images yes; volumes NO</td>
+                    <td>Deleting the VM file destroys unbacked local Postgres/Redis volumes</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>A second hidden factor on Apple File System (APFS) volumes is <strong>purgeable space and local Time Machine snapshots</strong>. According to <a href="https://support.apple.com/en-us/102624" target="_blank" rel="noopener noreferrer">Apple's APFS storage documentation</a>, macOS marks certain cached files and snapshots as purgeable only when the OS decides free space is critically low, which is why Finder and <code>df -h</code> often disagree on available gigabytes immediately after deleting large folders.</p>
+
+            <h2 id="architecture">How ByteSweep Pro classifies System Data before touching a byte</h2>
+            <p>ByteSweep Pro (v3.3.0 on macOS 14+ Sonoma and newer; legacy v1.2.3 on macOS 11–13) runs a read-only local scan first—zero files are uploaded and no account login is required. Instead of a generic "Junk" checkbox, every discovered directory is attributed to its parent application or SDK and placed into one of three explicit review tiers:</p>
+            <ul>
+              <li><strong>Safe to Clear (Reproducible):</strong> Expired Xcode <code>DerivedData</code> for inactive branches, stale Homebrew bottle archives, npm/pnpm/Yarn HTTP caches, Gradle/Cargo target caches, and orphaned crash logs.</li>
+              <li><strong>Review First (High Impact, Needs Confirmation):</strong> Old iOS Simulator runtimes, <code>Archives</code> older than your current release, iOS device backups in <code>~/Library/Application Support/MobileSync</code>, and content-hashed duplicate installers.</li>
+              <li><strong>Keep (Protected by Default):</strong> Active Docker named volumes, SSH/GPG keys, keychain databases, photo libraries, and user documents.</li>
+            </ul>
+            <p>Crucially, deletions on macOS, Windows, and Linux move to a <strong>7-day same-disk restore point</strong> inside ByteSweep Pro rather than bypassing recovery. If an older simulator image or build cache turns out to be needed for an urgent hotfix, you restore it locally in one click without re-downloading gigabytes over cellular or slow Wi-Fi.</p>
+
+            <h2 id="workflow">Step-by-step workflow: Safe macOS System Data &amp; Xcode cleanup</h2>
+            <ol>
+              <li><strong>Run a read-only baseline scan:</strong> Launch ByteSweep Pro (or use the 3-day full scan trial) and let it map your boot APFS volume. Inspect the <strong>System Data &amp; Developer</strong> breakdown to see exact byte totals per folder rather than Apple's aggregated gray bar.</li>
+              <li><strong>Separate Xcode DerivedData from Archives:</strong> Expand the Xcode group. Tick <code>DerivedData</code> folders whose modified date is older than 14 days, while leaving <code>Archives</code> unchecked unless those release dSYMs are already archived in App Store Connect or your CI artifact store.</li>
+              <li><strong>Prune unused Simulator runtimes carefully:</strong> Check which iOS/watchOS runtimes your current project targets in <a href="https://developer.apple.com/documentation/xcode" target="_blank" rel="noopener noreferrer">Xcode</a>. Clear only superseded runtimes (for example, iOS 16/17 images when targeting iOS 18+) so you do not trigger a multi-gigabyte download on your next test run.</li>
+              <li><strong>Clear package manager &amp; container build caches:</strong> Select Homebrew tarballs, npm/pnpm stores, and Docker BuildKit cache layers while keeping Docker named database volumes protected.</li>
+              <li><strong>Confirm with 7-day Restore active:</strong> Execute the cleanup. ByteSweep Pro records a manifest and holds moved items in its 7-day local restore net. Any OS-level action that must bypass the restore net is explicitly flagged before you confirm.</li>
+            </ol>
+
+            <h2 id="cli">Terminal &amp; CLI verification commands</h2>
+            <p>If you prefer inspecting disk usage from a shell or verifying reclaimed space over SSH on a Mac build runner, combine Apple's native tools with ByteSweep's bundled <code>bsweep</code> CLI:</p>
+<pre><code># 1. Inspect top-level Xcode &amp; Simulator footprint without modifying anything
+du -sh ~/Library/Developer/Xcode/DerivedData        ~/Library/Developer/Xcode/Archives        ~/Library/Developer/CoreSimulator/Caches 2&gt;/dev/null
+
+# 2. List unavailable (orphaned) simulators via Apple's simctl
+xcrun simctl list devices unavailable
+
+# 3. Check local APFS Time Machine snapshots holding onto deleted blocks
+tmutil listlocalsnapshots /
+
+# 4. Run a read-only ByteSweep CLI audit (included with ByteSweep Pro)
+bsweep scan --developer --dry-run</code></pre>
+            <p>Running <code>tmutil listlocalsnapshots /</code> is especially useful when you delete 30 GB of caches and Finder's free-space counter barely moves: APFS snapshots retain references to recently deleted blocks until Time Machine completes a backup or the snapshot ages out.</p>
+
+            <h2 id="comparison">ByteSweep Pro vs. manual <code>rm -rf</code> and subscription cleaners</h2>
             <div class="table-wrap">
               <table class="compare-table">
                 <thead>
                   <tr>
                     <th>Criteria</th>
                     <th>ByteSweep Pro</th>
-                    <th>Blind ~/Library/Developer rm -rf commands</th>
+                    <th>Manual <code>~/Library/Developer rm -rf</code></th>
+                    <th>Subscription Mac Cleaners</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td><strong>Data &amp; privacy</strong></td>
-                    <td>100% local scan; zero file uploads or account login</td>
-                    <td>Often cloud-account gated, ad-supported, or lacks restore net</td>
+                    <td><strong>Attribution</strong></td>
+                    <td>Maps System Data to exact app/SDK owners</td>
+                    <td>Requires manual <code>du -sh</code> per path</td>
+                    <td>Generic "System Junk" buckets</td>
                   </tr>
                   <tr>
-                    <td><strong>Safety &amp; reversibility</strong></td>
-                    <td>7-day same-disk restore points on Mac, Windows &amp; Linux</td>
-                    <td>Permanent deletion or manual OS Trash only</td>
+                    <td><strong>Reversibility</strong></td>
+                    <td>7-day same-disk restore points</td>
+                    <td>Permanent (irreversible immediately)</td>
+                    <td>Usually permanent or OS Trash only</td>
                   </tr>
                   <tr>
-                    <td><strong>Pricing model</strong></td>
-                    <td>$15 once (reg. $29.99); free CLI &amp; 3-day scan trial</td>
-                    <td>$25–$89/yr subscriptions or single-purpose paid utilities</td>
+                    <td><strong>Docker &amp; Volume safety</strong></td>
+                    <td>Separates BuildKit cache from named volumes</td>
+                    <td>Easy to wipe active DB volumes by mistake</td>
+                    <td>Often unaware of dev container boundaries</td>
                   </tr>
                   <tr>
-                    <td><strong>Platform scope</strong></td>
-                    <td>macOS 14+ (Apple Silicon &amp; Intel)</td>
-                    <td>Usually single-OS or single-task utility</td>
+                    <td><strong>Pricing &amp; Privacy</strong></td>
+                    <td>$15 once (reg. $29.99); 0 KB telemetry uploaded</td>
+                    <td>Free, high human-error cost</td>
+                    <td>$30–$90/yr recurring subscription</td>
                   </tr>
                 </tbody>
               </table>
             </div>
 
-            <h2 id="workflow">Step-by-step workflow</h2>
-            <ol><li>Open ByteSweep Pro on macOS 14+ (or legacy v1.2.3 on macOS 11–13) and run a free read-only disk scan.</li><li>Expand the System Data &amp; Developer breakdown to see exact sizes for Xcode DerivedData, simulators, and Homebrew caches.</li><li>Tick only the safe reproducible caches you want cleared and keep a 7-day local restore point automatically.</li></ol>
-
-            <h2 id="limitations">Trade-offs and when another tool fits better</h2>
+            <h2 id="limitations">Trade-offs &amp; when another approach fits better</h2>
             <div class="limits-box">
               <strong>Verified constraints &amp; honest fit</strong>
-              <ul><li>ByteSweep Pro v3.3.0 targets macOS 14 Sonoma or newer (separate v1.2.3 legacy builds exist for macOS 11–13).</li><li>Mac App Store users buying the sandboxed edition (ByteSweep for Mac) do not get kernel/sensor features like fan control or deep recovery—choose the direct notarized build for full depth.</li><li>System-level cleanup operations that bypass trash cannot use the 7-day restore net and are labeled explicitly before you confirm.</li></ul>
+              <ul>
+                <li><strong>OS requirement:</strong> ByteSweep Pro v3.3.0 targets macOS 14 Sonoma or newer (separate v1.2.3 builds support macOS 11–13).</li>
+                <li><strong>Mac App Store vs. direct build:</strong> The sandboxed Mac App Store edition (ByteSweep for Mac) cannot access kernel/sensor features like fan control or deep system paths—use the direct notarized build from <code>bytesweep.app</code> for full developer cleanup depth.</li>
+                <li><strong>Time Machine snapshots:</strong> ByteSweep Pro labels OS-managed snapshots clearly; if your Mac has not connected to its Time Machine drive for weeks, macOS itself may hold blocks until a backup finishes or you thin snapshots via <code>tmutil</code>.</li>
+              </ul>
             </div>
 
             <h2 id="pricing">Availability, trial &amp; pricing</h2>
-            <p>Available now for macOS 14+ (Apple Silicon &amp; Intel). $15 once (50% off reg. $29.99 until Dec 31, 2026) (3-day full scan trial · 7-day Undo · 14-day refund).</p>
+            <p>ByteSweep Pro is available now for macOS 14+ (Apple Silicon &amp; Intel), Windows 10/11, Linux, iOS 17+, and Android 11+. Licensing is <strong>$15 once</strong> (50% off reg. $29.99 until Dec 31, 2026) with a 3-day full scan trial, 7-day Undo restore net, and 14-day refund guarantee.</p>
+
+            <h2 id="references">Primary technical references</h2>
+            <ul>
+              <li><a href="https://support.apple.com/en-us/102624" target="_blank" rel="noopener noreferrer">Apple Support — Free up storage space on Mac &amp; how APFS purgeable space works</a></li>
+              <li><a href="https://developer.apple.com/documentation/xcode" target="_blank" rel="noopener noreferrer">Apple Developer — Xcode documentation &amp; Simulator runtime management</a></li>
+              <li><a href="https://docs.brew.sh/Manpage#cleanup-options-formulacask-" target="_blank" rel="noopener noreferrer">Homebrew Documentation — <code>brew cleanup</code> cache and bottle retention behavior</a></li>
+            </ul>
 
             <h2 id="faq">Frequently asked questions</h2>
             <div class="faq-list">
-              <div class="faq-item"><h3>How does ByteSweep Pro handle macOS System Data &amp; Xcode Cleanup differently from Blind ~/Library/Developer rm -rf commands?</h3><p>Instead of requiring separate single-purpose utilities or recurring SaaS fees, ByteSweep Pro integrates macOS System Data &amp; Xcode Cleanup directly into one workflow. Break down opaque macOS System Data into named app caches, Xcode DerivedData, old iOS simulators, and Homebrew downloads before clearing a single gigabyte. Pricing stays transparent at $15 once (50% off reg. $29.99 until Dec 31, 2026) (3-day full scan trial · 7-day Undo · 14-day refund).</p></div><div class="faq-item"><h3>Does ByteSweep Pro upload my files or require an account for macOS System Data &amp; Xcode Cleanup?</h3><p>No account is required. Local on-device scans; 0 KB file telemetry uploaded. All operations stay transparent so you review what changes before committing.</p></div><div class="faq-item"><h3>Which operating systems or browsers support macOS System Data &amp; Xcode Cleanup in ByteSweep Pro?</h3><p>macOS System Data &amp; Xcode Cleanup is built for macOS 14+ (Apple Silicon &amp; Intel). Full platform scope for ByteSweep Pro covers macOS 14+, Windows 10/11, Linux, iOS 17+, Android 11+, with direct downloads, documentation, and indie builder support at bytesweep.app.</p></div>
+              <div class="faq-item"><h3>Is it safe to delete Xcode DerivedData and CoreSimulator caches?</h3><p>Deleting <code>DerivedData</code> is safe because Xcode regenerates compiled intermediates on your next build, though your first build afterward will take longer. Deleting <code>CoreSimulator</code> devices or runtimes is different: removing runtimes forces a 6–10 GB re-download if an older project still needs them, and removing device folders wipes simulator app logins and test databases. ByteSweep Pro separates both and keeps a 7-day local restore point.</p></div>
+              <div class="faq-item"><h3>Why did System Data not drop immediately after deleting 30 GB?</h3><p>On APFS volumes, local Time Machine snapshots and OS purgeable allocations can continue referencing deleted blocks until macOS purges them or a Time Machine backup completes. Check <code>tmutil listlocalsnapshots /</code> or inspect the snapshot view inside ByteSweep Pro.</p></div>
+              <div class="faq-item"><h3>Does ByteSweep Pro upload file paths or require an account?</h3><p>No account is required and 0 KB of file telemetry is uploaded. All scans, hashes, and 7-day restore manifests stay on your local disk.</p></div>
             </div>
           </div>
 
@@ -298,12 +432,14 @@ twq('config','rhtpd');
         <div class="aside-card">
           <div class="aside-title">On this page</div>
           <ul class="toc-list">
-            <li><a href="#problem">Why this problem returns</a></li>
-            <li><a href="#architecture">How ByteSweep Pro solves it</a></li>
-            <li><a href="#comparison">Side-by-side comparison</a></li>
-            <li><a href="#workflow">Step-by-step workflow</a></li>
-            <li><a href="#limitations">Trade-offs &amp; limits</a></li>
-            <li><a href="#pricing">Availability &amp; pricing</a></li>
+            <li><a href="#problem">Why System Data grows silently</a></li>
+            <li><a href="#anatomy">Where the gigabytes actually hide</a></li>
+            <li><a href="#architecture">How ByteSweep Pro classifies caches</a></li>
+            <li><a href="#workflow">Step-by-step safe cleanup</a></li>
+            <li><a href="#cli">Terminal & CLI verification</a></li>
+            <li><a href="#comparison">ByteSweep Pro vs. manual rm -rf</a></li>
+            <li><a href="#limitations">Trade-offs & safety limits</a></li>
+            <li><a href="#references">Primary technical references</a></li>
             <li><a href="#faq">Frequently asked questions</a></li>
           </ul>
         </div>

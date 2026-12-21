@@ -99,30 +99,67 @@
       ]
     },
     {
+      "@type": "HowTo",
+      "name": "How to Make a WordPress Site AI-Readable With llms.txt and Dualmark Markdown",
+      "description": "Configure Toggleworks on WordPress to serve clean Dualmark Markdown alongside HTML, publish llms.txt, and validate AI crawler access without installing bloated plugin stacks.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Enable the Dualmark AEO & llms.txt module in Toggleworks",
+          "text": "Flip the AI/AEO switch inside Toggleworks's modular switchboard without adding separate third-party SEO or markdown plugins."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Configure your llms.txt site summary and priority URLs",
+          "text": "Expose your canonical product specs, pricing, and key documentation pages in a clean Markdown index at /llms.txt."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Test clean Markdown responses for AI agents",
+          "text": "Request a post or page with Accept: text/markdown (or the Dualmark endpoint) to confirm navigation chrome and cookie banners are stripped."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Verify robots.txt allows search & AI retrieval bots",
+          "text": "Confirm OAI-SearchBot, PerplexityBot, ClaudeBot, Googlebot, and Bingbot are not accidentally blocked by security or firewall rules."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Pair Dualmark with Toggleworks HTML caching & Schema",
+          "text": "Keep full-page HTML caching, WebP conversion, and JSON-LD schema active in the same zero-bloat plugin."
+        }
+      ]
+    },
+    {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How does Toggleworks handle Auto Markdown Mirrors, llms.txt & BYOK AI Agent differently from Manual llms.txt generators & unguarded AI crawler HTML scrapes?",
+          "name": "Does Dualmark Markdown hurt my Google SEO or look like cloaking?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Instead of requiring separate single-purpose utilities or recurring SaaS fees, Toggleworks integrates Auto Markdown Mirrors, llms.txt & BYOK AI Agent directly into one workflow. Automatically serve clean `.md` Markdown versions to AI crawlers, generate `llms.txt` & Markdown sitemaps, control AI training bots, and run BYOK agents. Pricing stays transparent at From $26/yr or $69 once (Solo) · Staging free (14-day refund · Every 188-module plan includes all features)."
+            "text": "No. Dualmark renders the same visible article content without theme chrome when requested in Markdown, while standard search crawlers like Googlebot receive your normal cached semantic HTML."
           }
         },
         {
           "@type": "Question",
-          "name": "Does Toggleworks upload my files or require an account for Auto Markdown Mirrors, llms.txt & BYOK AI Agent?",
+          "name": "Do I still need Yoast/RankMath, WP Rocket, and Wordfence alongside Toggleworks?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No account is required. Self-hosted inside your WP install; BYOK AI spend caps. All operations stay transparent so you review what changes before committing."
+            "text": "No—Toggleworks includes SEO metadata/sitemaps, full-page HTML caching, WebP conversion, SMTP, off-site S3 backups, and passkey 2FA/firewall rules in one modular plugin."
           }
         },
         {
           "@type": "Question",
-          "name": "Which operating systems or browsers support Auto Markdown Mirrors, llms.txt & BYOK AI Agent in Toggleworks?",
+          "name": "Will adding llms.txt alone make ChatGPT recommend my product?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Auto Markdown Mirrors, llms.txt & BYOK AI Agent is built for WordPress. Full platform scope for Toggleworks covers WordPress (Any Theme · Staging & Local Free), with direct downloads, documentation, and indie builder support at togglework.app."
+            "text": "llms.txt improves retrieval accuracy and citations when an engine reads your site, but broad category recommendations also depend on off-site reviews, community discussions, and Bing/Google indexation."
           }
         }
       ]
@@ -171,7 +208,7 @@ twq('config','rhtpd');
             <p class="lead">Automatically serve clean `.md` Markdown versions to AI crawlers, generate `llms.txt` &amp; Markdown sitemaps, control AI training bots, and run BYOK agents.</p>
             <div class="byline-bar">
               <span class="cat-pill">Toggleworks · AI &amp; Dualmark AEO (22 Parts) · Guide 5 of 7</span>
-              <span class="plat-tag">WordPress · 4 min read</span>
+              <span class="plat-tag">WordPress · 8 min read</span>
               <span>By <strong>Shajeen Ahamed</strong> · <a href="../index.html#team">ThreeDock Indie</a></span>
               <span>Published <time datetime="2026-12-08">Dec 8, 2026</time> · Updated <time datetime="2026-12-21">Dec 21, 2026</time></span>
             </div>
@@ -202,68 +239,141 @@ twq('config','rhtpd');
           </div>
 
           <div class="article-body">
-            <h2 id="problem">Why this problem keeps coming back</h2>
-            <p>Most WordPress themes bury core product pricing and docs inside div-heavy HTML and scripts, wasting LLM tokens and causing AI answers to misread your pages.</p>
+<h2 id="problem">Why standard WordPress HTML wastes AI retrieval context</h2>
+            <p>A typical WordPress post with a page builder, mega-menu, cookie banner, sidebar widgets, and WooCommerce scripts ships 150 KB to 400 KB of HTML markup for just 1,200 words of actual article content. When an LLM retrieval agent (ChatGPT Search, Claude, Perplexity, or an MCP fetch tool) fetches that page, its parser has to strip thousands of nested <code>&lt;div&gt;</code> tags before reading your core answer—burning token budget and frequently truncating tables, pricing, or FAQs.</p>
+            <p>Meanwhile, installing five separate WordPress plugins to solve SEO, Markdown endpoints, caching, SMTP, and security introduces database bloat, conflicting hook priorities, and $300+/year in overlapping licenses.</p>
 
-            <h2 id="architecture">How Toggleworks handles Auto Markdown Mirrors, llms.txt &amp; BYOK AI Agent</h2>
-            <p>Toggleworks’ 22 AI parts bring full Dualmark AEO spec support (14/14 checks) natively to WordPress: every post and page automatically exposes clean Markdown (served cleanly to AI bots or at <code>.md</code>), generates <code>llms.txt</code> and Markdown sitemaps, configures per-bot AI crawler &amp; training policies in <code>robots.txt</code>, and supports BYOK Anthropic, OpenAI, or Google agents capped by monthly budget and explicit approval.</p>
-            <p>Toggleworks consolidates 188 WordPress capabilities (540+ switches, 1,150+ settings) across 13 functional areas into a single modular codebase. Crucially, disabled modules register zero PHP hooks, load zero frontend CSS/JS, and add no database queries—avoiding the plugin conflict chains of 15+ separate add-ons. Its AI suite implements 14/14 Dualmark AEO checks (automatic <code>.md</code> article mirrors, <code>llms.txt</code>, and granular crawler policies) alongside BYOK AI tools.</p>
+            <figure class="article-figure">
+              <img src="../assets/toggleworks.svg" alt="Toggleworks modular WordPress switchboard showing Dualmark AEO, caching, security, and WooCommerce modules" width="1200" height="630" loading="lazy">
+              <figcaption>Toggleworks consolidates Dualmark AEO Markdown, llms.txt, page caching, SEO, security, and S3 backups into one modular WordPress switchboard.</figcaption>
+            </figure>
 
-            <h2 id="comparison">Toggleworks vs. Manual llms.txt generators &amp; unguarded AI crawler HTML scrapes</h2>
-            <p>Comparing Toggleworks against Manual llms.txt generators &amp; unguarded AI crawler HTML scrapes clarifies where an integrated indie tool saves setup time and subscription cost.</p>
+            <h2 id="anatomy">What search engines and AI engines actually parse</h2>
+            <p>Both traditional search engines and AI answer engines rely on clean crawlability and extractable structure, though they consume slightly different signals:</p>
+            <div class="table-wrap">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>System</th>
+                    <th>Primary Index</th>
+                    <th>What Helps Extraction Most</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Google Search &amp; AI Overviews</strong></td>
+                    <td>Google Index</td>
+                    <td>Clean semantic HTML, fast Core Web Vitals, original information, valid JSON-LD (<a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener noreferrer">Google AI Optimization Guide</a>)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>ChatGPT Search &amp; Copilot</strong></td>
+                    <td>Bing-backed Index + Live Fetch</td>
+                    <td>Bing Webmaster indexation, clean comparison tables, FAQ blocks, non-JS text</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Claude &amp; Perplexity</strong></td>
+                    <td>Brave / Perplexity + Live Fetch</td>
+                    <td><a href="https://llmstxt.org/" target="_blank" rel="noopener noreferrer"><code>/llms.txt</code></a>, clean Markdown representations, direct-answer summaries</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h2 id="architecture">How Toggleworks Dualmark AEO + <code>llms.txt</code> works</h2>
+            <p>Toggleworks is built on a <strong>zero-bloat modular switchboard</strong>: disabled modules load zero PHP files and register zero hooks on your frontend. When you flip on its AI &amp; AEO module:</p>
+            <ul>
+              <li><strong>Dualmark Content Negotiation:</strong> Human visitors and standard browsers receive fast, cached HTML, while AI agents and Markdown-capable fetchers can retrieve clean, token-efficient Markdown stripped of navbars, footers, and ads.</li>
+              <li><strong>Managed <code>/llms.txt</code> Endpoint:</strong> Publishes a structured Markdown index of your site's core products, pricing, and flagship docs without requiring SSH access or manual static-file uploads.</li>
+              <li><strong>All-in-One Performance &amp; Security Stack:</strong> In the same $49/yr plugin, you can enable full-page HTML caching (5–20x faster TTFB), automatic WebP image conversion, XML sitemaps, transactional SMTP, redirects, off-site S3 backups, and passkey 2FA/firewall rules—without breaking AI crawlers.</li>
+            </ul>
+
+            <h2 id="workflow">Step-by-step WordPress AEO &amp; Markdown setup</h2>
+            <ol>
+              <li><strong>Activate only the modules you need in Toggleworks:</strong> Open the Toggleworks switchboard in <code>wp-admin</code> and enable <strong>SEO &amp; Sitemaps</strong>, <strong>Dualmark AEO / llms.txt</strong>, and <strong>Page Cache</strong>.</li>
+              <li><strong>Curate your <code>/llms.txt</code> index:</strong> Add a concise 2-sentence description of what your business does, your pricing model, and links to your 5–10 highest-value pillar pages rather than dumping every tag archive.</li>
+              <li><strong>Structure flagship posts for extractability:</strong> Place a 40–60 word direct-answer summary near the top of key posts, use real HTML <code>&lt;table&gt;</code> elements for comparisons, and include honest FAQ answers.</li>
+              <li><strong>Audit your firewall &amp; <code>robots.txt</code> rules:</strong> Make sure your WordPress firewall is not accidentally rate-limiting or blocking <code>OAI-SearchBot</code>, <code>PerplexityBot</code>, <code>ClaudeBot</code>, <code>Googlebot</code>, or <code>Bingbot</code>.</li>
+              <li><strong>Verify HTML cache + Dualmark output via terminal:</strong> Test both standard browser HTML and Markdown retrieval from the command line.</li>
+            </ol>
+
+            <h2 id="verify">How to verify your WordPress AEO output with <code>curl</code></h2>
+<pre><code># 1. Confirm /llms.txt returns HTTP 200 and clean text/plain or text/markdown
+curl -sI https://yourdomain.com/llms.txt
+
+# 2. Check that your robots.txt allows Google, Bing, OpenAI, Claude &amp; Perplexity bots
+curl -s https://yourdomain.com/robots.txt
+
+# 3. Verify Dualmark Markdown negotiation returns clean content without theme chrome
+curl -s -H "Accept: text/markdown" https://yourdomain.com/your-flagship-guide/ | head -n 30</code></pre>
+
+            <h2 id="comparison">Toggleworks vs. a 10-plugin WordPress stack</h2>
             <div class="table-wrap">
               <table class="compare-table">
                 <thead>
                   <tr>
                     <th>Criteria</th>
                     <th>Toggleworks</th>
-                    <th>Manual llms.txt generators &amp; unguarded AI crawler HTML scrapes</th>
+                    <th>Separate SEO + Cache + AEO + Security Plugins</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td><strong>Data &amp; privacy</strong></td>
-                    <td>Runs 100% on your own WordPress host; zero third-party SaaS lock-in</td>
-                    <td>10–15 separate third-party plugins with overlapping tracking/upsells</td>
+                    <td><strong>Dualmark Markdown &amp; <code>llms.txt</code></strong></td>
+                    <td>Native toggle inside core plugin</td>
+                    <td>Requires extra custom plugins or manual files</td>
                   </tr>
                   <tr>
-                    <td><strong>Safety &amp; reversibility</strong></td>
-                    <td>Per-module switches + off-site S3/Dropbox/FTP database backups</td>
-                    <td>Separate backup plugins + fragile cross-plugin conflicts</td>
+                    <td><strong>Frontend bloat</strong></td>
+                    <td>Disabled modules load 0 bytes/hooks</td>
+                    <td>Multiple plugin assets, admin banners &amp; DB tables</td>
                   </tr>
                   <tr>
-                    <td><strong>Pricing model</strong></td>
-                    <td>$26/yr or $69 lifetime (1 site); unlimited staging/local installs free</td>
-                    <td>$300–$900+/yr across separate cache, security, SEO, and WooCommerce plugins</td>
+                    <td><strong>Included stack</strong></td>
+                    <td>Page cache, WebP, SEO, SMTP, S3 backups, 2FA firewall, WooCommerce BOGO/tiered pricing</td>
+                    <td>5–12 separate vendors &amp; renewal cycles</td>
                   </tr>
                   <tr>
-                    <td><strong>Platform scope</strong></td>
-                    <td>WordPress</td>
-                    <td>Usually single-OS or single-task utility</td>
+                    <td><strong>Pricing</strong></td>
+                    <td>$49/yr</td>
+                    <td>$250–$600+/yr combined</td>
                   </tr>
                 </tbody>
               </table>
             </div>
 
-            <h2 id="workflow">Step-by-step workflow</h2>
-            <ol>
-          <li>Toggle on Markdown for AI Agents, <code>llms.txt</code>, and AI Crawler Rules inside Toggleworks › AI.</li>
-          <li>Configure robots policy rules choosing which answer engines index pages vs train on content.</li>
-          <li>Connect your own Anthropic, OpenAI, or Google key optionally with hard monthly limits and step-by-step approval.</li>
-        </ol>
-
-            <h2 id="limitations">Trade-offs and when another tool fits better</h2>
+            <h2 id="limitations">Trade-offs &amp; Google vs. LLM crawler rules</h2>
             <div class="limits-box">
               <strong>Verified constraints &amp; honest fit</strong>
-              <ul><li>Built strictly for self-hosted WordPress sites (not WordPress.com free plans without plugin upload support, Shopify, or static sites).</li><li>WooCommerce (35 parts) and Bricks Builder (7 parts) sections stay hidden automatically unless those plugins are active.</li><li>AI content/agent tools require your own API key (Anthropic, OpenAI, or Google) so you pay provider rates directly with built-in spend caps.</li></ul>
+              <ul>
+                <li><strong>Do not serve different facts to AI vs. humans:</strong> <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener noreferrer">Google's AI features guide</a> explicitly warns against cloaking or generating separate AI-only pages. Dualmark formats the <em>exact same article truth</em> cleanly as Markdown—it never invents AI-only copy.</li>
+                <li><strong>Indexation still matters:</strong> <code>llms.txt</code> and Markdown endpoints help when an AI fetches your URL, but you must still submit your XML sitemap to Google Search Console and Bing Webmaster Tools so your pages enter the retrieval indexes.</li>
+              </ul>
             </div>
 
-            <h2 id="pricing">Availability, trial &amp; pricing</h2>
-            <p>Includes Agent Readiness diagnostics directly inside wp-admin. (From $26/yr or $69 lifetime · All 188 parts · Staging free).</p>
+            <h2 id="pricing">Availability &amp; pricing</h2>
+            <p>Toggleworks is available for WordPress and WooCommerce at <strong>$49/yr</strong> via <a href="https://toggleworks.app/" target="_blank" rel="noopener noreferrer">toggleworks.app</a>.</p>
+
+            <h2 id="checklist">WordPress AEO &amp; crawler readiness checklist</h2>
+            <p>Before announcing or submitting your updated WordPress site to Google Search Console and Bing Webmaster Tools, verify these five technical items:</p>
+            <ul>
+              <li><strong>XML Sitemap &amp; <code>llms.txt</code> parity:</strong> Ensure every flagship product page and how-to guide listed in <code>/llms.txt</code> is also present in your XML sitemap with a valid <code>200 OK</code> canonical URL (no 301 redirect chains or <code>noindex</code> tags).</li>
+              <li><strong>Cloudflare / WAF bot allowlisting:</strong> Many WordPress sites sit behind Cloudflare Bot Fight Mode, which can challenge <code>OAI-SearchBot</code>, <code>PerplexityBot</code>, or <code>ClaudeBot</code> even when <code>robots.txt</code> allows them. Test with <code>curl -A "OAI-SearchBot/1.0"</code> to confirm your edge firewall returns <code>200 OK</code>.</li>
+              <li><strong>Semantic HTML headings &amp; real tables:</strong> Avoid rendering comparison matrices as PNG screenshots or CSS-only <code>&lt;div&gt;</code> grids. Real <code>&lt;table&gt;</code> tags convert cleanly into Markdown tables under Dualmark AEO.</li>
+              <li><strong>Zero conflicting cache/SEO plugins:</strong> Deactivate legacy caching or SEO plugins before enabling Toggleworks's Page Cache and SEO modules so two plugins do not output duplicate JSON-LD graphs or conflicting cache headers.</li>
+              <li><strong>Monitor Bing &amp; Google Search Console after deploy:</strong> ChatGPT Search relies on Bing's index and Google AI Overviews rely on Google's index—verify both sitemaps show zero crawl errors after enabling caching and Dualmark.</li>
+            </ul>
+
+            <h2 id="references">Primary technical references</h2>
+            <ul>
+              <li><a href="https://llmstxt.org/" target="_blank" rel="noopener noreferrer">llms.txt Specification — Proposed standard for LLM-friendly site summaries</a></li>
+              <li><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener noreferrer">Google Search Central — AI Features and Your Website</a></li>
+            </ul>
 
             <h2 id="faq">Frequently asked questions</h2>
             <div class="faq-list">
-              <div class="faq-item"><h3>How does Toggleworks handle Auto Markdown Mirrors, llms.txt &amp; BYOK AI Agent differently from Manual llms.txt generators &amp; unguarded AI crawler HTML scrapes?</h3><p>Instead of requiring separate single-purpose utilities or recurring SaaS fees, Toggleworks integrates Auto Markdown Mirrors, llms.txt &amp; BYOK AI Agent directly into one workflow. Automatically serve clean `.md` Markdown versions to AI crawlers, generate `llms.txt` &amp; Markdown sitemaps, control AI training bots, and run BYOK agents. Pricing stays transparent at From $26/yr or $69 once (Solo) · Staging free (14-day refund · Every 188-module plan includes all features).</p></div><div class="faq-item"><h3>Does Toggleworks upload my files or require an account for Auto Markdown Mirrors, llms.txt &amp; BYOK AI Agent?</h3><p>No account is required. Self-hosted inside your WP install; BYOK AI spend caps. All operations stay transparent so you review what changes before committing.</p></div><div class="faq-item"><h3>Which operating systems or browsers support Auto Markdown Mirrors, llms.txt &amp; BYOK AI Agent in Toggleworks?</h3><p>Auto Markdown Mirrors, llms.txt &amp; BYOK AI Agent is built for WordPress. Full platform scope for Toggleworks covers WordPress (Any Theme · Staging &amp; Local Free), with direct downloads, documentation, and indie builder support at togglework.app.</p></div>
+              <div class="faq-item"><h3>Does Dualmark Markdown hurt my Google SEO or look like cloaking?</h3><p>No. Dualmark renders the same visible article content without theme chrome when requested in Markdown, while standard search crawlers like Googlebot receive your normal cached semantic HTML.</p></div>
+              <div class="faq-item"><h3>Do I still need Yoast/RankMath, WP Rocket, and Wordfence alongside Toggleworks?</h3><p>No—Toggleworks includes SEO metadata/sitemaps, full-page HTML caching, WebP conversion, SMTP, off-site S3 backups, and passkey 2FA/firewall rules in one modular plugin.</p></div>
+              <div class="faq-item"><h3>Will adding llms.txt alone make ChatGPT recommend my product?</h3><p><code>llms.txt</code> improves retrieval accuracy and citations when an engine reads your site, but broad category recommendations also depend on off-site reviews, community discussions, and Bing/Google indexation.</p></div>
             </div>
           </div>
 
@@ -302,12 +412,14 @@ twq('config','rhtpd');
         <div class="aside-card">
           <div class="aside-title">On this page</div>
           <ul class="toc-list">
-            <li><a href="#problem">Why this problem returns</a></li>
-            <li><a href="#architecture">How Toggleworks solves it</a></li>
-            <li><a href="#comparison">Side-by-side comparison</a></li>
-            <li><a href="#workflow">Step-by-step workflow</a></li>
-            <li><a href="#limitations">Trade-offs &amp; limits</a></li>
-            <li><a href="#pricing">Availability &amp; pricing</a></li>
+            <li><a href="#problem">Why WordPress HTML wastes AI crawler context</a></li>
+            <li><a href="#anatomy">What AI search crawlers actually parse</a></li>
+            <li><a href="#architecture">How Toggleworks Dualmark AEO + llms.txt works</a></li>
+            <li><a href="#workflow">Step-by-step WordPress AEO setup</a></li>
+            <li><a href="#verify">How to verify with curl</a></li>
+            <li><a href="#comparison">Toggleworks vs. separate SEO + cache plugins</a></li>
+            <li><a href="#limitations">Trade-offs & Google vs. LLM crawler rules</a></li>
+            <li><a href="#references">Primary technical references</a></li>
             <li><a href="#faq">Frequently asked questions</a></li>
           </ul>
         </div>

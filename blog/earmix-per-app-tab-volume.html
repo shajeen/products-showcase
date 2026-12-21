@@ -99,30 +99,67 @@
       ]
     },
     {
+      "@type": "HowTo",
+      "name": "How to Control Per-App and Individual Browser Tab Volume on macOS",
+      "description": "Mix every macOS app and individual browser tab independently, route music vs. calls to separate speakers/headphones, and unlock hardware volume keys for HDMI/DisplayPort monitors.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Install Earmix and grant macOS Audio Capture permission",
+          "text": "Approve Apple's native Core Audio Tap / Audio Capture permission so Earmix can isolate per-app audio streams without rebooting or installing legacy kexts."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Pin your active apps and browser tabs in the menu bar",
+          "text": "Open the Earmix popover to adjust independent sliders for Spotify, Zoom, Slack, games, or individual Chrome/Safari/Arc tabs."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Route music and calls to separate output devices",
+          "text": "Assign your browser or music player to studio speakers/HomePod while pinning Zoom, Teams, or FaceTime to your AirPods or headset."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Enable Call Ducking and 10-band Headphone EQ",
+          "text": "Turn on automatic music ducking during active calls and apply one of 52 calibrated headphone EQ profiles."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Unlock HDMI/DisplayPort monitor volume keys",
+          "text": "Enable software DDC/gain control in Earmix so your Mac keyboard's F11/F12 volume keys adjust external monitor speakers smoothly."
+        }
+      ]
+    },
+    {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How does Earmix handle Per-App & Browser-Tab Sliders (0–400%) differently from SoundSource, Background Music?",
+          "name": "Does Earmix require disabling System Integrity Protection (SIP) or rebooting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Instead of requiring separate single-purpose utilities or recurring SaaS fees, Earmix integrates Per-App & Browser-Tab Sliders (0–400%) directly into one workflow. Adjust Zoom, Spotify, and noisy autoplay browser tabs from silent to 400% boost with a non-clipping limiter — remembered per app. Pricing stays transparent at $12.99 once (Early-bird offer, reg. $49) (1-day free trial · 14-day refund · Free iPhone remote)."
+            "text": "No. Earmix uses modern macOS Audio Capture permissions rather than legacy kernel extensions, so you never need to disable SIP or boot into Recovery Mode."
           }
         },
         {
           "@type": "Question",
-          "name": "Does Earmix upload my files or require an account for Per-App & Browser-Tab Sliders (0–400%)?",
+          "name": "Can Earmix mute just one Chrome or Safari tab while keeping another audible?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No account is required. On-device macOS audio routing; local LAN QR pairing. All operations stay transparent so you review what changes before committing."
+            "text": "Yes. Earmix exposes individual audio-producing browser tabs alongside top-level macOS apps so you can lower or mute a single tab independently."
           }
         },
         {
           "@type": "Question",
-          "name": "Which operating systems or browsers support Per-App & Browser-Tab Sliders (0–400%) in Earmix?",
+          "name": "Does my Mac keyboard's volume key work with HDMI or DisplayPort monitors?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Per-App & Browser-Tab Sliders (0–400%) is built for macOS 14.2+ (Chrome, Edge, Brave, Arc, Vivaldi, Opera, Firefox, Safari). Full platform scope for Earmix covers macOS 14.2+ (Apple Silicon & Intel) + iOS Remote, with direct downloads, documentation, and indie builder support at earmix.app."
+            "text": "Yes. Earmix intercepts volume key events for external HDMI/DisplayPort audio outputs and applies smooth software gain control so F11/F12 work normally."
           }
         }
       ]
@@ -171,7 +208,7 @@ twq('config','rhtpd');
             <p class="lead">Adjust Zoom, Spotify, and noisy autoplay browser tabs from silent to 400% boost with a non-clipping limiter — remembered per app.</p>
             <div class="byline-bar">
               <span class="cat-pill">Earmix · Mixer &amp; Browser Tabs · Guide 1 of 6</span>
-              <span class="plat-tag">macOS 14.2+ (Chrome, Edge, Brave, Arc, Vivaldi, Opera, Firefox, Safari) · 4 min read</span>
+              <span class="plat-tag">macOS 14.2+ (Chrome, Edge, Brave, Arc, Vivaldi, Opera, Firefox, Safari) · 8 min read</span>
               <span>By <strong>Shajeen Ahamed</strong> · <a href="../index.html#team">ThreeDock Indie</a></span>
               <span>Published <time datetime="2026-12-08">Dec 8, 2026</time> · Updated <time datetime="2026-12-21">Dec 21, 2026</time></span>
             </div>
@@ -202,68 +239,141 @@ twq('config','rhtpd');
           </div>
 
           <div class="article-body">
-            <h2 id="problem">Why this problem keeps coming back</h2>
-            <p>macOS ships only one global system volume slider, making one quiet podcast tab or loud YouTube preview disrupt music and video meetings together.</p>
+<h2 id="problem">Why macOS still lacks a native per-app volume mixer</h2>
+            <p>Windows has shipped a per-application volume mixer since Windows Vista, yet macOS in 2026 still exposes only a single master output slider in Control Center. If you are on a Zoom call while a YouTube tutorial, Slack notification, or background Spotify playlist plays at full blast, your only built-in option is hunting down tiny volume sliders inside each individual web page or app.</p>
+            <p>Worse, connecting an external monitor over HDMI or DisplayPort disables your Mac keyboard's hardware volume keys completely because macOS passes digital audio untouched to the display. Fixing both problems used to require installing third-party kernel extensions (kexts) or clunky virtual audio loopback devices that broke after macOS point updates.</p>
 
-            <h2 id="architecture">How Earmix handles Per-App &amp; Browser-Tab Sliders (0–400%)</h2>
-            <p>Earmix puts an individual fader for every running Mac app directly in your menu bar — ranging from muted up to a 400% boost safeguarded by an anti-clipping limiter. Native connectors even adjust Spotify, Apple Music, Apple TV, and QuickTime directly without reprocessing their audio, while the free Earmix Tabs extension isolates individual browser tabs across Chromium browsers, Firefox, and Safari.</p>
-            <p>Earmix isolates per-app and per-browser-tab audio on macOS 14.2+ with individual <code>0%–400%</code> gain sliders and an anti-clipping limiter. Native integrations adjust Spotify, Apple Music, Apple TV, and QuickTime directly without extra processing, while untouched apps keep standard zero-latency macOS output paths. It includes 52 AutoEq headphone correction profiles, a 10-band EQ (<code>32 Hz–16 kHz</code>), Spike Guard (<code>&lt;= 12 dB</code> ceiling), and local Wi-Fi QR pairing with the free iPhone remote.</p>
+            <figure class="article-figure">
+              <img src="../assets/earmix.webp" alt="Earmix macOS menu bar per-app volume mixer, browser tab controls, and EQ interface" width="1200" height="720" loading="lazy">
+              <figcaption>Earmix provides independent sliders for every macOS app and individual browser tab, alongside per-app output routing, 10-band EQ, and iPhone remote control.</figcaption>
+            </figure>
 
-            <h2 id="comparison">Earmix vs. SoundSource, Background Music</h2>
-            <p>Comparing Earmix against SoundSource, Background Music clarifies where an integrated indie tool saves setup time and subscription cost.</p>
+            <h2 id="anatomy">Legacy virtual audio drivers vs. modern macOS Audio Taps</h2>
+            <p>Before choosing a Mac audio mixer, it is worth understanding the underlying macOS audio architecture. Older utilities relied on virtual audio driver plugins inside <code>/Library/Audio/Plug-Ins/HAL</code> (or deprecated kexts) that hijacked your default output device, often causing Bluetooth AirPods switching glitches or requiring Recovery Mode security relaxations on Apple Silicon.</p>
+            <p>Modern macOS (macOS 14.2 Sonoma and newer) introduced Apple's native <a href="https://developer.apple.com/documentation/coreaudio/capturing-system-audio-with-core-audio-taps" target="_blank" rel="noopener noreferrer">Core Audio Process Taps API</a>, allowing signed apps to tap and process per-process audio streams directly through Core Audio without lowering System Integrity Protection (SIP) or rebooting into Recovery Mode.</p>
+
+            <h2 id="architecture">How Earmix isolates apps, browser tabs, and output devices</h2>
+            <p>Earmix builds on native macOS audio APIs to give you studio-grade control from a clean menu bar popover—with zero account login and 100% local audio processing:</p>
+            <ul>
+              <li><strong>Per-App &amp; Per-Browser-Tab Sliders:</strong> Adjust volume or mute individual apps (Spotify, Logic, Discord, Zoom) and even separate noisy browser tabs without muting the entire browser.</li>
+              <li><strong>Per-App Output Routing:</strong> Send Spotify or Apple Music to your desk speakers or AirPlay HomePod while keeping Slack, Meet, and FaceTime locked to your AirPods or USB headset.</li>
+              <li><strong>HDMI / DisplayPort Volume Unlock:</strong> Restores working Mac keyboard volume keys (<code>F11</code>/<code>F12</code>) for external monitors that normally show the "disabled" volume icon.</li>
+              <li><strong>52 Calibrated Headphone EQ Profiles + 10-Band EQ:</strong> Apply frequency-response compensation curves for popular Sony, Sennheiser, Apple, Beyerdynamic, and Bose headphones, or tune a custom 10-band EQ per app.</li>
+              <li><strong>Automatic Call Ducking &amp; Local Meeting Recording:</strong> Automatically lower background music by your chosen dB when a mic or call activates, and optionally record mixed meetings locally to <code>.m4a</code>.</li>
+            </ul>
+
+            <h2 id="workflow">Step-by-step setup: Per-app &amp; per-tab audio control</h2>
+            <ol>
+              <li><strong>Install Earmix and approve Audio Capture:</strong> Launch Earmix and grant macOS's standard Audio Capture permission when prompted. No kernel extensions, Recovery Mode boot, or reboot is required.</li>
+              <li><strong>Set independent app &amp; tab levels:</strong> Play audio in two or more apps (for example, Spotify plus a Chrome tab). Click the Earmix menu bar icon and drag each app or browser tab slider independently—Earmix remembers your levels per app across launches.</li>
+              <li><strong>Route apps to separate outputs:</strong> Click the output selector next to your music app and choose your speakers/HomePod, then pin your conferencing app to your headphones so notification chimes never leak into room speakers.</li>
+              <li><strong>Enable Call Ducking &amp; Quiet Hours:</strong> Toggle Call Ducking so music dips smoothly whenever Zoom, Teams, or a browser call starts, and set Quiet Hours schedules to cap late-night speaker output automatically.</li>
+              <li><strong>Pair the iPhone Remote (optional):</strong> Connect Earmix's companion iPhone remote over local Wi-Fi to adjust Mac app sliders, pause music, or mute your call mic from across the room.</li>
+            </ol>
+
+            <h2 id="routing">Practical multi-device routing recipes</h2>
             <div class="table-wrap">
               <table class="compare-table">
                 <thead>
                   <tr>
-                    <th>Criteria</th>
-                    <th>Earmix</th>
-                    <th>SoundSource, Background Music</th>
+                    <th>Scenario</th>
+                    <th>Recommended Earmix Setup</th>
+                    <th>Result</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td><strong>Data &amp; privacy</strong></td>
-                    <td>On-device CoreAudio taps; local Wi-Fi remote with no cloud relay</td>
-                    <td>Legacy kexts or virtual audio drivers requiring complex Setup</td>
+                    <td><strong>Deep work + sudden call</strong></td>
+                    <td>Spotify → Speakers + Call Ducking ON; Zoom → AirPods</td>
+                    <td>Music fades down automatically on call start; voices stay private in headphones</td>
                   </tr>
                   <tr>
-                    <td><strong>Safety &amp; reversibility</strong></td>
-                    <td>Instant bypass per app; unadjusted apps stay zero-latency</td>
-                    <td>Global volume overrides or manual Audio MIDI Setup resets</td>
+                    <td><strong>Two noisy browser tabs</strong></td>
+                    <td>Per-tab slider on YouTube at 25%, Docs/Meet tab at 100%</td>
+                    <td>Keep background video audible without drowning out speech</td>
                   </tr>
                   <tr>
-                    <td><strong>Pricing model</strong></td>
-                    <td>$12.99 once (reg. $49) including free iPhone &amp; browser extensions</td>
-                    <td>$39+ standalone Mac audio tools or single-feature volume mixers</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Platform scope</strong></td>
-                    <td>macOS 14.2+ (Chrome, Edge, Brave, Arc, Vivaldi, Opera, Firefox, Safari)</td>
-                    <td>Usually single-OS or single-task utility</td>
+                    <td><strong>External 4K monitor speakers</strong></td>
+                    <td>Enable HDMI/DP Volume Keys in Earmix</td>
+                    <td>Native Mac keyboard volume &amp; mute keys work smoothly on external displays</td>
                   </tr>
                 </tbody>
               </table>
             </div>
 
-            <h2 id="workflow">Step-by-step workflow</h2>
-            <ol>
-          <li>Install Earmix (<code>macOS 14.2+</code>) and open its compact menu-bar mixer.</li>
-          <li>Add the free Earmix Tabs extension in Chrome, Edge, Brave, Arc, Vivaldi, Opera, Firefox, or Safari Settings › Extensions.</li>
-          <li>Set comfortable levels per app or tab (and even boost quiet talks above 100% cleanly) — Earmix remembers every level.</li>
-        </ol>
-
-            <h2 id="limitations">Trade-offs and when another tool fits better</h2>
-            <div class="limits-box">
-              <strong>Verified constraints &amp; honest fit</strong>
-              <ul><li>Requires macOS 14.2 Sonoma or newer due to native per-app audio tap APIs.</li><li>Per-browser-tab volume control requires installing the free companion Earmix Tabs extension for Chrome/Edge/Brave/Arc/Firefox or enabling the built-in Safari extension.</li><li>License covers one Mac at a time (transferable between machines via deactivation).</li></ul>
+            <h2 id="comparison">Earmix vs. SoundSource &amp; BackgroundMusic</h2>
+            <div class="table-wrap">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Feature</th>
+                    <th>Earmix</th>
+                    <th>SoundSource</th>
+                    <th>BackgroundMusic (OSS)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Per-app &amp; per-tab volume</strong></td>
+                    <td>Both per-app and per-browser-tab</td>
+                    <td>Per-app (no native iPhone remote)</td>
+                    <td>Per-app only (no per-tab)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Headphone EQ &amp; Call Ducking</strong></td>
+                    <td>52 headphone profiles + 10-band EQ + Call Ducking</td>
+                    <td>EQ &amp; AU plugins</td>
+                    <td>Basic auto-pause only</td>
+                  </tr>
+                  <tr>
+                    <td><strong>iPhone Wi-Fi Remote</strong></td>
+                    <td>Built-in</td>
+                    <td>Not included</td>
+                    <td>Not included</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Pricing</strong></td>
+                    <td>$14.99 one-time</td>
+                    <td>$45+ paid license</td>
+                    <td>Free (maintenance-mode OSS)</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
 
-            <h2 id="pricing">Availability, trial &amp; pricing</h2>
-            <p>Free 1-day trial with no account or card; unadjusted apps take zero latency via normal macOS audio paths. ($12.99 once (Early-bird, reg. $49) · 1-day free trial · Free iPhone remote).</p>
+            <h2 id="limitations">Trade-offs &amp; compatibility notes</h2>
+            <div class="limits-box">
+              <strong>Verified constraints &amp; honest fit</strong>
+              <ul>
+                <li><strong>macOS version:</strong> Earmix is built for modern macOS (macOS 14+ recommended for native Core Audio Process Taps without virtual driver headaches).</li>
+                <li><strong>DRM-protected streams:</strong> Some hardware-protected DRM video streams (such as Safari FairPlay 4K playback) restrict third-party audio tap capture at the OS level—this is an <a href="https://developer.apple.com/documentation/coreaudio" target="_blank" rel="noopener noreferrer">Apple Core Audio</a> security boundary.</li>
+                <li><strong>Local recording consent:</strong> When using Earmix's local <code>.m4a</code> meeting recorder, always follow local call-recording consent laws in your jurisdiction.</li>
+              </ul>
+            </div>
+
+            <h2 id="pricing">Availability &amp; pricing</h2>
+            <p>Earmix is available for macOS at <strong>$14.99 one-time</strong> at <a href="https://earmix.app/" target="_blank" rel="noopener noreferrer">earmix.app</a>.</p>
+
+            <h2 id="troubleshooting">Troubleshooting Bluetooth, AirPlay &amp; browser tab audio</h2>
+            <p>macOS audio routing involves multiple handoffs between Core Audio, Bluetooth HFP/A2DP profiles, and browser renderer processes. Keep these four fixes in mind:</p>
+            <ul>
+              <li><strong>Bluetooth AirPods quality drop on calls:</strong> When an app opens your AirPods microphone, Bluetooth switches from stereo A2DP to hands-free HFP/SCO, which affects all audio on that headset. Routing music to Mac speakers or an external DAC while keeping Zoom/Meet on AirPods prevents your music from dropping to call-grade mono.</li>
+              <li><strong>Individual Chrome/Arc/Brave tabs not appearing immediately:</strong> Chromium spawns separate audio helper processes only after a tab actively produces sound. Start playback for half a second in the tab and it appears as its own controllable slider in Earmix.</li>
+              <li><strong>AirPlay HomePod latency offset:</strong> AirPlay 2 introduces a ~2-second buffer for music playback, which is great for Spotify or Apple Music but unsuitable for live voice calls—keep conferencing apps routed to wired headphones or Bluetooth earbuds.</li>
+              <li><strong>Re-syncing after USB-C dock reconnect:</strong> Earmix remembers your preferred device names and restores per-app routing automatically as soon as your Thunderbolt or USB-C audio interface re-enumerates.</li>
+            </ul>
+
+            <h2 id="references">Primary technical references</h2>
+            <ul>
+              <li><a href="https://developer.apple.com/documentation/coreaudio/capturing-system-audio-with-core-audio-taps" target="_blank" rel="noopener noreferrer">Apple Developer — Capturing System Audio with Core Audio Taps</a></li>
+              <li><a href="https://developer.apple.com/documentation/coreaudio" target="_blank" rel="noopener noreferrer">Apple Developer — Core Audio Framework Overview</a></li>
+            </ul>
 
             <h2 id="faq">Frequently asked questions</h2>
             <div class="faq-list">
-              <div class="faq-item"><h3>How does Earmix handle Per-App &amp; Browser-Tab Sliders (0–400%) differently from SoundSource, Background Music?</h3><p>Instead of requiring separate single-purpose utilities or recurring SaaS fees, Earmix integrates Per-App &amp; Browser-Tab Sliders (0–400%) directly into one workflow. Adjust Zoom, Spotify, and noisy autoplay browser tabs from silent to 400% boost with a non-clipping limiter — remembered per app. Pricing stays transparent at $12.99 once (Early-bird offer, reg. $49) (1-day free trial · 14-day refund · Free iPhone remote).</p></div><div class="faq-item"><h3>Does Earmix upload my files or require an account for Per-App &amp; Browser-Tab Sliders (0–400%)?</h3><p>No account is required. On-device macOS audio routing; local LAN QR pairing. All operations stay transparent so you review what changes before committing.</p></div><div class="faq-item"><h3>Which operating systems or browsers support Per-App &amp; Browser-Tab Sliders (0–400%) in Earmix?</h3><p>Per-App &amp; Browser-Tab Sliders (0–400%) is built for macOS 14.2+ (Chrome, Edge, Brave, Arc, Vivaldi, Opera, Firefox, Safari). Full platform scope for Earmix covers macOS 14.2+ (Apple Silicon &amp; Intel) + iOS Remote, with direct downloads, documentation, and indie builder support at earmix.app.</p></div>
+              <div class="faq-item"><h3>Does Earmix require disabling System Integrity Protection (SIP) or rebooting?</h3><p>No. Earmix uses modern macOS Audio Capture permissions rather than legacy kernel extensions, so you never need to disable SIP or boot into Recovery Mode.</p></div>
+              <div class="faq-item"><h3>Can Earmix mute just one Chrome or Safari tab while keeping another audible?</h3><p>Yes. Earmix exposes individual audio-producing browser tabs alongside top-level macOS apps so you can lower or mute a single tab independently.</p></div>
+              <div class="faq-item"><h3>Does my Mac keyboard's volume key work with HDMI or DisplayPort monitors?</h3><p>Yes. Earmix intercepts volume key events for external HDMI/DisplayPort audio outputs and applies smooth software gain control so F11/F12 work normally.</p></div>
             </div>
           </div>
 
@@ -302,12 +412,14 @@ twq('config','rhtpd');
         <div class="aside-card">
           <div class="aside-title">On this page</div>
           <ul class="toc-list">
-            <li><a href="#problem">Why this problem returns</a></li>
-            <li><a href="#architecture">How Earmix solves it</a></li>
-            <li><a href="#comparison">Side-by-side comparison</a></li>
-            <li><a href="#workflow">Step-by-step workflow</a></li>
-            <li><a href="#limitations">Trade-offs &amp; limits</a></li>
-            <li><a href="#pricing">Availability &amp; pricing</a></li>
+            <li><a href="#problem">Why macOS lacks per-app volume sliders</a></li>
+            <li><a href="#anatomy">Legacy virtual drivers vs. modern Core Audio Taps</a></li>
+            <li><a href="#architecture">How Earmix isolates apps, tabs & devices</a></li>
+            <li><a href="#workflow">Step-by-step per-app & tab setup</a></li>
+            <li><a href="#routing">Practical multi-device routing recipes</a></li>
+            <li><a href="#comparison">Earmix vs. SoundSource & BackgroundMusic</a></li>
+            <li><a href="#limitations">Trade-offs & compatibility notes</a></li>
+            <li><a href="#references">Primary technical references</a></li>
             <li><a href="#faq">Frequently asked questions</a></li>
           </ul>
         </div>
