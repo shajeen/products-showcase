@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Set Up WordPress Page Caching (5–20x Faster) and WooCommerce BOGO Without Plugin Bloat · Toggleworks | ThreeDock Tech Blog</title>
+  <meta name="description" content="Enable Toggleworks HTML page caching (bypassing carts and checkouts cleanly), WebP conversion, and no-code WooCommerce BOGO/tiered pricing in one modular plugin.">
+  <meta name="author" content="Shajeen Ahamed">
+  <link rel="canonical" href="https://shajeen.github.io/products-showcase/blog/toggleworks-woocommerce-bogo-page-cache-howto.html">
+  <link rel="alternate" type="text/plain" title="LLM Documentation" href="../llms.txt">
+  <link rel="alternate" type="text/plain" title="LLM Full Reference" href="../llms-full.txt">
+  <meta property="og:title" content="How to Set Up WordPress Page Caching (5–20x Faster) and WooCommerce BOGO Without Plugin Bloat">
+  <meta property="og:description" content="Enable Toggleworks HTML page caching (bypassing carts and checkouts cleanly), WebP conversion, and no-code WooCommerce BOGO/tiered pricing in one modular plugin.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ThreeDock Indie Tech Blog">
+  <meta property="og:url" content="https://shajeen.github.io/products-showcase/blog/toggleworks-woocommerce-bogo-page-cache-howto.html">
+  <meta property="og:image" content="https://shajeen.github.io/products-showcase/assets/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Set Up WordPress Page Caching (5–20x Faster) and WooCommerce BOGO Without Plugin Bloat">
+  <meta name="twitter:description" content="Enable Toggleworks HTML page caching (bypassing carts and checkouts cleanly), WebP conversion, and no-code WooCommerce BOGO/tiered pricing in one modular plugin.">
+  <meta name="twitter:image" content="https://shajeen.github.io/products-showcase/assets/og-cover.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Source+Sans+3:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "How to Set Up WordPress Page Caching (5–20x Faster) and WooCommerce BOGO Without Plugin Bloat",
+      "description": "Enable Toggleworks HTML page caching (bypassing carts and checkouts cleanly), WebP conversion, and no-code WooCommerce BOGO/tiered pricing in one modular plugin.",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "url": "https://shajeen.github.io/products-showcase/blog/toggleworks-woocommerce-bogo-page-cache-howto.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://shajeen.github.io/products-showcase/blog/toggleworks-woocommerce-bogo-page-cache-howto.html"
+      },
+      "image": "https://shajeen.github.io/products-showcase/assets/og-cover.png",
+      "author": {
+        "@type": "Person",
+        "name": "Shajeen Ahamed",
+        "url": "https://shajeen.github.io/products-showcase/#team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ThreeDock Indie",
+        "url": "https://shajeen.github.io/products-showcase/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://shajeen.github.io/products-showcase/assets/apple-touch-icon.png"
+        }
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to Set Up WordPress Page Caching (5–20x Faster) and WooCommerce BOGO Without Plugin Bloat",
+      "description": "Enable Toggleworks HTML page caching (bypassing carts and checkouts cleanly), WebP conversion, and no-code WooCommerce BOGO/tiered pricing in one modular plugin.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Flip on HTML Page Cache & WebP in Performance",
+          "text": "Enable Toggleworks's ready-made HTML cache (5–20x speedup) plus automatic WebP conversion and lazy loading."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Verify logged-in, cart & checkout bypasses",
+          "text": "Confirm WooCommerce cart/checkout pages and logged-in sessions bypass static cache with targeted invalidation."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Enable WooCommerce Dynamic Pricing & Side Cart",
+          "text": "Configure no-code BOGO, tiered volume discounts, and customer-group schedules inside the same switchboard."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Turn on off-site S3/Dropbox/FTP backups & SMTP",
+          "text": "Schedule automated database backups and transactional SMTP delivery without installing 4 extra plugins."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Leave unused modules switched off (0 bytes loaded)",
+          "text": "Any disabled module among the 188 parts loads zero PHP or frontend code."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shajeen.github.io/products-showcase/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tech Blog",
+          "item": "https://shajeen.github.io/products-showcase/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Toggleworks",
+          "item": "https://shajeen.github.io/products-showcase/blog/index.html?product=toggleworks"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "WP Page Cache & Woo BOGO How-To",
+          "item": "https://shajeen.github.io/products-showcase/blog/toggleworks-woocommerce-bogo-page-cache-howto.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Will Toggleworks HTML caching break my WooCommerce cart or checkout?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Toggleworks's Page Cache automatically bypasses logged-in users, WooCommerce carts, and checkout flows while using targeted cache invalidation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do disabled Toggleworks modules slow down my WordPress site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Toggleworks is modular across 188 parts and 13 functional areas—any disabled module loads zero frontend or backend code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do staging or local dev installs count against my Toggleworks site limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Staging, dev, and local installs never count against live site limits, and every plan (from Solo $26/yr or $69 lifetime) includes all 188 parts."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">T</span>
+        <span>ThreeDock Tech Blog</span>
+        <span class="brand-sub">Toggleworks How-To</span>
+      </a>
+      <nav class="header-nav" aria-label="Blog navigation">
+        <a href="../index.html">Showcase (8)</a>
+        <a href="index.html">All Guides (128)</a>
+        <a href="index.html?product=toggleworks">Toggleworks</a>
+        <a class="nav-cta" href="https://togglework.app/#pricing" target="_blank" rel="noopener noreferrer">Get Toggleworks ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a> /
+      <a href="index.html">Tech Blog</a> /
+      <a href="index.html?product=toggleworks">Toggleworks</a> /
+      <span>WP Page Cache &amp; Woo BOGO How-To</span>
+    </nav>
+
+    <div class="article-layout">
+      <div>
+        <article class="article-card">
+          <header class="article-header">
+            <h1>How to Set Up WordPress Page Caching (5–20x Faster) and WooCommerce BOGO Without Plugin Bloat</h1>
+            <p class="lead">Enable Toggleworks HTML page caching (bypassing carts and checkouts cleanly), WebP conversion, and no-code WooCommerce BOGO/tiered pricing in one modular plugin.</p>
+            <div class="byline-bar">
+              <span class="cat-pill">Toggleworks · Cache &amp; WooCommerce How-To</span>
+              <span class="plat-tag">WordPress &amp; WooCommerce · 7 min read</span>
+              <span>By <strong>Shajeen Ahamed</strong> · <a href="../index.html#team">ThreeDock Indie</a></span>
+              <span>Published <time datetime="2026-12-21">Dec 21, 2026</time></span>
+            </div>
+          </header>
+
+          <section class="tldr-box" aria-label="Direct answer summary">
+            <span class="tldr-label">Direct Answer · Summary</span>
+            <p><strong>Toggleworks</strong>: Enable Toggleworks HTML page caching (bypassing carts and checkouts cleanly), WebP conversion, and no-code WooCommerce BOGO/tiered pricing in one modular plugin. (Solo $26/yr or $69 lifetime; Freelancer/Studio/Agency plans; 14-day refund).</p>
+          </section>
+
+          <div class="fact-strip">
+            <div class="fact-box"><span>Tool</span><strong>Toggleworks</strong></div>
+            <div class="fact-box"><span>Platforms</span><strong>WordPress &amp; WooCommerce</strong></div>
+            <div class="fact-box"><span>Pricing</span><strong>$26/yr+ (or $69 once)</strong></div>
+            <div class="fact-box"><span>Schema</span><strong>HowTo + FAQPage</strong></div>
+          </div>
+
+          <div class="article-body">
+<h2 id="problem">Why WooCommerce stores break when stacking separate cache &amp; promo plugins</h2>
+            <p>A typical WooCommerce store runs 12 to 20 separate plugins—one for caching, one for WebP images, one for BOGO/tiered pricing, one for a slide-out cart, one for SMTP email, and another for backups. When a caching plugin caches a dynamic cart fragment or conflicts with a third-party BOGO hook, customers see stale prices or broken checkouts.</p>
+            <p><strong>Toggleworks</strong> consolidates <strong>188 modular parts</strong> (540+ switches across 13 areas) into one plugin where disabled modules load <strong>zero frontend or backend code</strong>—and the WooCommerce suite appears automatically when WooCommerce is active.</p>
+
+            <figure class="article-figure">
+              <img src="../assets/toggleworks.svg" alt="Toggleworks 188-part modular WordPress switchboard for HTML cache, WebP, and WooCommerce BOGO" width="1200" height="630" loading="lazy">
+              <figcaption>Toggleworks pairs 5–20x HTML page caching and WebP conversion with 35 WooCommerce modules (BOGO, tiered pricing, side cart) inside one zero-bloat switchboard.</figcaption>
+            </figure>
+
+            <h2 id="workflow">Step-by-step: Fast HTML Caching + No-Code WooCommerce BOGO</h2>
+            <ol>
+              <li><strong>Enable Performance (18 parts):</strong> Flip on Toggleworks's <strong>HTML Page Cache</strong> (delivering <code>5–20x</code> faster TTFB), built-in <strong>Image Compressor &amp; WebP Conversion</strong>, and <strong>Lazy Load</strong>.</li>
+              <li><strong>Verify dynamic WooCommerce exclusions:</strong> Toggleworks automatically bypasses logged-in users, active carts, and checkout endpoints while running targeted invalidation when product stock or prices update.</li>
+              <li><strong>Build BOGO &amp; Tiered Volume Pricing (35 WooCommerce parts):</strong> Open the WooCommerce section (auto-shown when WooCommerce is active) to create Buy-X-Get-Y offers, quantity tiers, customer-group schedules, Smart Recommendations, and a Slide-Out Side Cart with zero custom PHP.</li>
+              <li><strong>Pair with Core &amp; Email reliability:</strong> Turn on scheduled off-site database backups (S3, Dropbox, FTP) and transactional SMTP + Email Log so order confirmation emails actually land in inboxes.</li>
+            </ol>
+
+            <h2 id="architecture">Quick verification after enabling Cache + BOGO</h2>
+<pre><code># 1. Confirm anonymous visitors receive a fast cached HTML response
+curl -sI https://yourstore.com/shop/ | grep -iE "cache|x-toggleworks|content-type"
+
+# 2. Confirm cart &amp; checkout never serve stale cached HTML
+curl -sI https://yourstore.com/cart/ | grep -i "cache-control"</code></pre>
+
+            <h2 id="limits">Trade-offs &amp; compatibility notes</h2>
+            <div class="limits-box">
+              <strong>Verified constraints &amp; honest fit</strong>
+              <ul>
+                <li><strong>One cache owner at a time:</strong> Deactivate legacy caching plugins (such as WP Rocket or W3 Total Cache) before enabling Toggleworks HTML Page Cache so two page caches do not conflict.</li>
+                <li><strong>All 188 parts on every plan:</strong> Even the Solo 1-site plan (<code>$26/yr</code> or <code>$69</code> lifetime) includes every module, and staging/dev/local installs never count against site limits.</li>
+              </ul>
+            </div>
+
+            <h2 id="references">Primary technical references</h2>
+            <ul>
+              <li><a href="https://togglework.app/llms-full.txt" target="_blank" rel="noopener noreferrer">Toggleworks Pricing &amp; 188-Module Reference (llms-full.txt)</a></li>
+              <li><a href="https://web.dev/articles/vitals" target="_blank" rel="noopener noreferrer">web.dev — Core Web Vitals &amp; TTFB Optimization</a></li>
+              <li><a href="https://developer.woocommerce.com/docs/" target="_blank" rel="noopener noreferrer">WooCommerce Developer Documentation</a></li>
+            </ul>
+
+            <h2 id="faq">Frequently asked questions</h2>
+            <div class="faq-list">
+              <div class="faq-item"><h3>Will Toggleworks HTML caching break my WooCommerce cart or checkout?</h3><p>No. Toggleworks's Page Cache automatically bypasses logged-in users, WooCommerce carts, and checkout flows while using targeted cache invalidation.</p></div>
+              <div class="faq-item"><h3>Do disabled Toggleworks modules slow down my WordPress site?</h3><p>No. Toggleworks is modular across 188 parts and 13 functional areas—any disabled module loads zero frontend or backend code.</p></div>
+              <div class="faq-item"><h3>Do staging or local dev installs count against my Toggleworks site limit?</h3><p>No. Staging, dev, and local installs never count against live site limits, and every plan (from Solo $26/yr or $69 lifetime) includes all 188 parts.</p></div>
+            </div>
+          </div>
+
+          <aside class="author-box" aria-label="Author attribution">
+            <div>
+              <strong>Written by Shajeen Ahamed · ThreeDock Indie</strong>
+              <p>Builder of ByteSweep Pro, Findow, Earmix, PaneStack, Toggleworks, Docsi.si, ImageCompressor.si, and Print My Year. Every how-to is documented directly from shipped releases.</p>
+            </div>
+            <a class="btn btn-ghost" href="../index.html#team">Studio &amp; Architecture →</a>
+          </aside>
+
+          <div class="cta-panel">
+            <div>
+              <strong>Try Toggleworks</strong>
+              <span>Solo $26/yr or $69 lifetime; Freelancer/Studio/Agency plans; 14-day refund</span>
+            </div>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="https://togglework.app/#pricing" target="_blank" rel="noopener noreferrer">Get Toggleworks ↗</a>
+              <a class="btn btn-ghost" href="https://togglework.app/llms-full.txt" target="_blank" rel="noopener noreferrer">All 188 Modules ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <section class="related-cluster" aria-label="Related guides">
+          <h2>Related how-to &amp; comparison guides</h2>
+          <div class="related-grid">
+            <a class="related-link" href="toggleworks-ai-aeo-markdown.html"><span>Flagship How-To</span><strong>WordPress Dualmark AEO &amp; llms.txt Guide</strong></a>
+            <a class="related-link" href="toggleworks-vs-separate-wordpress-plugins.html"><span>Category Comparison</span><strong>Toggleworks vs. 15 Separate WordPress Plugins</strong></a>
+          </div>
+        </section>
+
+        <nav class="post-pager" aria-label="Adjacent guides">
+          <a class="pager-link" href="index.html?product=toggleworks"><span>← Toggleworks Hub</span><strong>All Toggleworks Guides</strong></a>
+        </nav>
+      </div>
+
+      <aside class="article-aside" aria-label="Article table of contents">
+        <div class="aside-card">
+          <div class="aside-title">On this page</div>
+          <ul class="toc-list">
+            <li><a href="#problem">Why WooCommerce stores break with mismatched cache &amp; promo plugins</a></li>
+            <li><a href="#workflow">Step-by-step Cache + WooCommerce BOGO setup</a></li>
+            <li><a href="#architecture">188 modules across 13 functional areas</a></li>
+            <li><a href="#limits">Trade-offs &amp; compatibility notes</a></li>
+            <li><a href="#references">Primary technical references</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ul>
+        </div>
+        <div class="aside-card">
+          <div class="aside-title">Quick telemetry</div>
+          <div class="aside-spec">
+            <div class="aside-spec-row"><span>Code</span><strong>APP-05</strong></div>
+            <div class="aside-spec-row"><span>Price</span><strong>$26/yr+ (or $69 once)</strong></div>
+            <div class="aside-spec-row"><span>Type</span><strong>How-To Guide</strong></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>ThreeDock Indie Tech Blog · 128 engineering guides by Shajeen Ahamed</span>
+      <span><a href="index.html">All 128 Guides</a> · <a href="../index.html">All 8 Products</a> · <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a></span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Build N-Up Print Sheets (2/4/6/8/9/16-Up), Booklets &amp; ID Card Front-and-Back PDFs Offline · Docsi.si | ThreeDock Tech Blog</title>
+  <meta name="description" content="Lay out multi-page handouts as 2/4/6/8/9/16-up PDFs, impose folded booklets, or align front-and-back ID card scans onto one page locally in Docsi.si.">
+  <meta name="author" content="Shajeen Ahamed">
+  <link rel="canonical" href="https://shajeen.github.io/products-showcase/blog/docsi-nup-booklet-id-card-howto.html">
+  <link rel="alternate" type="text/plain" title="LLM Documentation" href="../llms.txt">
+  <link rel="alternate" type="text/plain" title="LLM Full Reference" href="../llms-full.txt">
+  <meta property="og:title" content="How to Build N-Up Print Sheets (2/4/6/8/9/16-Up), Booklets &amp; ID Card Front-and-Back PDFs Offline">
+  <meta property="og:description" content="Lay out multi-page handouts as 2/4/6/8/9/16-up PDFs, impose folded booklets, or align front-and-back ID card scans onto one page locally in Docsi.si.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ThreeDock Indie Tech Blog">
+  <meta property="og:url" content="https://shajeen.github.io/products-showcase/blog/docsi-nup-booklet-id-card-howto.html">
+  <meta property="og:image" content="https://shajeen.github.io/products-showcase/assets/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Build N-Up Print Sheets (2/4/6/8/9/16-Up), Booklets &amp; ID Card Front-and-Back PDFs Offline">
+  <meta name="twitter:description" content="Lay out multi-page handouts as 2/4/6/8/9/16-up PDFs, impose folded booklets, or align front-and-back ID card scans onto one page locally in Docsi.si.">
+  <meta name="twitter:image" content="https://shajeen.github.io/products-showcase/assets/og-cover.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Source+Sans+3:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "How to Build N-Up Print Sheets (2/4/6/8/9/16-Up), Booklets & ID Card Front-and-Back PDFs Offline",
+      "description": "Lay out multi-page handouts as 2/4/6/8/9/16-up PDFs, impose folded booklets, or align front-and-back ID card scans onto one page locally in Docsi.si.",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "url": "https://shajeen.github.io/products-showcase/blog/docsi-nup-booklet-id-card-howto.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://shajeen.github.io/products-showcase/blog/docsi-nup-booklet-id-card-howto.html"
+      },
+      "image": "https://shajeen.github.io/products-showcase/assets/og-cover.png",
+      "author": {
+        "@type": "Person",
+        "name": "Shajeen Ahamed",
+        "url": "https://shajeen.github.io/products-showcase/#team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ThreeDock Indie",
+        "url": "https://shajeen.github.io/products-showcase/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://shajeen.github.io/products-showcase/assets/apple-touch-icon.png"
+        }
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to Build N-Up Print Sheets (2/4/6/8/9/16-Up), Booklets & ID Card Front-and-Back PDFs Offline",
+      "description": "Lay out multi-page handouts as 2/4/6/8/9/16-up PDFs, impose folded booklets, or align front-and-back ID card scans onto one page locally in Docsi.si.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Open Docsi.si N-Up, Booklet, or ID Card tool",
+          "text": "Select the imposition layout inside Docsi.si's 93 free local PDF tools."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Drop your multi-page PDF or front/back ID scans",
+          "text": "Files load into local browser memory via the File API with 0 KB uploaded."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Choose grid density (2, 4, 6, 8, 9, or 16 pages per sheet) or ID layout",
+          "text": "Configure page margins, reading order, or large-print scaling."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Export and print at 100% Actual Size",
+          "text": "Download the imposed PDF directly from browser memory and print cleanly."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shajeen.github.io/products-showcase/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tech Blog",
+          "item": "https://shajeen.github.io/products-showcase/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Docsi.si",
+          "item": "https://shajeen.github.io/products-showcase/blog/index.html?product=docsi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "N-Up, Booklet & ID Card PDF How-To",
+          "item": "https://shajeen.github.io/products-showcase/blog/docsi-nup-booklet-id-card-howto.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Docsi.si upload ID cards or driver's licenses when combining front and back onto one page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Processing runs locally in your browser via WebAssembly so 0 KB of your ID scan ever leaves your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which N-up grid sizes does Docsi.si support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Docsi.si supports 2, 4, 6, 8, 9, and 16 pages per sheet, plus folded booklet imposition and large-print scaling."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">T</span>
+        <span>ThreeDock Tech Blog</span>
+        <span class="brand-sub">Docsi.si How-To</span>
+      </a>
+      <nav class="header-nav" aria-label="Blog navigation">
+        <a href="../index.html">Showcase (8)</a>
+        <a href="index.html">All Guides (140)</a>
+        <a href="index.html?product=docsi">Docsi.si</a>
+        <a class="nav-cta" href="https://docsi.si/" target="_blank" rel="noopener noreferrer">Open Docsi.si PDF Tools ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a> /
+      <a href="index.html">Tech Blog</a> /
+      <a href="index.html?product=docsi">Docsi.si</a> /
+      <span>N-Up, Booklet &amp; ID Card PDF How-To</span>
+    </nav>
+
+    <div class="article-layout">
+      <div>
+        <article class="article-card">
+          <header class="article-header">
+            <h1>How to Build N-Up Print Sheets (2/4/6/8/9/16-Up), Booklets &amp; ID Card Front-and-Back PDFs Offline</h1>
+            <p class="lead">Lay out multi-page handouts as 2/4/6/8/9/16-up PDFs, impose folded booklets, or align front-and-back ID card scans onto one page locally in Docsi.si.</p>
+            <div class="byline-bar">
+              <span class="cat-pill">Docsi.si · Print &amp; Imposition How-To</span>
+              <span class="plat-tag">WebAssembly Browser (0 KB uploaded) · 5 min read</span>
+              <span>By <strong>Shajeen Ahamed</strong> · <a href="../index.html#team">ThreeDock Indie</a></span>
+              <span>Published <time datetime="2026-12-21">Dec 21, 2026</time></span>
+            </div>
+          </header>
+
+          <section class="tldr-box" aria-label="Direct answer summary">
+            <span class="tldr-label">Direct Answer · Summary</span>
+            <p><strong>Docsi.si</strong>: Lay out multi-page handouts as 2/4/6/8/9/16-up PDFs, impose folded booklets, or align front-and-back ID card scans onto one page locally in Docsi.si. (Free (0 KB uploaded)).</p>
+          </section>
+
+          <div class="fact-strip">
+            <div class="fact-box"><span>Tool</span><strong>Docsi.si</strong></div>
+            <div class="fact-box"><span>Platforms</span><strong>WebAssembly Browser (0 KB uploaded)</strong></div>
+            <div class="fact-box"><span>Pricing</span><strong>Free (0 KB uploaded)</strong></div>
+            <div class="fact-box"><span>Schema</span><strong>HowTo + FAQPage</strong></div>
+          </div>
+
+          <div class="article-body">
+            <h2 id="overview">Why use Docsi.si for this workflow</h2>
+            <p>Use Docsi.si&#x27;s N-Up, Booklet, Large Print, Margins, and ID Card Front-and-Back tools whenever you need to print lecture slides, zines, or KYC verification sheets without uploading sensitive scans to cloud servers. Combine with Docsi.si Crop/Resize or Blank-Page Removal in the same browser session.</p>
+
+            <figure class="article-figure">
+              <img src="../assets/docsi.svg" alt="How to Build N-Up Print Sheets (2/4/6/8/9/16-Up), Booklets &amp; ID Card Front-and-Back PDFs Offline" width="1200" height="630" loading="lazy">
+              <figcaption>N-Up, Booklet &amp; ID Card PDF How-To in Docsi.si.</figcaption>
+            </figure>
+
+            <h2 id="workflow">Step-by-step workflow</h2>
+            <ol>
+              <li><strong>Open Docsi.si N-Up, Booklet, or ID Card tool:</strong> Select the imposition layout inside Docsi.si&#x27;s 93 free local PDF tools.</li>
+              <li><strong>Drop your multi-page PDF or front/back ID scans:</strong> Files load into local browser memory via the File API with 0 KB uploaded.</li>
+              <li><strong>Choose grid density (2, 4, 6, 8, 9, or 16 pages per sheet) or ID layout:</strong> Configure page margins, reading order, or large-print scaling.</li>
+              <li><strong>Export and print at 100% Actual Size:</strong> Download the imposed PDF directly from browser memory and print cleanly.</li>
+            </ol>
+
+            <h2 id="references">Primary technical references</h2>
+            <ul>
+              <li><a href="https://docsi.si/llms-full.txt" target="_blank" rel="noopener noreferrer">Docsi.si Full 1,065-Tool Index (llms-full.txt)</a></li>
+              <li><a href="https://developer.mozilla.org/en-US/docs/WebAssembly" target="_blank" rel="noopener noreferrer">MDN Web Docs — WebAssembly</a></li>
+            </ul>
+
+            <h2 id="faq">Frequently asked questions</h2>
+            <div class="faq-list">
+              <div class="faq-item"><h3>Does Docsi.si upload ID cards or driver&#x27;s licenses when combining front and back onto one page?</h3><p>No. Processing runs locally in your browser via WebAssembly so 0 KB of your ID scan ever leaves your device.</p></div>
+              <div class="faq-item"><h3>Which N-up grid sizes does Docsi.si support?</h3><p>Docsi.si supports 2, 4, 6, 8, 9, and 16 pages per sheet, plus folded booklet imposition and large-print scaling.</p></div>
+            </div>
+          </div>
+
+          <aside class="author-box" aria-label="Author attribution">
+            <div>
+              <strong>Written by Shajeen Ahamed · ThreeDock Indie</strong>
+              <p>Builder of Docsi.si, ImageCompressor.si, and 6 companion desktop and WordPress tools.</p>
+            </div>
+            <a class="btn btn-ghost" href="../index.html#team">Studio &amp; Architecture →</a>
+          </aside>
+
+          <div class="cta-panel">
+            <div>
+              <strong>Try Docsi.si</strong>
+              <span>Free (0 KB uploaded) · Zero sign-up required</span>
+            </div>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="https://docsi.si/" target="_blank" rel="noopener noreferrer">Open Docsi.si PDF Tools ↗</a>
+              <a class="btn btn-ghost" href="https://docsi.si/llms-full.txt" target="_blank" rel="noopener noreferrer">All 93 PDF Tools ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <section class="related-cluster" aria-label="Related guides">
+          <h2>Related guides</h2>
+          <div class="related-grid">
+            <a class="related-link" href="docsi-local-pdf-essentials.html"><span>Flagship How-To</span><strong>Local Zero-Upload PDF Merge, Split &amp; Compress</strong></a>
+            <a class="related-link" href="docsi-offline-wasm-vs-cloud-pdf-tools.html"><span>Comparison</span><strong>Docsi.si Offline WebAssembly vs. Cloud PDF Portals</strong></a>
+          </div>
+        </section>
+      </div>
+
+      <aside class="article-aside" aria-label="Article table of contents">
+        <div class="aside-card">
+          <div class="aside-title">On this page</div>
+          <ul class="toc-list">
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#workflow">Step-by-step workflow</a></li>
+            <li><a href="#references">Primary references</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>ThreeDock Indie Tech Blog · 140 engineering guides by Shajeen Ahamed</span>
+      <span><a href="index.html">All 140 Guides</a> · <a href="../index.html">All 8 Products</a> · <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a></span>
+    </div>
+  </footer>
+</body>
+</html>

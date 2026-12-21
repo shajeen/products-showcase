@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Install and Use ByteSweep CLI (bsweep) on Mac, Linux, Windows &amp; Remote SSH Servers · ByteSweep Pro | ThreeDock Tech Blog</title>
+  <meta name="description" content="Install the free bsweep CLI on macOS, Linux, Unix, or Windows to inspect System Data, run dry-run disk audits, and clean remote SSH servers with 7-day Undo safety.">
+  <meta name="author" content="Shajeen Ahamed">
+  <link rel="canonical" href="https://shajeen.github.io/products-showcase/blog/bytesweep-cli-terminal-ssh-cleanup-howto.html">
+  <link rel="alternate" type="text/plain" title="LLM Documentation" href="../llms.txt">
+  <link rel="alternate" type="text/plain" title="LLM Full Reference" href="../llms-full.txt">
+  <meta property="og:title" content="How to Install and Use ByteSweep CLI (bsweep) on Mac, Linux, Windows &amp; Remote SSH Servers">
+  <meta property="og:description" content="Install the free bsweep CLI on macOS, Linux, Unix, or Windows to inspect System Data, run dry-run disk audits, and clean remote SSH servers with 7-day Undo safety.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ThreeDock Indie Tech Blog">
+  <meta property="og:url" content="https://shajeen.github.io/products-showcase/blog/bytesweep-cli-terminal-ssh-cleanup-howto.html">
+  <meta property="og:image" content="https://shajeen.github.io/products-showcase/assets/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Install and Use ByteSweep CLI (bsweep) on Mac, Linux, Windows &amp; Remote SSH Servers">
+  <meta name="twitter:description" content="Install the free bsweep CLI on macOS, Linux, Unix, or Windows to inspect System Data, run dry-run disk audits, and clean remote SSH servers with 7-day Undo safety.">
+  <meta name="twitter:image" content="https://shajeen.github.io/products-showcase/assets/og-cover.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Source+Sans+3:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "How to Install and Use ByteSweep CLI (bsweep) on Mac, Linux, Windows & Remote SSH Servers",
+      "description": "Install the free bsweep CLI on macOS, Linux, Unix, or Windows to inspect System Data, run dry-run disk audits, and clean remote SSH servers with 7-day Undo safety.",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "url": "https://shajeen.github.io/products-showcase/blog/bytesweep-cli-terminal-ssh-cleanup-howto.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://shajeen.github.io/products-showcase/blog/bytesweep-cli-terminal-ssh-cleanup-howto.html"
+      },
+      "image": "https://shajeen.github.io/products-showcase/assets/og-cover.png",
+      "author": {
+        "@type": "Person",
+        "name": "Shajeen Ahamed",
+        "url": "https://shajeen.github.io/products-showcase/#team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ThreeDock Indie",
+        "url": "https://shajeen.github.io/products-showcase/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://shajeen.github.io/products-showcase/assets/apple-touch-icon.png"
+        }
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to Install and Use ByteSweep CLI (bsweep) on Mac, Linux, Windows & Remote SSH Servers",
+      "description": "Install the free bsweep CLI on macOS, Linux, Unix, or Windows to inspect System Data, run dry-run disk audits, and clean remote SSH servers with 7-day Undo safety.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Install bsweep on macOS, Linux, Unix, or Windows",
+          "text": "Run curl -fsSL https://bytesweep.app/install-cli.sh | sudo sh on macOS/Linux/Unix, or use the official PowerShell installer on Windows."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Verify the binary and run a read-only dry-run scan",
+          "text": "Check bsweep --version and run a read-only scan to inspect disk usage by 3-bay category before touching any files."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Diagnose sudden disk spikes with bsweep why",
+          "text": "Pinpoint whether Xcode DerivedData, Docker BuildKit, apt/dnf caches, old Snap revisions, or systemd journals caused the spike."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Clean safe reproducible caches with 7-day Undo",
+          "text": "Clear Bay 1 safe caches locally while keeping persistent database volumes, photos, and documents untouched."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Connect remote Linux & Unix servers over your own SSH",
+          "text": "Install bsweep on remote VPS/build nodes and inspect remote server disk health alongside your local workstation over SSH."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shajeen.github.io/products-showcase/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tech Blog",
+          "item": "https://shajeen.github.io/products-showcase/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ByteSweep Pro",
+          "item": "https://shajeen.github.io/products-showcase/blog/index.html?product=bytesweep"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "ByteSweep CLI (bsweep) How-To",
+          "item": "https://shajeen.github.io/products-showcase/blog/bytesweep-cli-terminal-ssh-cleanup-howto.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is ByteSweep CLI (bsweep) really free on servers and workstations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. ByteSweep CLI (bsweep) is completely free on macOS, Windows, Linux, and Unix with no license key required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can bsweep clean remote Linux VPS or CI build servers safely?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Once installed on your remote server, ByteSweep connects over your own SSH credentials so you can audit logs, package caches (apt, dnf, Snap), and run Undo-backed cleans."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is bsweep safer than running rm -rf or docker system prune --volumes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "bsweep separates reproducible caches from persistent volumes and user data, supports read-only dry-run inspection first, and keeps 7-day same-disk restore points where supported."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">T</span>
+        <span>ThreeDock Tech Blog</span>
+        <span class="brand-sub">ByteSweep Pro How-To</span>
+      </a>
+      <nav class="header-nav" aria-label="Blog navigation">
+        <a href="../index.html">Showcase (8)</a>
+        <a href="index.html">All Guides (128)</a>
+        <a href="index.html?product=bytesweep">ByteSweep Pro</a>
+        <a class="nav-cta" href="https://bytesweep.app/download.html" target="_blank" rel="noopener noreferrer">Get ByteSweep &amp; CLI ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a> /
+      <a href="index.html">Tech Blog</a> /
+      <a href="index.html?product=bytesweep">ByteSweep Pro</a> /
+      <span>ByteSweep CLI (bsweep) How-To</span>
+    </nav>
+
+    <div class="article-layout">
+      <div>
+        <article class="article-card">
+          <header class="article-header">
+            <h1>How to Install and Use ByteSweep CLI (bsweep) on Mac, Linux, Windows &amp; Remote SSH Servers</h1>
+            <p class="lead">Install the free bsweep CLI on macOS, Linux, Unix, or Windows to inspect System Data, run dry-run disk audits, and clean remote SSH servers with 7-day Undo safety.</p>
+            <div class="byline-bar">
+              <span class="cat-pill">ByteSweep CLI (bsweep) · Terminal &amp; SSH How-To</span>
+              <span class="plat-tag">macOS, Linux, Unix &amp; Windows (Free CLI) · 7 min read</span>
+              <span>By <strong>Shajeen Ahamed</strong> · <a href="../index.html#team">ThreeDock Indie</a></span>
+              <span>Published <time datetime="2026-12-21">Dec 21, 2026</time></span>
+            </div>
+          </header>
+
+          <section class="tldr-box" aria-label="Direct answer summary">
+            <span class="tldr-label">Direct Answer · Summary</span>
+            <p><strong>ByteSweep Pro</strong>: Install the free bsweep CLI on macOS, Linux, Unix, or Windows to inspect System Data, run dry-run disk audits, and clean remote SSH servers with 7-day Undo safety. (ByteSweep CLI (bsweep) is 100% free on every machine with no license needed).</p>
+          </section>
+
+          <div class="fact-strip">
+            <div class="fact-box"><span>Tool</span><strong>ByteSweep Pro</strong></div>
+            <div class="fact-box"><span>Platforms</span><strong>macOS, Linux, Unix &amp; Windows (Free CLI)</strong></div>
+            <div class="fact-box"><span>Pricing</span><strong>Free CLI ($15 GUI)</strong></div>
+            <div class="fact-box"><span>Schema</span><strong>HowTo + FAQPage</strong></div>
+          </div>
+
+          <div class="article-body">
+<h2 id="problem">Why terminal and SSH server disk cleanup usually goes wrong</h2>
+            <p>When a remote Ubuntu VPS, CI build runner, or headless Mac mini hits 98% disk usage, you do not have a GUI disk treemap. Most engineers fall back to chaining <code>du -sh /*</code>, guessing inside <code>/var/log</code>, or running aggressive <code>rm -rf</code> and <code>docker system prune -a</code> commands over SSH—one typo or unguarded volume prune away from wiping an active Postgres database or production logs.</p>
+            <p><strong>ByteSweep CLI (<code>bsweep</code>)</strong> solves this directly in the terminal. It is completely free on macOS, Windows, Linux, and Unix with no license needed, bringing ByteSweep's 3-bay safe classification and Undo-backed cleanup to local shells and remote SSH hosts.</p>
+
+            <figure class="article-figure">
+              <img src="../assets/bytesweep.webp" alt="ByteSweep Pro and bsweep CLI disk analysis, 3-bay safe triage, and SSH server monitoring" width="1200" height="720" loading="lazy">
+              <figcaption>ByteSweep CLI (bsweep) pairs with ByteSweep Pro to audit local workstations and remote Linux/Unix servers over your own SSH credentials.</figcaption>
+            </figure>
+
+            <h2 id="install">How to install <code>bsweep</code> on macOS, Linux, Unix &amp; Windows</h2>
+            <p>Install the standalone <code>bsweep</code> binary in one command. No ByteSweep Pro account or desktop GUI is required on headless servers:</p>
+<pre><code># macOS, Linux &amp; Unix (one-line official installer)
+curl -fsSL https://bytesweep.app/install-cli.sh | sudo sh
+
+# Optional: install the macOS Desktop GUI + CLI together via Homebrew
+brew install --cask bytesweep
+
+# Verify installation
+bsweep --help</code></pre>
+            <p>On <strong>Windows 10/11</strong>, ByteSweep provides a PowerShell CLI installer alongside the desktop app so your workflow stays consistent across local PowerShell, WSL2, macOS Terminal, and Linux SSH sessions.</p>
+
+            <h2 id="workflow">Step-by-step <code>bsweep</code> CLI workflow</h2>
+            <ol>
+              <li><strong>Run a read-only diagnostic first:</strong> Use <code>bsweep why</code> or a dry-run scan (<code>bsweep scan --developer --dry-run</code>) to see what grew recently without modifying a single file on disk.</li>
+              <li><strong>Inspect Bay 1 (Safe to Clear) vs. Bay 2 (Review First):</strong> Confirm that reproducible package caches (<code>apt</code>, <code>dnf</code>, Homebrew, npm/pnpm, Xcode <code>DerivedData</code>, Docker BuildKit layers) are separated from downloads, backups, and database volumes.</li>
+              <li><strong>Clean reproducible clutter cleanly:</strong> Apply cleanup to Bay 1 items while keeping Bay 3 (OS files, photos, documents, active app data) protected by default.</li>
+              <li><strong>Keep 7-day same-disk restore points active:</strong> Where supported on macOS, Windows, and Linux filesystems, cleaned items move to a 7-day restore net so a mistaken cache clear can be rolled back rather than lost forever.</li>
+            </ol>
+
+            <h2 id="ssh">Monitoring &amp; cleaning remote Linux &amp; Unix servers over SSH</h2>
+            <p>Once <code>bsweep</code> is installed on your remote Linux or Unix servers, ByteSweep Pro connects over your existing SSH credentials—no proprietary cloud daemon or third-party telemetry relay required. You can view remote server disk health right alongside your local workstation, inspect old systemd journals, <code>apt</code>/<code>dnf</code> package caches, and stale Snap revisions, and execute Undo-backed cleans cleanly.</p>
+            <div class="table-wrap">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Linux / macOS Target</th>
+                    <th>Raw Shell Risk</th>
+                    <th>How <code>bsweep</code> Handles It</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong><code>apt</code> / <code>dnf</code> &amp; Snap revisions</strong></td>
+                    <td>Forgetting pinned packages or active mounts</td>
+                    <td>Targets only obsolete package tarballs &amp; disabled Snap revisions</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Docker BuildKit vs. Volumes</strong></td>
+                    <td><code>--volumes</code> destroys local DB state</td>
+                    <td>Separates reproducible build cache from persistent DB volumes</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Xcode / Homebrew / npm</strong></td>
+                    <td>Blind <code>rm -rf</code> breaks active toolchains</td>
+                    <td>Attributes gigabytes by SDK/project with 7-day restore</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Systemd journals &amp; old logs</strong></td>
+                    <td>Deleting live open file descriptors</td>
+                    <td>Inspects and trims rotated/old logs cleanly</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h2 id="triage">What <code>bsweep</code> cleans vs. protects by default</h2>
+            <ul>
+              <li><strong>Safe to clear:</strong> Expired build caches, package manager tarballs, rotated system logs, temporary update leftovers, and OS cache clutter.</li>
+              <li><strong>Review first:</strong> Large downloads, old mobile device backups, obsolete Ollama/LM Studio model quantizations, and content-hashed duplicates.</li>
+              <li><strong>Always protected:</strong> Active Docker named volumes, SSH keys, databases, photos, source repositories, and user documents.</li>
+            </ul>
+
+            <h2 id="limits">Trade-offs &amp; safety limits</h2>
+            <div class="limits-box">
+              <strong>Verified constraints &amp; honest fit</strong>
+              <ul>
+                <li><strong>Free CLI vs. paid Desktop GUI:</strong> <code>bsweep</code> CLI is free on every machine with no license needed; if you want visual treemaps, sunbursts, duplicate photo comparison, and Wi-Fi device transfer in the desktop GUI, ByteSweep Pro is $15 once (reg. $29.99).</li>
+                <li><strong>Root-owned system caches:</strong> Cleaning system-wide <code>/var/cache</code> or <code>/var/log</code> paths on Linux requires <code>sudo</code> privileges just like native <code>apt</code> or <code>journalctl</code>.</li>
+              </ul>
+            </div>
+
+            <h2 id="references">Primary technical references</h2>
+            <ul>
+              <li><a href="https://bytesweep.app/download.html" target="_blank" rel="noopener noreferrer">ByteSweep Pro Official Download &amp; CLI Page</a></li>
+              <li><a href="https://bytesweep.app/llms-full.txt" target="_blank" rel="noopener noreferrer">ByteSweep Full Technical Documentation (llms-full.txt)</a></li>
+              <li><a href="https://support.apple.com/en-us/102624" target="_blank" rel="noopener noreferrer">Apple Support — APFS storage &amp; purgeable space</a></li>
+              <li><a href="https://manpages.ubuntu.com/manpages/noble/man1/journalctl.1.html" target="_blank" rel="noopener noreferrer">Ubuntu Manpages — systemd journalctl log retention</a></li>
+            </ul>
+
+            <h2 id="faq">Frequently asked questions</h2>
+            <div class="faq-list">
+              <div class="faq-item"><h3>Is ByteSweep CLI (bsweep) really free on servers and workstations?</h3><p>Yes. ByteSweep CLI (bsweep) is completely free on macOS, Windows, Linux, and Unix with no license key required.</p></div>
+              <div class="faq-item"><h3>Can bsweep clean remote Linux VPS or CI build servers safely?</h3><p>Yes. Once installed on your remote server, ByteSweep connects over your own SSH credentials so you can audit logs, package caches (apt, dnf, Snap), and run Undo-backed cleans.</p></div>
+              <div class="faq-item"><h3>How is bsweep safer than running rm -rf or docker system prune --volumes?</h3><p>bsweep separates reproducible caches from persistent volumes and user data, supports read-only dry-run inspection first, and keeps 7-day same-disk restore points where supported.</p></div>
+            </div>
+          </div>
+
+          <aside class="author-box" aria-label="Author attribution">
+            <div>
+              <strong>Written by Shajeen Ahamed · ThreeDock Indie</strong>
+              <p>Builder of ByteSweep Pro, Findow, Earmix, PaneStack, Toggleworks, Docsi.si, ImageCompressor.si, and Print My Year. Every how-to is documented directly from shipped releases.</p>
+            </div>
+            <a class="btn btn-ghost" href="../index.html#team">Studio &amp; Architecture →</a>
+          </aside>
+
+          <div class="cta-panel">
+            <div>
+              <strong>Try ByteSweep Pro</strong>
+              <span>ByteSweep CLI (bsweep) is 100% free on every machine with no license needed</span>
+            </div>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="https://bytesweep.app/download.html" target="_blank" rel="noopener noreferrer">Get ByteSweep &amp; CLI ↗</a>
+              <a class="btn btn-ghost" href="https://bytesweep.app/llms-full.txt" target="_blank" rel="noopener noreferrer">CLI &amp; App Docs ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <section class="related-cluster" aria-label="Related guides">
+          <h2>Related how-to &amp; comparison guides</h2>
+          <div class="related-grid">
+            <a class="related-link" href="bytesweep-macos-system-data-xcode-cleanup.html"><span>Flagship How-To</span><strong>macOS System Data &amp; Xcode Cleanup</strong></a>
+            <a class="related-link" href="bytesweep-vs-cleanmymac-daisydisk-windirstat.html"><span>Category Comparison</span><strong>ByteSweep Pro vs. CleanMyMac, DaisyDisk &amp; WinDirStat</strong></a>
+          </div>
+        </section>
+
+        <nav class="post-pager" aria-label="Adjacent guides">
+          <a class="pager-link" href="index.html?product=bytesweep"><span>← ByteSweep Pro Hub</span><strong>All ByteSweep Pro Guides</strong></a>
+        </nav>
+      </div>
+
+      <aside class="article-aside" aria-label="Article table of contents">
+        <div class="aside-card">
+          <div class="aside-title">On this page</div>
+          <ul class="toc-list">
+            <li><a href="#problem">Why terminal &amp; SSH disk cleanup is risky</a></li>
+            <li><a href="#install">Install bsweep on Mac, Linux &amp; Windows</a></li>
+            <li><a href="#workflow">Step-by-step bsweep CLI workflow</a></li>
+            <li><a href="#ssh">Monitoring &amp; cleaning remote SSH servers</a></li>
+            <li><a href="#triage">What bsweep cleans vs. protects</a></li>
+            <li><a href="#limits">Trade-offs &amp; safety limits</a></li>
+            <li><a href="#references">Primary technical references</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ul>
+        </div>
+        <div class="aside-card">
+          <div class="aside-title">Quick telemetry</div>
+          <div class="aside-spec">
+            <div class="aside-spec-row"><span>Code</span><strong>APP-01</strong></div>
+            <div class="aside-spec-row"><span>Price</span><strong>Free CLI ($15 GUI)</strong></div>
+            <div class="aside-spec-row"><span>Type</span><strong>How-To Guide</strong></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>ThreeDock Indie Tech Blog · 128 engineering guides by Shajeen Ahamed</span>
+      <span><a href="index.html">All 128 Guides</a> · <a href="../index.html">All 8 Products</a> · <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a></span>
+    </div>
+  </footer>
+</body>
+</html>

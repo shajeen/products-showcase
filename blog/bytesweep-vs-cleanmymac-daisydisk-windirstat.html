@@ -205,6 +205,12 @@ twq('config','rhtpd');
             <h2 id="problem">Why this problem keeps coming back</h2>
             <p>Disk tools usually split into two incomplete camps: visual disk mappers like DaisyDisk or WinDirStat that draw your folders but leave you guessing what is safe to delete with no undo, and maintenance suites like CleanMyMac or CCleaner that lock you to recurring yearly subscriptions or a single operating system.</p>
 
+            
+            <figure class="article-figure">
+              <img src="../assets/bytesweep.webp" alt="ByteSweep Pro cross-platform disk cleanup and 7-day restore net" width="1200" height="720" loading="lazy">
+              <figcaption>ByteSweep Pro cross-platform disk cleanup and 7-day restore net.</figcaption>
+            </figure>
+
             <h2 id="architecture">How ByteSweep Pro handles CleanMyMac &amp; DaisyDisk Comparison</h2>
             <p>ByteSweep Pro combines visual disk mapping, 3-bay safety classification (Safe to clear, Review first, Keep), duplicate detection, and system monitoring across macOS, Windows, and Linux—plus a free <code>bsweep</code> CLI—for a single $15 payment (reg. $29.99) with 7-day same-disk restore points.</p>
             <p>Under the hood, ByteSweep Pro avoids blind auto-deletion by indexing filesystem allocations into three explicit review tiers: Safe to clear (reproducible OS, Xcode, Docker BuildKit, Homebrew, and npm caches), Review first (downloads, phone backups, and content-hashed duplicates), and Keep (photos, apps, and documents). Deleted items on macOS, Windows, and Linux move to a same-disk restore point for 7 days unless an OS action explicitly warns otherwise. A free standalone CLI (<code>bsweep</code>) is included for terminal and SSH workflows.</p>
@@ -256,6 +262,15 @@ twq('config','rhtpd');
 
             <h2 id="pricing">Availability, trial &amp; pricing</h2>
             <p>Available now for macOS, Windows &amp; Linux. $15 once (50% off reg. $29.99 until Dec 31, 2026) (3-day full scan trial · 7-day Undo · 14-day refund).</p>
+
+            <h2 id="honest-fit">When to choose CleanMyMac, DaisyDisk, or WinDirStat instead</h2>
+            <p>A fair comparison should tell you when a competitor fits your machine better than ByteSweep Pro:</p>
+            <ul>
+              <li><strong>Pick CleanMyMac</strong> if you want a macOS-only assistant bundled inside an existing Setapp subscription and prefer its guided Smart Scan menu bar look.</li>
+              <li><strong>Pick DaisyDisk</strong> if you strictly want a $9.99 minimalist macOS sunburst map and prefer manually dragging folders into a collector without developer cache classification.</li>
+              <li><strong>Pick WinDirStat</strong> if you only need a free Windows open-source treemap for an occasional manual sweep and do not need Mac/Linux coverage or 7-day restore protection.</li>
+            </ul>
+            <p>For deeper 1v1 breakdowns, see <a href="bytesweep-vs-cleanmymac.html">ByteSweep Pro vs. CleanMyMac</a>, <a href="bytesweep-vs-daisydisk.html">ByteSweep Pro vs. DaisyDisk</a>, and <a href="bytesweep-vs-windirstat.html">ByteSweep Pro vs. WinDirStat</a>. Primary docs: <a href="https://support.apple.com/en-us/102624" target="_blank" rel="noopener noreferrer">Apple APFS storage guide</a>, <a href="https://macpaw.com/cleanmymac" target="_blank" rel="noopener noreferrer">CleanMyMac</a>, <a href="https://daisydiskapp.com/" target="_blank" rel="noopener noreferrer">DaisyDisk</a>, and <a href="https://windirstat.net/" target="_blank" rel="noopener noreferrer">WinDirStat</a>.</p>
 
             <h2 id="faq">Frequently asked questions</h2>
             <div class="faq-list">

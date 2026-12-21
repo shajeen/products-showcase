@@ -205,6 +205,12 @@ twq('config','rhtpd');
             <h2 id="problem">Why this problem keeps coming back</h2>
             <p>Most top-ranking free PDF websites upload your tax returns, signed leases, or IDs to remote servers—and then throttle you after two files unless you buy a monthly subscription.</p>
 
+            
+            <figure class="article-figure">
+              <img src="../assets/docsi.svg" alt="Docsi.si local-first WebAssembly PDF and browser utility diagram" width="1200" height="720" loading="lazy">
+              <figcaption>Docsi.si local-first WebAssembly PDF and browser utility diagram.</figcaption>
+            </figure>
+
             <h2 id="architecture">How Docsi.si handles Offline WebAssembly vs. Cloud PDFs</h2>
             <p>Docsi.si runs all 93 PDF utilities (plus 972 other document, media, and dev tools) locally inside your browser tab using WebAssembly. Files never leave your device (<code>0 KB</code> uploaded), work offline once loaded, and carry zero watermarks or accounts.</p>
             <p>Docsi.si compiles 1,065 PDF, document, media, developer, and calculator utilities into client-side WebAssembly modules. When you drop a sensitive contract, passport scan, or dataset into the browser tab, local magic-byte inspection selects matching tools without sending a single byte over the network. Once cached, PDF merging, splitting, signing, N-up imposition, and local OCR operate even with Wi-Fi switched off.</p>
@@ -256,6 +262,14 @@ twq('config','rhtpd');
 
             <h2 id="pricing">Availability, trial &amp; pricing</h2>
             <p>Available now for Web Browser (Offline WebAssembly). 100% Free · Zero sign-up · Zero watermarks (Unlimited free access · Works offline after initial load).</p>
+
+            <h2 id="honest-fit">When to choose iLovePDF, Smallpdf, or Adobe Acrobat instead</h2>
+            <ul>
+              <li><strong>Pick iLovePDF</strong> if you need cloud team seats or server-side processing for massive 500 MB+ architectural PDFs that exceed browser tab RAM.</li>
+              <li><strong>Pick Smallpdf</strong> if you want hosted multi-party e-sign email invitations with a vendor-managed cloud audit trail.</li>
+              <li><strong>Pick Adobe Acrobat Pro</strong> if you work in print pre-press requiring CMYK/PDF-X-4 separation or enterprise Bates numbering.</li>
+            </ul>
+            <p>Read our dedicated 1v1 comparisons: <a href="docsi-vs-ilovepdf.html">Docsi.si vs. iLovePDF</a>, <a href="docsi-vs-smallpdf.html">Docsi.si vs. Smallpdf</a>, and <a href="docsi-vs-adobe-acrobat.html">Docsi.si vs. Adobe Acrobat Pro</a>. Technical standards: <a href="https://developer.mozilla.org/en-US/docs/WebAssembly" target="_blank" rel="noopener noreferrer">MDN WebAssembly</a> and <a href="https://developer.mozilla.org/en-US/docs/Web/API/File_API" target="_blank" rel="noopener noreferrer">MDN File API</a>.</p>
 
             <h2 id="faq">Frequently asked questions</h2>
             <div class="faq-list">

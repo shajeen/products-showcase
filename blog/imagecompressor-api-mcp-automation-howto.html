@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Automate Image Compression With ImageCompressor.si REST API, SDKs &amp; MCP Server · ImageCompressor.si | ThreeDock Tech Blog</title>
+  <meta name="description" content="Compress images to exact byte caps, convert HEIC/AVIF/WebP via REST API, run the Website Optimizer audit, and connect AI coding agents via ImageCompressor.si&#x27;s HTTP MCP server.">
+  <meta name="author" content="Shajeen Ahamed">
+  <link rel="canonical" href="https://shajeen.github.io/products-showcase/blog/imagecompressor-api-mcp-automation-howto.html">
+  <link rel="alternate" type="text/plain" title="LLM Documentation" href="../llms.txt">
+  <link rel="alternate" type="text/plain" title="LLM Full Reference" href="../llms-full.txt">
+  <meta property="og:title" content="How to Automate Image Compression With ImageCompressor.si REST API, SDKs &amp; MCP Server">
+  <meta property="og:description" content="Compress images to exact byte caps, convert HEIC/AVIF/WebP via REST API, run the Website Optimizer audit, and connect AI coding agents via ImageCompressor.si&#x27;s HTTP MCP server.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ThreeDock Indie Tech Blog">
+  <meta property="og:url" content="https://shajeen.github.io/products-showcase/blog/imagecompressor-api-mcp-automation-howto.html">
+  <meta property="og:image" content="https://shajeen.github.io/products-showcase/assets/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Automate Image Compression With ImageCompressor.si REST API, SDKs &amp; MCP Server">
+  <meta name="twitter:description" content="Compress images to exact byte caps, convert HEIC/AVIF/WebP via REST API, run the Website Optimizer audit, and connect AI coding agents via ImageCompressor.si&#x27;s HTTP MCP server.">
+  <meta name="twitter:image" content="https://shajeen.github.io/products-showcase/assets/og-cover.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Source+Sans+3:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "How to Automate Image Compression With ImageCompressor.si REST API, SDKs & MCP Server",
+      "description": "Compress images to exact byte caps, convert HEIC/AVIF/WebP via REST API, run the Website Optimizer audit, and connect AI coding agents via ImageCompressor.si's HTTP MCP server.",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "url": "https://shajeen.github.io/products-showcase/blog/imagecompressor-api-mcp-automation-howto.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://shajeen.github.io/products-showcase/blog/imagecompressor-api-mcp-automation-howto.html"
+      },
+      "image": "https://shajeen.github.io/products-showcase/assets/og-cover.png",
+      "author": {
+        "@type": "Person",
+        "name": "Shajeen Ahamed",
+        "url": "https://shajeen.github.io/products-showcase/#team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ThreeDock Indie",
+        "url": "https://shajeen.github.io/products-showcase/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://shajeen.github.io/products-showcase/assets/apple-touch-icon.png"
+        }
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to Automate Image Compression With ImageCompressor.si REST API, SDKs & MCP Server",
+      "description": "Compress images to exact byte caps, convert HEIC/AVIF/WebP via REST API, run the Website Optimizer audit, and connect AI coding agents via ImageCompressor.si's HTTP MCP server.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Audit your live site assets first with Website Optimizer",
+          "text": "Crawl a URL, sitemap, or page list (up to 5 pages free) to download a ZIP of optimized replacements and a path map."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Call the OpenAPI REST endpoint with exact target_bytes",
+          "text": "Send images to POST /api/v1/compress?format=webp&target_bytes=100000 to enforce strict KB ceilings in CI/CD."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Use the dependency-free TypeScript or Python SDK",
+          "text": "Integrate compression and HEIC/AVIF/WebP conversion directly into upload pipelines without native binary build errors."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Connect the HTTP MCP Server to your AI coding agent",
+          "text": "Expose ImageCompressor.si compression and conversion tools directly to Claude, Cursor, or Antigravity via MCP."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Verify EXIF stripping and auto-delete privacy guarantees",
+          "text": "Confirm metadata is stripped cleanly and generated outputs auto-delete from EU servers within 1 hour."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shajeen.github.io/products-showcase/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tech Blog",
+          "item": "https://shajeen.github.io/products-showcase/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ImageCompressor.si",
+          "item": "https://shajeen.github.io/products-showcase/blog/index.html?product=imagecompressor"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "REST API, SDK & MCP Automation How-To",
+          "item": "https://shajeen.github.io/products-showcase/blog/imagecompressor-api-mcp-automation-howto.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What makes ImageCompressor.si's API different from TinyPNG's API?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ImageCompressor.si supports exact byte-ceiling parameters (target_bytes=100000), 100+ formats including HEIC/PSD/AVIF, dependency-free TypeScript/Python SDKs, signed webhooks, and an HTTP MCP server for AI agents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the Website Optimizer work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Give it a URL, sitemap, or page list (up to 5 pages free per scan) and it crawls your images, compresses them, and packages replacements into a downloadable ZIP with a path map."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long are uploaded files kept on ImageCompressor.si servers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Transfers use encrypted connections to EU servers; original files are not retained and generated outputs auto-delete within 1 hour."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">T</span>
+        <span>ThreeDock Tech Blog</span>
+        <span class="brand-sub">ImageCompressor.si How-To</span>
+      </a>
+      <nav class="header-nav" aria-label="Blog navigation">
+        <a href="../index.html">Showcase (8)</a>
+        <a href="index.html">All Guides (128)</a>
+        <a href="index.html?product=imagecompressor">ImageCompressor.si</a>
+        <a class="nav-cta" href="https://imagecompressor.si/developers" target="_blank" rel="noopener noreferrer">API &amp; MCP Docs ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a> /
+      <a href="index.html">Tech Blog</a> /
+      <a href="index.html?product=imagecompressor">ImageCompressor.si</a> /
+      <span>REST API, SDK &amp; MCP Automation How-To</span>
+    </nav>
+
+    <div class="article-layout">
+      <div>
+        <article class="article-card">
+          <header class="article-header">
+            <h1>How to Automate Image Compression With ImageCompressor.si REST API, SDKs &amp; MCP Server</h1>
+            <p class="lead">Compress images to exact byte caps, convert HEIC/AVIF/WebP via REST API, run the Website Optimizer audit, and connect AI coding agents via ImageCompressor.si&#x27;s HTTP MCP server.</p>
+            <div class="byline-bar">
+              <span class="cat-pill">ImageCompressor.si · API &amp; MCP How-To</span>
+              <span class="plat-tag">Web UI + REST API, TypeScript/Python SDK, CLI &amp; HTTP MCP Server · 7 min read</span>
+              <span>By <strong>Shajeen Ahamed</strong> · <a href="../index.html#team">ThreeDock Indie</a></span>
+              <span>Published <time datetime="2026-12-21">Dec 21, 2026</time></span>
+            </div>
+          </header>
+
+          <section class="tldr-box" aria-label="Direct answer summary">
+            <span class="tldr-label">Direct Answer · Summary</span>
+            <p><strong>ImageCompressor.si</strong>: Compress images to exact byte caps, convert HEIC/AVIF/WebP via REST API, run the Website Optimizer audit, and connect AI coding agents via ImageCompressor.si&#x27;s HTTP MCP server. (Free web suite (up to 20 images/20 MB each) + Developer REST API &amp; MCP plans).</p>
+          </section>
+
+          <div class="fact-strip">
+            <div class="fact-box"><span>Tool</span><strong>ImageCompressor.si</strong></div>
+            <div class="fact-box"><span>Platforms</span><strong>Web UI + REST API, TypeScript/Python SDK, CLI &amp; HTTP MCP Server</strong></div>
+            <div class="fact-box"><span>Pricing</span><strong>Free Web + API/MCP</strong></div>
+            <div class="fact-box"><span>Schema</span><strong>HowTo + FAQPage</strong></div>
+          </div>
+
+          <div class="article-body">
+<h2 id="problem">Why shipping unoptimized images breaks Core Web Vitals and CI budgets</h2>
+            <p>Designers drop 4 MB PNGs and iPhone <code>.heic</code> photos straight into <code>public/assets/</code>, blowing up Largest Contentful Paint (LCP) and mobile data bills. Fixing it manually in a browser one file at a time doesn't scale, while compiling native <code>sharp</code>/<code>libvips</code> bindings inside Docker CI runners frequently breaks across Alpine, ARM64, and serverless environments.</p>
+            <p><strong>ImageCompressor.si</strong> gives teams both a free 287-tool browser suite and a zero-dependency developer platform: an OpenAPI REST endpoint with exact <code>target_bytes</code> enforcement, TypeScript &amp; Python SDKs, a <strong>Website Optimizer</strong> crawler, and an <strong>HTTP MCP server</strong> for AI coding agents.</p>
+
+            <figure class="article-figure">
+              <img src="../assets/imagecompressor.svg" alt="ImageCompressor.si REST API, TypeScript/Python SDKs, Website Optimizer, and HTTP MCP server" width="1200" height="630" loading="lazy">
+              <figcaption>ImageCompressor.si pairs a free 287-tool browser UI with an OpenAPI REST endpoint, dependency-free SDKs, Website Optimizer, and HTTP MCP server.</figcaption>
+            </figure>
+
+            <h2 id="workflow">Step-by-step: Automate compression across site, CI, and AI agents</h2>
+            <ol>
+              <li><strong>Audit an existing site in 60 seconds:</strong> Open <a href="https://imagecompressor.si/website-optimizer" target="_blank" rel="noopener noreferrer">Website Optimizer</a>, paste your URL, XML sitemap, or page list (up to <code>5 pages</code> free per scan), and download a ZIP containing compressed replacements plus a path map.</li>
+              <li><strong>Call the REST API for exact byte ceilings:</strong> Use <code>POST /api/v1/compress</code> with <code>format=webp</code> (or <code>avif</code>/<code>jpeg</code>) and <code>target_bytes=100000</code> whenever user-uploaded avatars, product photos, or portal submissions must stay strictly under a hard KB cap.</li>
+              <li><strong>Wire the dependency-free SDK or CLI:</strong> Drop the TypeScript or Python SDK into your backend or GitHub Actions workflow without compiling C++ image libraries, or use signed webhooks for multi-step pipelines.</li>
+              <li><strong>Connect the HTTP MCP Server:</strong> Register ImageCompressor.si's HTTP MCP endpoint in your AI coding assistant so agents can convert, resize, strip EXIF metadata, and compress repo assets autonomously.</li>
+            </ol>
+
+            <h2 id="examples">REST API &amp; exact-byte pipeline examples</h2>
+<pre><code># Compress and convert an upload to WebP strictly under 100 KB (100,000 bytes)
+curl -X POST "https://imagecompressor.si/api/v1/compress?format=webp&amp;target_bytes=100000"   -H "Authorization: Bearer YOUR_API_KEY"   -F "file=@hero-banner.png"   -o hero-banner.webp
+
+# Batch exam/ID preset or format conversion (HEIC/PSD/RAW -&gt; AVIF/WebP/JPEG)
+# Full OpenAPI schema, TypeScript/Python SDKs &amp; MCP config:
+# https://imagecompressor.si/developers</code></pre>
+
+            <h2 id="capabilities">What the 287-tool platform covers</h2>
+            <div class="table-wrap">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Suite</th>
+                    <th>Tool Count</th>
+                    <th>Key Workflows</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Exact File-Size Targeting</strong></td>
+                    <td><code>39+</code> tools</td>
+                    <td>Hard caps: 20 KB, 50 KB, 100 KB, 150 KB, 200 KB, 500 KB, 1 MB, 2 MB, DPI &amp; min-KB inflation</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Format Conversion</strong></td>
+                    <td><code>68+</code> tools</td>
+                    <td>100+ formats: HEIC/RAW/PSD/PDF ↔ JPG/PNG/WebP/AVIF, HTML to PNG, PNG → ICO, Base64</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Edit, Crop &amp; Exam Presets</strong></td>
+                    <td><code>51+</code> tools</td>
+                    <td>EXIF strip, redaction, QR/Wi-Fi QR, Passport/ID, UPSC, IBPS, NEET UG, RRB, FPSC, BPSC</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h2 id="limits">Privacy, retention &amp; tier limits</h2>
+            <div class="limits-box">
+              <strong>Verified constraints &amp; honest fit</strong>
+              <ul>
+                <li><strong>EU auto-delete privacy:</strong> Transfers use encrypted connections to EU servers; original files are never retained and generated outputs auto-delete within <code>1 hour</code>.</li>
+                <li><strong>Free web batch limits:</strong> The zero-signup web suite processes up to <code>20 images (20 MB each)</code> per batch; camera <code>RAW</code> and larger Website Optimizer crawls (&gt;5 pages) use Pro/API plans.</li>
+              </ul>
+            </div>
+
+            <h2 id="references">Primary technical references</h2>
+            <ul>
+              <li><a href="https://imagecompressor.si/developers" target="_blank" rel="noopener noreferrer">ImageCompressor.si Developer API &amp; MCP Documentation</a></li>
+              <li><a href="https://imagecompressor.si/website-optimizer" target="_blank" rel="noopener noreferrer">ImageCompressor.si Website Optimizer</a></li>
+              <li><a href="https://imagecompressor.si/llms-full.txt" target="_blank" rel="noopener noreferrer">ImageCompressor.si Full 287-Tool Reference (llms-full.txt)</a></li>
+              <li><a href="https://web.dev/articles/choose-the-right-image-format" target="_blank" rel="noopener noreferrer">web.dev — Choosing the right image format (AVIF vs. WebP)</a></li>
+            </ul>
+
+            <h2 id="faq">Frequently asked questions</h2>
+            <div class="faq-list">
+              <div class="faq-item"><h3>What makes ImageCompressor.si's API different from TinyPNG's API?</h3><p>ImageCompressor.si supports exact byte-ceiling parameters (target_bytes=100000), 100+ formats including HEIC/PSD/AVIF, dependency-free TypeScript/Python SDKs, signed webhooks, and an HTTP MCP server for AI agents.</p></div>
+              <div class="faq-item"><h3>How does the Website Optimizer work?</h3><p>Give it a URL, sitemap, or page list (up to 5 pages free per scan) and it crawls your images, compresses them, and packages replacements into a downloadable ZIP with a path map.</p></div>
+              <div class="faq-item"><h3>How long are uploaded files kept on ImageCompressor.si servers?</h3><p>Transfers use encrypted connections to EU servers; original files are not retained and generated outputs auto-delete within 1 hour.</p></div>
+            </div>
+          </div>
+
+          <aside class="author-box" aria-label="Author attribution">
+            <div>
+              <strong>Written by Shajeen Ahamed · ThreeDock Indie</strong>
+              <p>Builder of ByteSweep Pro, Findow, Earmix, PaneStack, Toggleworks, Docsi.si, ImageCompressor.si, and Print My Year. Every how-to is documented directly from shipped releases.</p>
+            </div>
+            <a class="btn btn-ghost" href="../index.html#team">Studio &amp; Architecture →</a>
+          </aside>
+
+          <div class="cta-panel">
+            <div>
+              <strong>Try ImageCompressor.si</strong>
+              <span>Free web suite (up to 20 images/20 MB each) + Developer REST API &amp; MCP plans</span>
+            </div>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="https://imagecompressor.si/developers" target="_blank" rel="noopener noreferrer">API &amp; MCP Docs ↗</a>
+              <a class="btn btn-ghost" href="https://imagecompressor.si/website-optimizer" target="_blank" rel="noopener noreferrer">Website Optimizer ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <section class="related-cluster" aria-label="Related guides">
+          <h2>Related how-to &amp; comparison guides</h2>
+          <div class="related-grid">
+            <a class="related-link" href="imagecompressor-govt-exam-photo-kb-guide.html"><span>Flagship How-To</span><strong>Exam &amp; Passport Photo Exact-KB Resize Guide</strong></a>
+            <a class="related-link" href="imagecompressor-vs-tinypng-squoosh-shortpixel.html"><span>Category Comparison</span><strong>ImageCompressor.si vs. TinyPNG, Squoosh &amp; ShortPixel</strong></a>
+          </div>
+        </section>
+
+        <nav class="post-pager" aria-label="Adjacent guides">
+          <a class="pager-link" href="index.html?product=imagecompressor"><span>← ImageCompressor.si Hub</span><strong>All ImageCompressor.si Guides</strong></a>
+        </nav>
+      </div>
+
+      <aside class="article-aside" aria-label="Article table of contents">
+        <div class="aside-card">
+          <div class="aside-title">On this page</div>
+          <ul class="toc-list">
+            <li><a href="#problem">Why build pipelines choke on unoptimized images</a></li>
+            <li><a href="#workflow">Step-by-step API, Website Optimizer &amp; MCP setup</a></li>
+            <li><a href="#examples">REST API &amp; exact-byte request examples</a></li>
+            <li><a href="#capabilities">287 tools across format, KB &amp; metadata</a></li>
+            <li><a href="#limits">Privacy, retention &amp; rate-limit notes</a></li>
+            <li><a href="#references">Primary technical references</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ul>
+        </div>
+        <div class="aside-card">
+          <div class="aside-title">Quick telemetry</div>
+          <div class="aside-spec">
+            <div class="aside-spec-row"><span>Code</span><strong>APP-07</strong></div>
+            <div class="aside-spec-row"><span>Price</span><strong>Free Web + API/MCP</strong></div>
+            <div class="aside-spec-row"><span>Type</span><strong>How-To Guide</strong></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>ThreeDock Indie Tech Blog · 128 engineering guides by Shajeen Ahamed</span>
+      <span><a href="index.html">All 128 Guides</a> · <a href="../index.html">All 8 Products</a> · <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a></span>
+    </div>
+  </footer>
+</body>
+</html>

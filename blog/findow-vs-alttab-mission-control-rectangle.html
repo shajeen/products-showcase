@@ -205,6 +205,12 @@ twq('config','rhtpd');
             <h2 id="problem">Why this problem keeps coming back</h2>
             <p>Many Mac users glue together three separate tools: AltTab for window previews, Rectangle for keyboard tiling, and manual scripts to reopen project apps and browser tabs—while Mission Control still hides minimized windows.</p>
 
+            
+            <figure class="article-figure">
+              <img src="../assets/findow.webp" alt="Findow fuzzy switcher and multi-monitor workspace tiler" width="1200" height="720" loading="lazy">
+              <figcaption>Findow fuzzy switcher and multi-monitor workspace tiler.</figcaption>
+            </figure>
+
             <h2 id="architecture">How Findow handles AltTab &amp; Rectangle Comparison</h2>
             <p>Findow leaves Apple’s native <code>⌘Tab</code> untouched and adds <code>⌥Tab</code> fuzzy window search, <code>⌃⌥Space</code> full overview across 14 flat and 3D views, <code>⌃⌥T</code> grid tiling (with <code>⌃⌥U</code> undo), an infinite scrolling window strip, and <code>⌃⌥1–9</code> saved workspaces.</p>
             <p>Findow runs as a lightweight native macOS menu-bar utility requiring only Accessibility permission to raise and arrange windows. Optional Screen Recording enables live video thumbnails and cross-Space previews without any screen frames leaving your Mac, while optional Automation captures Chrome, Arc, Brave, Edge, and Safari tab titles (automatically skipping incognito windows). It leaves Apple’s native <code>⌘Tab</code> app switcher untouched and binds window-level switching to <code>⌥Tab</code> and <code>⌃⌥Space</code>.</p>
@@ -256,6 +262,14 @@ twq('config','rhtpd');
 
             <h2 id="pricing">Availability, trial &amp; pricing</h2>
             <p>Available now for macOS 14+ (Apple Silicon &amp; Intel). $9.99 once (Holiday offer, reg. $19.99) (1-day free trial · 14-day refund · No subscription).</p>
+
+            <h2 id="honest-fit">When to choose AltTab, Mission Control, or Rectangle instead</h2>
+            <ul>
+              <li><strong>Pick AltTab</strong> if you only want a free Windows-style thumbnail switcher and do not need tiling or saved display profiles.</li>
+              <li><strong>Pick Mission Control</strong> if you keep 2–3 apps on a single screen and prefer trackpad swipe gestures over keyboard fuzzy search.</li>
+              <li><strong>Pick Rectangle</strong> if you strictly want keyboard window snapping and already find windows via Spotlight.</li>
+            </ul>
+            <p>Read the 1v1 breakdowns: <a href="findow-vs-alttab.html">Findow vs. AltTab</a>, <a href="findow-vs-mission-control.html">Findow vs. Mission Control</a>, and <a href="findow-vs-rectangle.html">Findow vs. Rectangle</a>. Reference: <a href="https://developer.apple.com/documentation/applicationservices/axuielement_h" target="_blank" rel="noopener noreferrer">Apple AXUIElement API</a>.</p>
 
             <h2 id="faq">Frequently asked questions</h2>
             <div class="faq-list">

@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Set Up Automatic Call Ducking, 52 AutoEq Profiles &amp; Local .m4a Meeting Recording on Mac · Earmix | ThreeDock Tech Blog</title>
+  <meta name="description" content="Configure Earmix on macOS 14.2+ to dip music to 30% during Zoom/Meet/FaceTime calls, apply 52 AutoEq headphone curves, cap loud ads with Spike Guard, and record calls to .m4a.">
+  <meta name="author" content="Shajeen Ahamed">
+  <link rel="canonical" href="https://shajeen.github.io/products-showcase/blog/earmix-call-ducking-headphone-eq-howto.html">
+  <link rel="alternate" type="text/plain" title="LLM Documentation" href="../llms.txt">
+  <link rel="alternate" type="text/plain" title="LLM Full Reference" href="../llms-full.txt">
+  <meta property="og:title" content="How to Set Up Automatic Call Ducking, 52 AutoEq Profiles &amp; Local .m4a Meeting Recording on Mac">
+  <meta property="og:description" content="Configure Earmix on macOS 14.2+ to dip music to 30% during Zoom/Meet/FaceTime calls, apply 52 AutoEq headphone curves, cap loud ads with Spike Guard, and record calls to .m4a.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ThreeDock Indie Tech Blog">
+  <meta property="og:url" content="https://shajeen.github.io/products-showcase/blog/earmix-call-ducking-headphone-eq-howto.html">
+  <meta property="og:image" content="https://shajeen.github.io/products-showcase/assets/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Set Up Automatic Call Ducking, 52 AutoEq Profiles &amp; Local .m4a Meeting Recording on Mac">
+  <meta name="twitter:description" content="Configure Earmix on macOS 14.2+ to dip music to 30% during Zoom/Meet/FaceTime calls, apply 52 AutoEq headphone curves, cap loud ads with Spike Guard, and record calls to .m4a.">
+  <meta name="twitter:image" content="https://shajeen.github.io/products-showcase/assets/og-cover.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Source+Sans+3:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "How to Set Up Automatic Call Ducking, 52 AutoEq Profiles & Local .m4a Meeting Recording on Mac",
+      "description": "Configure Earmix on macOS 14.2+ to dip music to 30% during Zoom/Meet/FaceTime calls, apply 52 AutoEq headphone curves, cap loud ads with Spike Guard, and record calls to .m4a.",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "url": "https://shajeen.github.io/products-showcase/blog/earmix-call-ducking-headphone-eq-howto.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://shajeen.github.io/products-showcase/blog/earmix-call-ducking-headphone-eq-howto.html"
+      },
+      "image": "https://shajeen.github.io/products-showcase/assets/og-cover.png",
+      "author": {
+        "@type": "Person",
+        "name": "Shajeen Ahamed",
+        "url": "https://shajeen.github.io/products-showcase/#team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ThreeDock Indie",
+        "url": "https://shajeen.github.io/products-showcase/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://shajeen.github.io/products-showcase/assets/apple-touch-icon.png"
+        }
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to Set Up Automatic Call Ducking, 52 AutoEq Profiles & Local .m4a Meeting Recording on Mac",
+      "description": "Configure Earmix on macOS 14.2+ to dip music to 30% during Zoom/Meet/FaceTime calls, apply 52 AutoEq headphone curves, cap loud ads with Spike Guard, and record calls to .m4a.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Enable Call Ducking in Earmix",
+          "text": "Set background music apps to dip automatically to 30% (configurable) when Zoom, Google Meet, or FaceTime opens your microphone."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Bind the global mic-mute shortcut (⌃⌥⇧A)",
+          "text": "Enable system-wide mic mute and muted-call reminders so you never talk into a muted mic."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Pick one of 52 AutoEq headphone correction profiles",
+          "text": "Select your headphones (from AirPods to Sennheiser HD 600) or tune the 10-band EQ (32 Hz to 16 kHz)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Turn on Spike Guard (<= 12 dB cap)",
+          "text": "Prevent sudden loud ads, Slack pings, or autoplay videos from blasting your ears."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Record mixed calls locally to .m4a",
+          "text": "Save any app or mixed meeting straight to Music › Earmix Recordings with zero cloud bots."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shajeen.github.io/products-showcase/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tech Blog",
+          "item": "https://shajeen.github.io/products-showcase/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Earmix",
+          "item": "https://shajeen.github.io/products-showcase/blog/index.html?product=earmix"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Call Ducking, AutoEq & Recording How-To",
+          "item": "https://shajeen.github.io/products-showcase/blog/earmix-call-ducking-headphone-eq-howto.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Earmix record calls using a visible bot in Zoom or Google Meet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Earmix records audio locally on your Mac directly to .m4a inside Music › Earmix Recordings without joining your call as a bot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Spike Guard do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Spike Guard caps sudden volume jumps (such as loud ads or notification alerts) at <= 12 dB so your ears stay protected."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Earmix work with AirPods and Sennheiser studio headphones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Earmix includes 52 built-in AutoEq headphone correction profiles spanning AirPods through audiophile headphones like the Sennheiser HD 600, plus a 10-band EQ and AU plugin hosting."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">T</span>
+        <span>ThreeDock Tech Blog</span>
+        <span class="brand-sub">Earmix How-To</span>
+      </a>
+      <nav class="header-nav" aria-label="Blog navigation">
+        <a href="../index.html">Showcase (8)</a>
+        <a href="index.html">All Guides (128)</a>
+        <a href="index.html?product=earmix">Earmix</a>
+        <a class="nav-cta" href="https://earmix.app/download/Earmix.dmg" target="_blank" rel="noopener noreferrer">Download Earmix (.dmg) ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a> /
+      <a href="index.html">Tech Blog</a> /
+      <a href="index.html?product=earmix">Earmix</a> /
+      <span>Call Ducking, AutoEq &amp; Recording How-To</span>
+    </nav>
+
+    <div class="article-layout">
+      <div>
+        <article class="article-card">
+          <header class="article-header">
+            <h1>How to Set Up Automatic Call Ducking, 52 AutoEq Profiles &amp; Local .m4a Meeting Recording on Mac</h1>
+            <p class="lead">Configure Earmix on macOS 14.2+ to dip music to 30% during Zoom/Meet/FaceTime calls, apply 52 AutoEq headphone curves, cap loud ads with Spike Guard, and record calls to .m4a.</p>
+            <div class="byline-bar">
+              <span class="cat-pill">Earmix · Call Ducking &amp; EQ How-To</span>
+              <span class="plat-tag">macOS 14.2+ (Apple Silicon &amp; Intel) + iPhone Remote · 7 min read</span>
+              <span>By <strong>Shajeen Ahamed</strong> · <a href="../index.html#team">ThreeDock Indie</a></span>
+              <span>Published <time datetime="2026-12-21">Dec 21, 2026</time></span>
+            </div>
+          </header>
+
+          <section class="tldr-box" aria-label="Direct answer summary">
+            <span class="tldr-label">Direct Answer · Summary</span>
+            <p><strong>Earmix</strong>: Configure Earmix on macOS 14.2+ to dip music to 30% during Zoom/Meet/FaceTime calls, apply 52 AutoEq headphone curves, cap loud ads with Spike Guard, and record calls to .m4a. (Early-bird $12.99 one-time (reg. $49), 1-day full trial, 14-day refund).</p>
+          </section>
+
+          <div class="fact-strip">
+            <div class="fact-box"><span>Tool</span><strong>Earmix</strong></div>
+            <div class="fact-box"><span>Platforms</span><strong>macOS 14.2+ (Apple Silicon &amp; Intel) + iPhone Remote</strong></div>
+            <div class="fact-box"><span>Pricing</span><strong>$12.99–$14.99 once</strong></div>
+            <div class="fact-box"><span>Schema</span><strong>HowTo + FAQPage</strong></div>
+          </div>
+
+          <div class="article-body">
+<h2 id="problem">Why calls, loud ads, and uncalibrated headphones clash on macOS</h2>
+            <p>Working with headphones on a Mac means constantly juggling three audio annoyances: forgetting to pause Spotify when a Google Meet call starts, getting blasted by a 15 dB louder YouTube ad, and wanting your headphones' frequency response tuned cleanly without hauling heavy DAW plugins around.</p>
+            <p><strong>Earmix</strong> (macOS 14.2 Sonoma+) handles all three natively in one lightweight menu-bar mixer—plus <code>0%</code> to <code>400%</code> per-app boost with anti-clipping limiting and a free companion iPhone Wi-Fi remote.</p>
+
+            <figure class="article-figure">
+              <img src="../assets/earmix.webp" alt="Earmix macOS call ducking, 10-band EQ, 52 AutoEq headphone profiles, and .m4a recording" width="1200" height="720" loading="lazy">
+              <figcaption>Earmix combines automatic Call Ducking, 52 AutoEq headphone profiles, 10-band EQ (32 Hz–16 kHz), Spike Guard, Quiet Hours, and local .m4a recording.</figcaption>
+            </figure>
+
+            <h2 id="workflow">Step-by-step: Call Ducking, AutoEq &amp; Local Meeting Recording</h2>
+            <ol>
+              <li><strong>Turn on Automatic Call Ducking:</strong> Configure Earmix to lower background music and video apps to <code>30%</code> (configurable) the instant <code>Zoom</code>, <code>Google Meet</code>, or <code>FaceTime</code> opens your microphone—and restore levels automatically on hangup.</li>
+              <li><strong>Enable the global mic-mute shortcut (<code>⌃⌥⇧A</code>):</strong> Mute or unmute your microphone across every conferencing app with one consistent shortcut, backed by a muted-call reminder.</li>
+              <li><strong>Apply an AutoEq profile or 10-band EQ:</strong> Choose from <strong>52 AutoEq headphone correction profiles</strong> (from AirPods through studio cans like HD 600), tune the <strong>10-band EQ (<code>32 Hz</code> to <code>16 kHz</code>, 8 presets)</strong>, or host macOS Audio Unit plugins.</li>
+              <li><strong>Activate Spike Guard &amp; Quiet Hours:</strong> Cap sudden ad/alert spikes at <code>&lt;= 12 dB</code> with Spike Guard, and schedule Quiet Hours (e.g. <code>22:00–07:00</code>) or Focus-mode caps so speakers never wake the house.</li>
+              <li><strong>Record mixed calls locally to <code>.m4a</code>:</strong> Click Record in Earmix to capture any app or mixed call directly to <code>Music › Earmix Recordings</code> with zero cloud bots.</li>
+            </ol>
+
+            <h2 id="specs">Audio &amp; gesture quick reference</h2>
+<pre><code>Volume Boost Range   : 0% to 400% per app (with anti-clipping limiter)
+Call Ducking Default : 30% during active Zoom / Meet / FaceTime mic use
+Global Mic Mute      : ⌃ + ⌥ + ⇧ + A (+ muted-call reminder)
+Equalizer            : 10-band (32 Hz – 16 kHz, 8 presets) + 52 AutoEq profiles
+Trackpad Gesture     : Slide right edge of trackpad (⇧⌥ for quarter steps)
+Local Recording Path : ~/Music/Earmix Recordings/*.m4a</code></pre>
+
+            <h2 id="limits">Trade-offs &amp; recording notes</h2>
+            <div class="limits-box">
+              <strong>Verified constraints &amp; honest fit</strong>
+              <ul>
+                <li><strong>macOS 14.2+ requirement:</strong> Earmix targets macOS 14.2 Sonoma or newer (Apple Silicon &amp; Intel) for native Core Audio control without kext hacks.</li>
+                <li><strong>Call-recording consent:</strong> Local <code>.m4a</code> recording saves files strictly on your Mac—always notify call participants and follow local recording consent laws.</li>
+              </ul>
+            </div>
+
+            <h2 id="references">Primary technical references</h2>
+            <ul>
+              <li><a href="https://earmix.app/llms.txt" target="_blank" rel="noopener noreferrer">Earmix Technical Documentation (llms.txt)</a></li>
+              <li><a href="https://developer.apple.com/documentation/coreaudio/capturing-system-audio-with-core-audio-taps" target="_blank" rel="noopener noreferrer">Apple Developer — Capturing System Audio with Core Audio Taps</a></li>
+              <li><a href="https://github.com/jaakkopasanen/AutoEq" target="_blank" rel="noopener noreferrer">AutoEq Open Headphone EQ Project</a></li>
+            </ul>
+
+            <h2 id="faq">Frequently asked questions</h2>
+            <div class="faq-list">
+              <div class="faq-item"><h3>Does Earmix record calls using a visible bot in Zoom or Google Meet?</h3><p>No. Earmix records audio locally on your Mac directly to .m4a inside Music › Earmix Recordings without joining your call as a bot.</p></div>
+              <div class="faq-item"><h3>What does Spike Guard do?</h3><p>Spike Guard caps sudden volume jumps (such as loud ads or notification alerts) at &lt;= 12 dB so your ears stay protected.</p></div>
+              <div class="faq-item"><h3>Does Earmix work with AirPods and Sennheiser studio headphones?</h3><p>Yes. Earmix includes 52 built-in AutoEq headphone correction profiles spanning AirPods through audiophile headphones like the Sennheiser HD 600, plus a 10-band EQ and AU plugin hosting.</p></div>
+            </div>
+          </div>
+
+          <aside class="author-box" aria-label="Author attribution">
+            <div>
+              <strong>Written by Shajeen Ahamed · ThreeDock Indie</strong>
+              <p>Builder of ByteSweep Pro, Findow, Earmix, PaneStack, Toggleworks, Docsi.si, ImageCompressor.si, and Print My Year. Every how-to is documented directly from shipped releases.</p>
+            </div>
+            <a class="btn btn-ghost" href="../index.html#team">Studio &amp; Architecture →</a>
+          </aside>
+
+          <div class="cta-panel">
+            <div>
+              <strong>Try Earmix</strong>
+              <span>Early-bird $12.99 one-time (reg. $49), 1-day full trial, 14-day refund</span>
+            </div>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="https://earmix.app/download/Earmix.dmg" target="_blank" rel="noopener noreferrer">Download Earmix (.dmg) ↗</a>
+              <a class="btn btn-ghost" href="https://earmix.app/llms.txt" target="_blank" rel="noopener noreferrer">Audio Specs ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <section class="related-cluster" aria-label="Related guides">
+          <h2>Related how-to &amp; comparison guides</h2>
+          <div class="related-grid">
+            <a class="related-link" href="earmix-per-app-tab-volume.html"><span>Flagship How-To</span><strong>Per-App &amp; Per-Browser-Tab Volume Control</strong></a>
+            <a class="related-link" href="earmix-vs-soundsource-background-music.html"><span>Category Comparison</span><strong>Earmix vs. SoundSource &amp; Background Music</strong></a>
+          </div>
+        </section>
+
+        <nav class="post-pager" aria-label="Adjacent guides">
+          <a class="pager-link" href="index.html?product=earmix"><span>← Earmix Hub</span><strong>All Earmix Guides</strong></a>
+        </nav>
+      </div>
+
+      <aside class="article-aside" aria-label="Article table of contents">
+        <div class="aside-card">
+          <div class="aside-title">On this page</div>
+          <ul class="toc-list">
+            <li><a href="#problem">Why calls, loud ads &amp; flat headphones clash on Mac</a></li>
+            <li><a href="#workflow">Step-by-step Call Ducking, AutoEq &amp; Recording setup</a></li>
+            <li><a href="#specs">Audio &amp; shortcut quick reference</a></li>
+            <li><a href="#limits">Trade-offs &amp; recording notes</a></li>
+            <li><a href="#references">Primary technical references</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ul>
+        </div>
+        <div class="aside-card">
+          <div class="aside-title">Quick telemetry</div>
+          <div class="aside-spec">
+            <div class="aside-spec-row"><span>Code</span><strong>APP-03</strong></div>
+            <div class="aside-spec-row"><span>Price</span><strong>$12.99–$14.99 once</strong></div>
+            <div class="aside-spec-row"><span>Type</span><strong>How-To Guide</strong></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>ThreeDock Indie Tech Blog · 128 engineering guides by Shajeen Ahamed</span>
+      <span><a href="index.html">All 128 Guides</a> · <a href="../index.html">All 8 Products</a> · <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a></span>
+    </div>
+  </footer>
+</body>
+</html>

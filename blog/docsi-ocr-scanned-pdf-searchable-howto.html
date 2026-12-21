@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Make Scanned PDFs Searchable Offline With Browser OCR (And Flatten Forms or Stamp QR Codes) · Docsi.si | ThreeDock Tech Blog</title>
+  <meta name="description" content="Run client-side WebAssembly OCR on scanned receipts, IDs, and contracts inside Docsi.si with 0 KB uploaded, plus N-up imposition, form flattening, and QR stamping.">
+  <meta name="author" content="Shajeen Ahamed">
+  <link rel="canonical" href="https://shajeen.github.io/products-showcase/blog/docsi-ocr-scanned-pdf-searchable-howto.html">
+  <link rel="alternate" type="text/plain" title="LLM Documentation" href="../llms.txt">
+  <link rel="alternate" type="text/plain" title="LLM Full Reference" href="../llms-full.txt">
+  <meta property="og:title" content="How to Make Scanned PDFs Searchable Offline With Browser OCR (And Flatten Forms or Stamp QR Codes)">
+  <meta property="og:description" content="Run client-side WebAssembly OCR on scanned receipts, IDs, and contracts inside Docsi.si with 0 KB uploaded, plus N-up imposition, form flattening, and QR stamping.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ThreeDock Indie Tech Blog">
+  <meta property="og:url" content="https://shajeen.github.io/products-showcase/blog/docsi-ocr-scanned-pdf-searchable-howto.html">
+  <meta property="og:image" content="https://shajeen.github.io/products-showcase/assets/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Make Scanned PDFs Searchable Offline With Browser OCR (And Flatten Forms or Stamp QR Codes)">
+  <meta name="twitter:description" content="Run client-side WebAssembly OCR on scanned receipts, IDs, and contracts inside Docsi.si with 0 KB uploaded, plus N-up imposition, form flattening, and QR stamping.">
+  <meta name="twitter:image" content="https://shajeen.github.io/products-showcase/assets/og-cover.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Source+Sans+3:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "How to Make Scanned PDFs Searchable Offline With Browser OCR (And Flatten Forms or Stamp QR Codes)",
+      "description": "Run client-side WebAssembly OCR on scanned receipts, IDs, and contracts inside Docsi.si with 0 KB uploaded, plus N-up imposition, form flattening, and QR stamping.",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "url": "https://shajeen.github.io/products-showcase/blog/docsi-ocr-scanned-pdf-searchable-howto.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://shajeen.github.io/products-showcase/blog/docsi-ocr-scanned-pdf-searchable-howto.html"
+      },
+      "image": "https://shajeen.github.io/products-showcase/assets/og-cover.png",
+      "author": {
+        "@type": "Person",
+        "name": "Shajeen Ahamed",
+        "url": "https://shajeen.github.io/products-showcase/#team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ThreeDock Indie",
+        "url": "https://shajeen.github.io/products-showcase/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://shajeen.github.io/products-showcase/assets/apple-touch-icon.png"
+        }
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to Make Scanned PDFs Searchable Offline With Browser OCR (And Flatten Forms or Stamp QR Codes)",
+      "description": "Run client-side WebAssembly OCR on scanned receipts, IDs, and contracts inside Docsi.si with 0 KB uploaded, plus N-up imposition, form flattening, and QR stamping.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Open Docsi.si Local OCR in your browser",
+          "text": "Load docsi.si/ and select the PDF OCR tool—no login, installer, or cloud upload queue needed."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Drop your scanned PDF or phone-camera document",
+          "text": "Docsi.si reads the file into local tab memory via the browser File API (0 KB leaves your device)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Run client-side WebAssembly OCR to embed a searchable text layer",
+          "text": "Convert flat raster scan pages into selectable, Cmd+F searchable PDFs without changing visual page layout."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Optionally flatten forms, add page numbers, or build N-up booklets",
+          "text": "Use Docsi.si's 93 PDF tools to add Page {n} of {total}, flatten signed fields, or stamp QR verification codes."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Download directly from browser memory and verify in DevTools",
+          "text": "Save the searchable PDF locally and verify in the Network tab that 0 KB of file data was uploaded."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shajeen.github.io/products-showcase/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tech Blog",
+          "item": "https://shajeen.github.io/products-showcase/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Docsi.si",
+          "item": "https://shajeen.github.io/products-showcase/blog/index.html?product=docsi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Offline Browser OCR & PDF Prep How-To",
+          "item": "https://shajeen.github.io/products-showcase/blog/docsi-ocr-scanned-pdf-searchable-howto.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Docsi.si upload my scanned ID or tax PDF to run OCR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Every PDF tool on Docsi.si—including OCR, form flattening, and PDF repair—runs locally in your browser tab via WebAssembly with 0 KB uploaded."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a scanned PDF and a searchable OCR PDF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A scanned PDF stores each page as a flat raster image, so Cmd+F search and text copy fail. OCR adds an invisible, aligned text layer behind the image so search and copy work immediately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Docsi.si also build ID card front-and-back layouts or booklets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Docsi.si includes 93 PDF tools covering ID card front-and-back sizing, 2/4/6/8/9/16-up N-up imposition, booklet layout, header/footer numbering, and damaged PDF repair."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">T</span>
+        <span>ThreeDock Tech Blog</span>
+        <span class="brand-sub">Docsi.si How-To</span>
+      </a>
+      <nav class="header-nav" aria-label="Blog navigation">
+        <a href="../index.html">Showcase (8)</a>
+        <a href="index.html">All Guides (128)</a>
+        <a href="index.html?product=docsi">Docsi.si</a>
+        <a class="nav-cta" href="https://docsi.si/" target="_blank" rel="noopener noreferrer">Open Docsi.si OCR ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a> /
+      <a href="index.html">Tech Blog</a> /
+      <a href="index.html?product=docsi">Docsi.si</a> /
+      <span>Offline Browser OCR &amp; PDF Prep How-To</span>
+    </nav>
+
+    <div class="article-layout">
+      <div>
+        <article class="article-card">
+          <header class="article-header">
+            <h1>How to Make Scanned PDFs Searchable Offline With Browser OCR (And Flatten Forms or Stamp QR Codes)</h1>
+            <p class="lead">Run client-side WebAssembly OCR on scanned receipts, IDs, and contracts inside Docsi.si with 0 KB uploaded, plus N-up imposition, form flattening, and QR stamping.</p>
+            <div class="byline-bar">
+              <span class="cat-pill">Docsi.si · Browser OCR &amp; PDF Prep How-To</span>
+              <span class="plat-tag">All modern desktop &amp; mobile browsers (WebAssembly) · 7 min read</span>
+              <span>By <strong>Shajeen Ahamed</strong> · <a href="../index.html#team">ThreeDock Indie</a></span>
+              <span>Published <time datetime="2026-12-21">Dec 21, 2026</time></span>
+            </div>
+          </header>
+
+          <section class="tldr-box" aria-label="Direct answer summary">
+            <span class="tldr-label">Direct Answer · Summary</span>
+            <p><strong>Docsi.si</strong>: Run client-side WebAssembly OCR on scanned receipts, IDs, and contracts inside Docsi.si with 0 KB uploaded, plus N-up imposition, form flattening, and QR stamping. (100% Free, zero account, zero watermarks, works offline after load).</p>
+          </section>
+
+          <div class="fact-strip">
+            <div class="fact-box"><span>Tool</span><strong>Docsi.si</strong></div>
+            <div class="fact-box"><span>Platforms</span><strong>All modern desktop &amp; mobile browsers (WebAssembly)</strong></div>
+            <div class="fact-box"><span>Pricing</span><strong>Free (0 KB uploaded)</strong></div>
+            <div class="fact-box"><span>Schema</span><strong>HowTo + FAQPage</strong></div>
+          </div>
+
+          <div class="article-body">
+<h2 id="problem">Why scanned receipts, contracts, and IDs fail <code>⌘F</code> search</h2>
+            <p>When a scanner app or office multifunction printer saves a paper document as a PDF, it usually wraps raw JPEG or PNG page images inside a PDF container with zero embedded text. You can read the words with your eyes, but pressing <code>⌘F</code> / <code>Ctrl+F</code> finds nothing, accounting software cannot extract invoice numbers, and screen readers cannot parse the document.</p>
+            <p>Most online OCR converters force you to upload those sensitive scans—passports, medical records, W-2s, signed NDAs—to third-party cloud servers. <strong>Docsi.si</strong> runs OCR directly inside your browser tab using <a href="https://developer.mozilla.org/en-US/docs/WebAssembly" target="_blank" rel="noopener noreferrer">WebAssembly</a> so <strong>0 KB ever leaves your device</strong>.</p>
+
+            <figure class="article-figure">
+              <img src="../assets/docsi.svg" alt="Docsi.si local-first WebAssembly PDF OCR, imposition, signing, and 1,065 browser utilities" width="1200" height="630" loading="lazy">
+              <figcaption>Docsi.si includes 93 PDF tools—including local OCR, form flattening, N-up/booklet imposition, and QR stamping—plus 972+ other offline-capable browser utilities.</figcaption>
+            </figure>
+
+            <h2 id="workflow">Step-by-step: Make any scanned PDF searchable offline</h2>
+            <ol>
+              <li><strong>Open Docsi.si in any modern browser:</strong> Visit <a href="https://docsi.si/" target="_blank" rel="noopener noreferrer">docsi.si</a> and pick <strong>Local OCR</strong> (or drop your PDF onto the homepage smart detector, which inspects file headers locally and recommends matching tools).</li>
+              <li><strong>Drop your scanned PDF:</strong> Your file stays strictly in local browser memory via the <a href="https://developer.mozilla.org/en-US/docs/Web/API/File_API" target="_blank" rel="noopener noreferrer">File API</a>. Once the page loads, you can even switch off Wi-Fi and finish offline.</li>
+              <li><strong>Run local OCR:</strong> Docsi.si recognizes text across each page and writes an aligned, invisible text layer underneath the original scan—preserving stamps, signatures, and tables visually while enabling full text selection and search.</li>
+              <li><strong>Finish with prep tools (optional):</strong> In the same zero-upload session, remove blank pages, add <code>Page {n} of {total}</code> footers or Roman numerals, flatten interactive form fields, lay out <code>2/4/6/8/9/16</code>-up N-up sheets, or stamp a QR verification code.</li>
+              <li><strong>Download directly from browser memory:</strong> Export the finished PDF with zero watermarks and zero daily limits.</li>
+            </ol>
+
+            <h2 id="suite">What else is in Docsi.si's 93 PDF tools &amp; 1,065-tool suite</h2>
+            <div class="table-wrap">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Workflow Category</th>
+                    <th>Included Local Tools</th>
+                    <th>Privacy &amp; Limits</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>PDF Core &amp; Prep (93 tools)</strong></td>
+                    <td>OCR, Merge, Split, Compress, Sign, Flatten Forms, Repair, Font/Bookmark Audit, N-up &amp; Booklet, ID Card Front/Back</td>
+                    <td>0 KB uploaded; unlimited; no watermark</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Media &amp; Images (225 tools)</strong></td>
+                    <td>Background remover, text-to-handwriting, audio/video/image converters</td>
+                    <td>Client-side browser execution</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Developer, Data &amp; Math (1,065 total)</strong></td>
+                    <td>145 calculators, 130 developer/design tools, 99 text/language tools, 15 security utilities</td>
+                    <td>Zero sign-up; works offline after load</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h2 id="verify">How to verify 0 KB uploaded in 10 seconds</h2>
+<pre><code>1. Open Docsi.si in Chrome, Safari, Edge, or Firefox.
+2. Open DevTools (Cmd+Option+I on Mac, F12 on Windows/Linux) -&gt; Network tab.
+3. Click Clear (🚫) to empty the Network log.
+4. Drop a scanned PDF into Docsi.si Local OCR and export the searchable PDF.
+5. Confirm: zero POST upload requests leave your browser tab.</code></pre>
+
+            <h2 id="limits">Trade-offs &amp; browser memory notes</h2>
+            <div class="limits-box">
+              <strong>Verified constraints &amp; honest fit</strong>
+              <ul>
+                <li><strong>Large multi-hundred-page scans:</strong> Because OCR runs inside your device's browser tab RAM rather than a cloud GPU cluster, 200+ page high-DPI scans are best processed on a desktop browser (or split into 50-page batches with Docsi.si Split first).</li>
+                <li><strong>Handwriting vs. printed text:</strong> Client-side OCR excels on printed contracts, receipts, and forms; messy cursive handwriting remains harder for automated OCR engines.</li>
+              </ul>
+            </div>
+
+            <h2 id="references">Primary technical references</h2>
+            <ul>
+              <li><a href="https://docsi.si/llms-full.txt" target="_blank" rel="noopener noreferrer">Docsi.si Full 1,065-Tool Index (llms-full.txt)</a></li>
+              <li><a href="https://developer.mozilla.org/en-US/docs/WebAssembly" target="_blank" rel="noopener noreferrer">MDN Web Docs — WebAssembly client-side execution</a></li>
+              <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/File_API" target="_blank" rel="noopener noreferrer">MDN Web Docs — Browser File API</a></li>
+              <li><a href="https://www.iso.org/standard/75839.html" target="_blank" rel="noopener noreferrer">ISO 32000-2 — PDF Text &amp; Layer Specification</a></li>
+            </ul>
+
+            <h2 id="faq">Frequently asked questions</h2>
+            <div class="faq-list">
+              <div class="faq-item"><h3>Does Docsi.si upload my scanned ID or tax PDF to run OCR?</h3><p>No. Every PDF tool on Docsi.si—including OCR, form flattening, and PDF repair—runs locally in your browser tab via WebAssembly with 0 KB uploaded.</p></div>
+              <div class="faq-item"><h3>What is the difference between a scanned PDF and a searchable OCR PDF?</h3><p>A scanned PDF stores each page as a flat raster image, so Cmd+F search and text copy fail. OCR adds an invisible, aligned text layer behind the image so search and copy work immediately.</p></div>
+              <div class="faq-item"><h3>Can Docsi.si also build ID card front-and-back layouts or booklets?</h3><p>Yes. Docsi.si includes 93 PDF tools covering ID card front-and-back sizing, 2/4/6/8/9/16-up N-up imposition, booklet layout, header/footer numbering, and damaged PDF repair.</p></div>
+            </div>
+          </div>
+
+          <aside class="author-box" aria-label="Author attribution">
+            <div>
+              <strong>Written by Shajeen Ahamed · ThreeDock Indie</strong>
+              <p>Builder of ByteSweep Pro, Findow, Earmix, PaneStack, Toggleworks, Docsi.si, ImageCompressor.si, and Print My Year. Every how-to is documented directly from shipped releases.</p>
+            </div>
+            <a class="btn btn-ghost" href="../index.html#team">Studio &amp; Architecture →</a>
+          </aside>
+
+          <div class="cta-panel">
+            <div>
+              <strong>Try Docsi.si</strong>
+              <span>100% Free, zero account, zero watermarks, works offline after load</span>
+            </div>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="https://docsi.si/" target="_blank" rel="noopener noreferrer">Open Docsi.si OCR ↗</a>
+              <a class="btn btn-ghost" href="https://docsi.si/llms-full.txt" target="_blank" rel="noopener noreferrer">All 1,065 Tools ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <section class="related-cluster" aria-label="Related guides">
+          <h2>Related how-to &amp; comparison guides</h2>
+          <div class="related-grid">
+            <a class="related-link" href="docsi-local-pdf-essentials.html"><span>Flagship How-To</span><strong>Local Zero-Upload PDF Merge, Split &amp; Compress</strong></a>
+            <a class="related-link" href="docsi-offline-wasm-vs-cloud-pdf-tools.html"><span>Category Comparison</span><strong>Docsi.si Offline WebAssembly vs. Cloud PDF Portals</strong></a>
+          </div>
+        </section>
+
+        <nav class="post-pager" aria-label="Adjacent guides">
+          <a class="pager-link" href="index.html?product=docsi"><span>← Docsi.si Hub</span><strong>All Docsi.si Guides</strong></a>
+        </nav>
+      </div>
+
+      <aside class="article-aside" aria-label="Article table of contents">
+        <div class="aside-card">
+          <div class="aside-title">On this page</div>
+          <ul class="toc-list">
+            <li><a href="#problem">Why scanned PDFs fail Cmd+F search</a></li>
+            <li><a href="#workflow">Step-by-step offline browser OCR</a></li>
+            <li><a href="#suite">93 PDF tools + 1,065 browser utilities</a></li>
+            <li><a href="#verify">Verify 0 KB uploaded in DevTools</a></li>
+            <li><a href="#limits">Trade-offs &amp; browser RAM notes</a></li>
+            <li><a href="#references">Primary technical references</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+          </ul>
+        </div>
+        <div class="aside-card">
+          <div class="aside-title">Quick telemetry</div>
+          <div class="aside-spec">
+            <div class="aside-spec-row"><span>Code</span><strong>APP-06</strong></div>
+            <div class="aside-spec-row"><span>Price</span><strong>Free (0 KB uploaded)</strong></div>
+            <div class="aside-spec-row"><span>Type</span><strong>How-To Guide</strong></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>ThreeDock Indie Tech Blog · 128 engineering guides by Shajeen Ahamed</span>
+      <span><a href="index.html">All 128 Guides</a> · <a href="../index.html">All 8 Products</a> · <a href="../llms.txt">llms.txt</a> · <a href="../llms-full.txt">llms-full.txt</a></span>
+    </div>
+  </footer>
+</body>
+</html>
